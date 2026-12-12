@@ -1,0 +1,359 @@
+{
+  "updatedAt": "2026-12-11T22:52:08Z",
+  "shops": [
+    {
+      "id": "shanhua-01",
+      "name": "福順牛肉湯",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.133431,
+      "lng": 120.2955,
+      "categories": [
+        "牛肉湯"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "福順牛肉湯，另稱順福牛肉湯。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 0
+        }
+      ],
+      "note": "另稱順福牛肉湯",
+      "aliases": [
+        "順福牛肉湯"
+      ],
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-1149ec060a9c1afd",
+      "name": "京都竹庵六合店",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.620343,
+      "lng": 120.323094,
+      "categories": [
+        "日式定食",
+        "丼飯"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "六合路41號，日籍主廚。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 1973
+        }
+      ],
+      "note": "六合路41號，日籍主廚",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-6ec269fb50e79b41",
+      "name": "十一香",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.988189,
+      "lng": 121.573358,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 7,
+      "postCount": 4,
+      "totalLikes": 9167,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfEObM2ID6l",
+          "author": "@zeke_6973",
+          "summary": "2026-10-28 · 世新景美愛店，必加辣椒油榨菜碎",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfEPZk4IGxq",
+          "author": "@zeke_6973",
+          "summary": "2026-10-28 · 討論串提及十一香。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd8P6hLoCDe",
+          "author": "@zeke_6973",
+          "summary": "2026-09-30 · 討論串提及十一香。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 討論串提及十一香。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "世新景美愛店，必加辣椒油榨菜碎",
+      "locationPrecision": "township",
+      "unallocatedMentions": 3,
+      "unallocatedLikes": 1184
+    },
+    {
+      "id": "shop-17bc7dd8bc31b31a",
+      "name": "福大蒸餃",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.066999,
+      "lng": 121.538251,
+      "categories": [
+        "蒸餃"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 2158,
+      "lastMentionedAt": "2026-10-11T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeWjrBFgc_d",
+          "author": "@zeke_6973",
+          "summary": "2026-10-11 · 蒸餃皮薄韌，紅油抄手麻醬香",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 2158
+        }
+      ],
+      "note": "蒸餃皮薄韌，紅油抄手麻醬香",
+      "aliases": [
+        "福大山東蒸餃大王",
+        "福大蒸餃館"
+      ],
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-5e6cc22bca0db457",
+      "name": "富霸王",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.067020359349964,
+      "lng": 121.53571556191348,
+      "categories": [
+        "豬腳"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 8805,
+      "lastMentionedAt": "2026-12-06T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgnB_BgIJQq",
+          "author": "@zeke_6973",
+          "summary": "2026-12-06 · 筍湯是他心中的台北標竿",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 822
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 討論串提及富霸王。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "筍湯是他心中的台北標竿",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-fe3f6b7197f1686d",
+      "name": "永和豆漿",
+      "county": "台北市",
+      "township": "南港區",
+      "lat": 25.039512,
+      "lng": 121.609178,
+      "categories": [
+        "早餐"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 495,
+      "lastMentionedAt": "2026-10-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De9qXQGAfHl",
+          "author": "@zeke_6973",
+          "summary": "2026-10-26 · 24小時營業，南港店現做",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 495
+        }
+      ],
+      "note": "24小時營業，南港店現做",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-b8669a24bda24248",
+      "name": "十一香牛肉麵",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.990202,
+      "lng": 121.574675,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 409,
+      "lastMentionedAt": "2026-10-02T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd_T2fQAXTU",
+          "author": "@zeke_6973",
+          "summary": "2026-10-02 · 干拌半筋半肉麵好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 409
+        }
+      ],
+      "note": "干拌半筋半肉麵好吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-4df7d9019b821c2b",
+      "name": "鬍鬚忠牛肉湯",
+      "county": "台南市",
+      "township": "中西區",
+      "lat": 22.993922,
+      "lng": 120.195934,
+      "categories": [
+        "牛肉湯"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 8459,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 牛肉滷肉飯很特別",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "台南獨旅第一天清單之一。牛肉滷肉飯很特別。本店（台南市中西區民族路三段91號）。",
+      "aliases": [
+        "胡鬚忠",
+        "鬍鬚忠",
+        "胡鬚忠牛肉湯"
+      ],
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-33b7350d03dfdc96",
+      "name": "竣師傅牛肉麵",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024794,
+      "lng": 121.541381,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 7983,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 他最喜歡的牛肉麵",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "他最喜歡的牛肉麵",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-84c1aff6080050d0",
+      "name": "福大",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.070544232089723,
+      "lng": 121.53665359502556,
+      "categories": [
+        "蒸餃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 34,
+      "lastMentionedAt": "2026-11-27T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgP0JkCoE5L",
+          "author": "@zeke_6973",
+          "summary": "2026-11-27 · 他說好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 34
+        }
+      ],
+      "note": "他說好吃。福大山東蒸餃大王（台北市中山區中山北路一段140巷11號）。",
+      "locationPrecision": "township"
+    }
+  ]
+}

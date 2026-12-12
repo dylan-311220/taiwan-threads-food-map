@@ -1,4 +1,5 @@
-import seed from "../data/shops.json";
+// 固定歷史提及與讚數，避免每小時更新的 shops.json 改變回補測試的起點。
+import seed from "./fixtures/seed-shops.json";
 import { townships } from "../src/townships";
 import { expect, test } from "bun:test";
 import { mergePosts, type RawPost } from "./scan-threads";

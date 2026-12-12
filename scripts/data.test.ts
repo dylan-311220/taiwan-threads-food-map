@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
 import seed from "../data/shops.json";
+import snapshot from "./fixtures/seed-shops.json";
 import { countyOnly, mapsUrl, parseShopData, rankingStats, threadUrl, type ShopData } from "../src/model";
 import { migrateSeeds } from "./baselines";
 import { insideTownship, markerPosition } from "./geography";
@@ -11,6 +12,7 @@ const dataset = () => parseShopData(structuredClone(seed));
 test("P2-15 真實資料逐店核對統計、來源與位置", () => {
   const { shops } = dataset();
   expect(shops.length).toBeGreaterThanOrEqual(203);
+  expect(shops.filter(s => s.sources.some(t => t.provisional))).toHaveLength(24);
   for (const s of shops) {
     expect(s.sources.reduce((n, t) => n + (t.unverified ?? 0) + t.mentionIds!.length,
       s.unallocatedMentions ?? 0)).toBe(s.mentions);
@@ -33,15 +35,14 @@ test("P2-15 真實資料逐店核對統計、來源與位置", () => {
 });
 
 test("P2-04 高雄暫列來源不參與排名及讚數更新，有新來源只計可信數字", () => {
-  const data = dataset();
-  const pending = data.shops.filter(s => !rankingStats(s));
-  expect(pending).toHaveLength(24);
-  const shop = pending[0];
-  const old = structuredClone(pending);
+  const data = parseShopData(structuredClone(snapshot));
+  const shop = data.shops.find(s => s.sources[0].provisional)!;
+  expect(rankingStats(shop)).toBeNull();
+  const old = structuredClone(shop);
   const source = shop.sources[0];
   const post = { id: "old", url: source.url, author: source.author, text: "", likes: 1960, timestamp: data.updatedAt };
   mergePosts(data, [post]);
-  expect(pending).toEqual(old);
+  expect(shop).toEqual(old);
   mergePosts(data, [{ ...post, id: "new", url: source.url + "new", likes: 6,
     text: shop.county + shop.township + "「" + shop.name + "」" }]);
   expect(rankingStats(shop)).toMatchObject({ totalLikes: 6, mentions: 1 });
@@ -80,8 +81,8 @@ test("P2-07 禁止同縣市別名衝突及缺少合計的待分配來源", () =>
   const data = dataset();
   data.shops[1].aliases = ["小陳・牛肉麵"];
   expect(() => parseShopData(data)).toThrow("aliases");
-  delete data.shops[1].aliases;
-  const pending = data.shops.find(s => s.unallocatedLikes)!;
+  const legacy = parseShopData(structuredClone(snapshot));
+  const pending = legacy.shops.find(s => s.unallocatedLikes)!;
   delete pending.unallocatedLikes;
-  expect(() => parseShopData(data)).toThrow("unallocatedLikes");
+  expect(() => parseShopData(legacy)).toThrow("unallocatedLikes");
 });
