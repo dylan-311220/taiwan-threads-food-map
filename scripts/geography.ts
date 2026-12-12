@@ -7,7 +7,7 @@ import { townships, type County } from "../src/townships";
 type Town = { COUNTYNAME: string; TOWNNAME: string };
 const topology = atlas as unknown as Topology<{ towns: GeometryCollection<Town> }>;
 const boundaries = new Map(feature(topology, topology.objects.towns).features.map(({ properties, geometry }) =>
-  [properties.COUNTYNAME.replace("臺", "台") + properties.TOWNNAME, geometry]));
+  [(properties.COUNTYNAME + properties.TOWNNAME).replaceAll("臺", "台"), geometry]));
 
 export interface Region { county: County; township: string }
 export function insideTownship(point: Region & { lat: number; lng: number }) {

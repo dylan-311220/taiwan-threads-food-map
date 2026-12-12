@@ -219,6 +219,21 @@ test("同名行政區需縣市佐證，留言可沿用主文縣市，跨縣市�
   expect(data).toEqual(saved);
 });
 
+test("掃描略過無縣市的同名簡稱，留言沿用縣市後選對鄉或區", () => {
+  const data = collect([
+    example("仁愛推薦「待確認咖啡」", "unknown"),
+    example("信義推薦「待確認小吃」", "ambiguous"),
+    { ...example("南投美食", "nantou"), comments: [
+      { id: "1", text: "仁愛推薦「山景咖啡」", timestamp: time },
+      { id: "2", text: "信義推薦「山景小吃」", timestamp: time },
+    ] },
+    example("基隆仁愛推薦「港邊咖啡」", "keelung"),
+  ]);
+  expect(data.shops.map(s => [s.county, s.township, s.name])).toEqual([
+    ["基隆市", "仁愛區", "港邊咖啡"], ["南投縣", "仁愛鄉", "山景咖啡"], ["南投縣", "信義鄉", "山景小吃"],
+  ]);
+});
+
 test("P2-02 全部開放鄉鎮市區全名皆可辨識，留言排除店名內地名後沿用主文", () => {
   for (const [county, areas] of Object.entries(townships)) for (const [town] of areas) {
     const result = collect([example(county + town + "推薦「阿春牛肉麵」")]);

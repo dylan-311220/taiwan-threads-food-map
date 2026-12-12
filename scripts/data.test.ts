@@ -9,9 +9,13 @@ import { mergePosts } from "./scan-threads";
 
 const dataset = () => parseShopData(structuredClone(seed));
 
-test("九個開放縣市依地理順序排列，181 個行政區中心均通過區界及店家驗證", () => {
-  expect(openCounties).toEqual(["基隆市", "台北市", "新北市", "桃園市", "新竹市", "新竹縣", "台中市", "台南市", "高雄市"]);
-  expect(openCounties.map(c => townships[c].length)).toEqual([7, 12, 29, 13, 3, 13, 29, 37, 38]);
+test("13 個開放縣市依地理順序排列，249 個行政區中心均通過區界及店家驗證", () => {
+  expect(openCounties).toEqual([
+    "基隆市", "台北市", "新北市", "桃園市", "新竹市", "新竹縣", "台中市",
+    "彰化縣", "南投縣", "台南市", "高雄市", "花蓮縣", "台東縣",
+  ]);
+  expect(openCounties.map(c => townships[c].length)).toEqual([7, 12, 29, 13, 3, 13, 29, 26, 13, 37, 38, 13, 16]);
+  expect(otherCounties).toEqual(["苗栗縣", "雲林縣", "嘉義市", "嘉義縣", "屏東縣", "宜蘭縣", "澎湖縣", "金門縣", "連江縣"]);
   expect(new Set([...openCounties, ...otherCounties]).size).toBe(22);
   const validate = (county: string, township: string) =>
     parseShopData({ updatedAt: seed.updatedAt, shops: [{ ...seed.shops[0], county, township }] });

@@ -71,7 +71,7 @@ async function checkDesktopPanel(page: Page, name: string) {
 try {
   for (const [width, height] of [[1366, 800], [390, 844]]) {
     await check("縣市順序、鄉鎮市區、空結果與全台概覽 " + width, async p => {
-      assert.equal(await p.textContent("#county-total"), "9");
+      assert.equal(await p.textContent("#county-total"), "13");
       assert.equal(await p.textContent("#open-counties"), openCounties.join("、"));
       if (width < 900) await p.click("#filter-toggle");
       assert.deepEqual(await p.locator("#county option:enabled").allTextContents(), ["全部縣市", ...openCounties]);
@@ -91,9 +91,12 @@ try {
         const towns = townships[county].map(([name]) => name);
         const chips = p.locator("#town-chips button");
         assert.deepEqual(await chips.allTextContents(), towns);
-        await chips.first().click();
-        assert.equal(await p.textContent("#area"), county + " · " + towns[0]);
-        assert.equal(await resultCount(p), shops.filter(s => !countyOnly(s) && s.township === towns[0]).length);
+        const town = county === "彰化縣" ? "員林市" : towns[0];
+        const chip = p.getByRole("button", { name: town, exact: true });
+        await chip.click();
+        assert.equal(await chip.getAttribute("aria-pressed"), "true");
+        assert.equal(await p.textContent("#area"), county + " · " + town);
+        assert.equal(await resultCount(p), shops.filter(s => !countyOnly(s) && s.township === town).length);
         await p.click("#town-toggle");
       }
       if (width < 900) await p.click("#filter-toggle");

@@ -42,6 +42,10 @@ test("開放地區全名與簡稱可提供唯一位置，桃園市名不等於�
     ["桃園中壢區", "桃園市", "中壢區"], ["竹北市", "新竹縣", "竹北市"],
     ["台北信義區基隆路", "台北市", "信義區"], ["台南中西區", "台南市", "中西區"],
     ["高雄路竹", "高雄市", "路竹區"],
+    ["彰化", "彰化縣", null], ["員林", "彰化縣", "員林市"], ["南投", "南投縣", null],
+    ["花蓮", "花蓮縣", null], ["台東", "台東縣", null], ["臺東市", "台東縣", "台東市"],
+    ["成功鎮", "台東縣", "成功鎮"], ["東河鄉", "台東縣", "東河鄉"],
+    ["彰化員林成功路", "彰化縣", "員林市"],
   ];
   for (const [county, areas] of Object.entries(townships))
     for (const [area] of areas) cases.push([county + area, county, area]);
@@ -54,14 +58,43 @@ test("開放地區全名與簡稱可提供唯一位置，桃園市名不等於�
   expect(prep(raw).raw).toEqual(raw);
 });
 
+test("彰化、南投、花蓮、台東候選可匯入，跨縣市同名店重掃不重計", () => {
+  const places = [
+    ["彰化縣", "員林市"], ["南投縣", "埔里鎮"], ["花蓮縣", "花蓮市"], ["台東縣", "台東市"],
+  ];
+  const { raw, summary } = prep(places.map(([county, town], i) => ({
+    ...post(String(i), county + town + "推薦「測試咖啡」"), likes: 5,
+  })));
+  expect(summary.candidates.map(c => [c.county, c.township])).toEqual(places);
+  const data = parseShopData({ updatedAt: now, shops: [] });
+  mergePosts(data, raw);
+  mergePosts(data, [...raw].reverse());
+  expect(data.shops.map(s => [s.county, s.township])).toEqual(places);
+  expect(data.shops.every(s => s.mentions === 1 && s.totalLikes === 5)).toBe(true);
+});
+
+test("同名簡稱需確認，縣市線索決定仁愛、信義的完整鄉區名", () => {
+  const { raw, summary } = prep([
+    post("a", "仁愛美食"), post("b", "信義美食"),
+    post("c", "南投仁愛美食"), post("d", "南投信義美食"),
+    post("e", "基隆仁愛美食"), post("f", "台北信義美食"),
+  ]);
+  expect(summary.review.map(r => [r.id, r.reason])).toEqual([["a", "multipleCounties"], ["b", "multipleCounties"]]);
+  expect(summary.candidates.map(c => [c.county, c.township])).toEqual([
+    ["南投縣", "仁愛鄉"], ["南投縣", "信義鄉"], ["基隆市", "仁愛區"], ["台北市", "信義區"],
+  ]);
+  expect(prep(raw).raw).toEqual(raw);
+});
+
 test("其餘縣市仍排除，開放與未開放地名混寫需確認", () => {
   const { raw, summary } = prep([
     ...otherCounties.map((county, i) => post(String(i), county + "美食")),
-    post("mixed", "台中市西區與彰化美食"),
+    post("mixed", "台中市西區與雲林美食"),
+    post("open", "台中市西區與彰化美食"),
   ]);
   expect(raw).toEqual([]);
-  expect(summary.droppedReasons).toEqual({ nonOpenCounty: 13 });
-  expect(summary.review.map(r => r.reason)).toEqual(["mixedCounties"]);
+  expect(summary.droppedReasons).toEqual({ nonOpenCounty: 9 });
+  expect(summary.review.map(r => r.reason)).toEqual(["mixedCounties", "multipleCounties"]);
 });
 
 test("prep 和 scan 區分引號內店名與地區，桃園區不殘留在店名前", () => {

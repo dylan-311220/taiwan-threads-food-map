@@ -8,7 +8,7 @@
 - Leaflet（npm leaflet）+ OSM tile layer
 - 純前端，無後端 API；資料讀取同站的 data/shops.json（fetch）
 - 部署：推送至 `main` 時，由 GitHub Actions 測試並執行 `bun run build`，將 `dist/`（index.html、assets、data/shops.json 等）發布至 GitHub Pages。使用相對路徑，同時支援專案子路徑與本機 `http://localhost:8090/`。
-- 掃描 script：scripts/scan-threads.ts（Bun + TS，手動執行：bun run scan）。功能：讀取 Threads 貼文原始資料（輸入檔 data/raw-posts.json，格式見 script 內註解；或環境變數 THREADS_ACCESS_TOKEN 存在時呼叫 Threads API keyword search），依台灣 368 鄉鎮名稱比對貼文內容（目前支援 9 個縣市的 181 個鄉鎮市區），萃取店名與提及次數（mentions = 貼文+留言提及總和）、讚數、最新提及時間，合併更新 data/shops.json（去重：同縣市及正規化店名或已確認別名視為同一家，累加 mentions、更新 lastMentionedAt、append sources）。
+- 掃描 script：scripts/scan-threads.ts（Bun + TS，手動執行：bun run scan）。功能：讀取 Threads 貼文原始資料（輸入檔 data/raw-posts.json，格式見 script 內註解；或環境變數 THREADS_ACCESS_TOKEN 存在時呼叫 Threads API keyword search），依台灣 368 鄉鎮名稱比對貼文內容（目前支援 13 個縣市的 249 個鄉鎮市區），萃取店名與提及次數（mentions = 貼文+留言提及總和）、讚數、最新提及時間，合併更新 data/shops.json（去重：同縣市及正規化店名或已確認別名視為同一家，累加 mentions、更新 lastMentionedAt、append sources）。
 - GitHub Actions 每小時整點掃描，也可手動觸發。缺少 `THREADS_ACCESS_TOKEN` 時顯示通知並成功結束。資料有變更時只提交 `data/shops.json`，再觸發部署。
 - API 首次掃描最近一小時，之後依各來源已排定的截止時間接續，重疊一分鐘並重試未完成時段。分別取得關鍵字結果與 `SPECIAL_ACCOUNTS` 帳號的貼文（首個為 @zeke_6973，饕餮熊）。指定帳號的貼文與其留言均進入既有萃取流程，同時出現在兩處的提及只計一次。
 - `bun run scan -- --backfill-account zeke_6973` 逐頁回補該帳號所有可讀取的歷史貼文與留言。掃描器會在限流時退避，只在完整讀取一頁後暫存該頁與續掃游標。一般掃描及回補均保留同批成功貼文，讀取失敗時列出錯誤。
@@ -27,7 +27,7 @@
 - shops: 陣列，每筆包含：
   - id: string
   - name: 店名
-  - county: 基隆市 | 台北市 | 新北市 | 桃園市 | 新竹市 | 新竹縣 | 台中市 | 台南市 | 高雄市
+  - county: 基隆市 | 台北市 | 新北市 | 桃園市 | 新竹市 | 新竹縣 | 台中市 | 彰化縣 | 南投縣 | 台南市 | 高雄市 | 花蓮縣 | 台東縣
   - township: 鄉鎮市區名
   - lat, lng: 座標（店家或鄉鎮中心附近）
   - categories: 食物類別陣列
@@ -45,7 +45,7 @@
 
 ## 功能
 1. 地圖：Leaflet 全台視角，店家以 marker 呈現；marker 顏色/大小依討論度分級；點擊 marker 開 popup（店名、地區、討論度、推薦重點、來源連結、Google Maps 連結）。
-2. 地區篩選：依序開放基隆市、台北市、新北市、桃園市、新竹市、新竹縣、台中市、台南市、高雄市。其餘 13 個縣市顯示「開發中」且不可選。不要把 368 鄉鎮全部展開；用縣市選單 + 鄉鎮多選 chips。選縣市後地圖飛到該縣市範圍。
+2. 地區篩選：依序開放基隆市、台北市、新北市、桃園市、新竹市、新竹縣、台中市、彰化縣、南投縣、台南市、高雄市、花蓮縣、台東縣。其餘 9 個縣市顯示「開發中」且不可選。不要把 368 鄉鎮全部展開；用縣市選單 + 鄉鎮多選 chips。選縣市後地圖飛到該縣市範圍。
 3. 篩選指標（可組合）：
    - 討論度 mentions（分級或門檻）
    - 讚數總和 totalLikes
@@ -59,7 +59,7 @@
 7. RWD：手機可用（地圖全屏、底部抽屜列表、篩選可收合）。
 
 ## 鄉鎮資料
-- 基隆市 7 區、台北市 12 區、新北市 29 區、桃園市 13 區、新竹市 3 區、新竹縣 13 鄉鎮市、台中市 29 區、台南市 37 區、高雄市 38 區，共 181 個鄉鎮市區。
+- 基隆市 7 區、台北市 12 區、新北市 29 區、桃園市 13 區、新竹市 3 區、新竹縣 13 鄉鎮市、台中市 29 區、彰化縣 26 鄉鎮市（含員林市）、南投縣 13 鄉鎮市、台南市 37 區、高雄市 38 區、花蓮縣 13 鄉鎮市、台東縣 16 鄉鎮市，共 249 個鄉鎮市區。
 - `src/townships.ts` 的座標取自 taiwan-atlas 的 `towns-10t.json`，使用各行政區最大多邊形的質心。質心在區界外時改用最大內切圓圓心。
 - 其他縣市在 UI 顯示「開發中」。
 
