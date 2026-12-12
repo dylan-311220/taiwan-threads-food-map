@@ -1,0 +1,89 @@
+name: Scan Threads
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+concurrency:
+  group: threads-scan
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  check-token:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    outputs:
+      enabled: ${{ steps.check.outputs.enabled }}
+    steps:
+      - name: Check for Threads access
+        id: check
+        env:
+          HAS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN != '' }}
+        run: |
+          if [[ "$HAS_TOKEN" != "true" ]]; then
+            echo "::notice::THREADS_ACCESS_TOKEN is not set. Skipping the Threads scan."
+            exit 0
+          fi
+          echo "enabled=true" >> "$GITHUB_OUTPUT"
+
+  scan:
+    needs: check-token
+    if: needs.check-token.outputs.enabled == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    permissions:
+      contents: write
+      actions: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6 # v2.2.0
+      - run: bun install --frozen-lockfile
+
+      # This runner only scans hourly windows. Never run a backfill with this
+      # cache, since backfills stage raw posts and public caches can be read by forks.
+      - name: Restore hourly scan windows
+        id: windows
+        uses: actions/cache/restore@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: data/.scan-state/scan.sqlite
+          key: threads-hourly-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: threads-hourly-v1-
+
+      - name: Scan Threads
+        id: scan
+        # The scanner saves valid results even if another feed failed.
+        continue-on-error: true
+        env:
+          THREADS_ACCESS_TOKEN: ${{ secrets.THREADS_ACCESS_TOKEN }}
+        run: bun run scan
+
+      - name: Publish changed shop data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet -- data/shops.json; then
+            echo "No shop changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- data/shops.json
+          git commit -m "Update shop data from Threads" -- data/shops.json
+          git push origin HEAD:main
+          # A push using GITHUB_TOKEN does not start another push workflow.
+          gh workflow run deploy.yml --ref main
+
+      - name: Save hourly scan windows for the next run
+        uses: actions/cache/save@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
+        with:
+          path: data/.scan-state/scan.sqlite
+          key: ${{ steps.windows.outputs.cache-primary-key }}
+
+      - name: Report scan errors after saving successful results
+        if: steps.scan.outcome == 'failure'
+        run: exit 1

@@ -7,8 +7,9 @@
 - TypeScript + Bun runtime build（package.json scripts: dev / build / start）
 - Leaflet（npm leaflet）+ OSM tile layer
 - 純前端，無後端 API；資料讀取同站的 data/shops.json（fetch）
-- 部署：靜態部署（之後用 GitHub Actions 排程掃描 + 靜態站台）。bun build 出 dist/（index.html + assets + data/shops.json 一併複製進 dist）。本機測試可用 bun 自寫 static server（serve.ts，Bun.serve，port 8090）serve dist。
-- 掃描 script：scripts/scan-threads.ts（Bun + TS，手動執行：bun run scan）。功能：讀取 Threads 貼文原始資料（輸入檔 data/raw-posts.json，格式見 script 內註解；或環境變數 THREADS_ACCESS_TOKEN 存在時呼叫 Threads API keyword search），依台灣 368 鄉鎮名稱比對貼文內容（目前支援台北市、新北市、台南市與高雄市的 116 個行政區），萃取店名與提及次數（mentions = 貼文+留言提及總和）、讚數、最新提及時間，合併更新 data/shops.json（去重：同縣市及正規化店名或已確認別名視為同一家，累加 mentions、更新 lastMentionedAt、append sources）。GitHub Actions workflow 之後部署時再加，現在只要 script 可手動跑，並在 README 說明之後接 Actions 的方式（排程每小時、commit 更新後的 shops.json、觸發靜態部署）。
+- 部署：推送至 `main` 時，由 GitHub Actions 測試並執行 `bun run build`，將 `dist/`（index.html、assets、data/shops.json 等）發布至 GitHub Pages。使用相對路徑，同時支援專案子路徑與本機 `http://localhost:8090/`。
+- 掃描 script：scripts/scan-threads.ts（Bun + TS，手動執行：bun run scan）。功能：讀取 Threads 貼文原始資料（輸入檔 data/raw-posts.json，格式見 script 內註解；或環境變數 THREADS_ACCESS_TOKEN 存在時呼叫 Threads API keyword search），依台灣 368 鄉鎮名稱比對貼文內容（目前支援台北市、新北市、台南市與高雄市的 116 個行政區），萃取店名與提及次數（mentions = 貼文+留言提及總和）、讚數、最新提及時間，合併更新 data/shops.json（去重：同縣市及正規化店名或已確認別名視為同一家，累加 mentions、更新 lastMentionedAt、append sources）。
+- GitHub Actions 每小時整點掃描，也可手動觸發。缺少 `THREADS_ACCESS_TOKEN` 時顯示通知並成功結束。資料有變更時只提交 `data/shops.json`，再觸發部署。
 - API 首次掃描最近一小時，之後依各來源已排定的截止時間接續，重疊一分鐘並重試未完成時段。分別取得關鍵字結果與 `SPECIAL_ACCOUNTS` 帳號的貼文（首個為 @zeke_6973，饕餮熊）。指定帳號的貼文與其留言均進入既有萃取流程，同時出現在兩處的提及只計一次。
 - `bun run scan -- --backfill-account zeke_6973` 逐頁回補該帳號所有可讀取的歷史貼文與留言。掃描器會在限流時退避，只在完整讀取一頁後暫存該頁與續掃游標。一般掃描及回補均保留同批成功貼文，讀取失敗時列出錯誤。
 - UI 設計遵循 .codex/skills/ui-ux-pro-max/SKILL.md（先讀它，用它的 design system 搜尋工具選風格、配色、字體）

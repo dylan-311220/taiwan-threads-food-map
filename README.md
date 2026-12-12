@@ -1,5 +1,7 @@
 # 脆食地圖
 
+[開啟線上地圖](https://dylan-311220.github.io/taiwan-threads-food-map/) · [查看店家資料](https://dylan-311220.github.io/taiwan-threads-food-map/data/shops.json)
+
 用 Leaflet 與 OpenStreetMap 探索 Threads 公開討論推薦的台灣店家。台北市、新北市、台南市與高雄市共開放 116 個行政區。其餘 18 個縣市在選單中標示為「開發中」。
 
 目前的種子快照收錄 203 家、228 筆來源關聯、577 次估計提及。高雄有 24 家的來源待確認，保留原始資料供核對，暫不採計相關的 25 次提及、讚數與日期。頁面顯示 552 次提及，僅有待查來源的店家列在排名之後。[高雄種子店家清單](KAOHSIUNG-SEED.md)
@@ -78,9 +80,14 @@ bun run scan -- --backfill-account zeke_6973
 
 回補使用同一個權杖，逐頁讀取 API 提供的完整貼文歷史與各篇留言。遇到限流會依 `Retry-After` 與指數退避重試。只在整頁成功時將該頁與下一頁游標一起暫存在掃描狀態。整批結束時跨頁比對店名、合併至 `data/shops.json`，再清理暫存頁。若遇到讀取失敗，仍會合併已讀取的貼文，保留續掃進度。中斷後在同一工作目錄重跑指令即可續掃。完成後會清除該帳號的游標，再次回補可讀取舊貼文的新留言，已匯入的提及只計一次。
 
-## 日後接上 GitHub Actions
+## GitHub Pages 與每小時掃描
 
-1. 建立每小時執行的排程，例如 cron 運算式 `17 * * * *`（UTC），可另加手動觸發。設定 concurrency，使排程與手動掃描依序執行。
-2. Checkout 專案、安裝 Bun 與相依套件，使用 Actions secret 提供 `THREADS_ACCESS_TOKEN` 並執行 `bun run scan`。每次執行前還原私有的 `data/.scan-state/`，結束時即使掃描部分失敗也保存進度及成功匯入的 JSON。掃描狀態可能包含暫存貼文，請限制存取，勿放進公開儲存庫或部署產物。
-3. 確認 `data/shops.json` 有變更後，以具 contents 寫入權限的工作提交該檔案。在同次工作流程中接續執行建置與靜態部署，或明確呼叫可重用的部署工作流程。
-4. 執行 `bun run build`，上傳並部署整個 `dist/`。對外提供的檔案包含網站、資產與彙整後的店家資料。
+推送至 `main` 時，[部署流程](.github/workflows/deploy.yml) 會執行 `bun install --frozen-lockfile`、`bun test` 與 `bun run build`。全部通過後，GitHub Pages 只會發布 `dist/`。在 Settings → Pages 將 Source 設為 GitHub Actions。
+
+[掃描流程](.github/workflows/scan.yml) 排定於每小時整點（UTC，`0 * * * *`）執行。尚未設定權杖時，流程會顯示通知並成功結束。啟用方式如下。
+
+1. 前往 [Settings → Secrets and variables → Actions](https://github.com/dylan-311220/taiwan-threads-food-map/settings/secrets/actions)，選擇 **New repository secret**。
+2. 名稱填入 `THREADS_ACCESS_TOKEN`，值填入具備上述查詢權限的 Threads API 存取權杖。只填權杖本身，省略 `Bearer` 前綴。
+3. 等待下次排程，或在 [Actions → Scan Threads](https://github.com/dylan-311220/taiwan-threads-food-map/actions/workflows/scan.yml) 選擇 **Run workflow**，指定 `main`。
+
+掃描與手動觸發會依序執行。只有 `data/shops.json` 變更時，流程才會提交這個檔案並觸發部署。若部分來源失敗，流程會先保存成功匯入的資料，再回報失敗。排程使用 Actions 快取記錄各來源的掃描時段與待重試時段。快取失效時會從最近一小時重新開始。公開儲存庫的快取可被分支讀取，歷史回補請使用本機的私有掃描目錄，避免暫存貼文進入快取。
