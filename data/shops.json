@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T22:52:08Z",
+  "updatedAt": "2026-12-12T00:36:43.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -3815,10 +3815,10 @@
       "categories": [
         "炸雞"
       ],
-      "mentions": 3,
-      "postCount": 2,
-      "totalLikes": 406,
-      "lastMentionedAt": "2026-10-26T00:00:00+08:00",
+      "mentions": 6,
+      "postCount": 3,
+      "totalLikes": 677,
+      "lastMentionedAt": "2026-12-11T23:37:34.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@zeke_6973/post/De8-Hw9IE2V",
@@ -3839,6 +3839,18 @@
           "estimatedThrough": "2026-12-11T22:52:08Z",
           "unverified": 1,
           "likes": 127
+        },
+        {
+          "url": "https://www.threads.com/@jiaxind52/post/Dg0JtFamGT7",
+          "author": "@jiaxind52",
+          "summary": "胖老爹有什麼推薦的？突然好想吃（台北市）",
+          "mentionIds": [
+            "post",
+            "reply:18130117246896606",
+            "reply:18145544191624016"
+          ],
+          "lastMentionedAt": "2026-12-11T23:37:34.000Z",
+          "likes": 271
         }
       ],
       "note": "再選一次他還是選胖老爹。分店未定，地圖暫標於縣市中心。",
@@ -4750,18 +4762,21 @@
       ],
       "mentions": 1,
       "postCount": 1,
-      "totalLikes": 2037,
-      "lastMentionedAt": "2026-12-11T00:00:00+08:00",
+      "totalLikes": 3232,
+      "lastMentionedAt": "2026-12-11T06:28:20.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@zeke_6973/post/Dgz8ZeXoOiW",
           "author": "@zeke_6973",
           "summary": "2026-12-11 · 芋頭與小涼圓好吃，豆花香",
           "kind": "special-account",
-          "mentionIds": [],
+          "mentionIds": [
+            "post"
+          ],
           "estimatedThrough": "2026-12-11T22:52:08Z",
-          "unverified": 1,
-          "likes": 2037
+          "unverified": 0,
+          "likes": 3232,
+          "lastMentionedAt": "2026-12-11T06:28:20.000Z"
         }
       ],
       "note": "芋頭與小涼圓好吃，豆花香",
@@ -6099,6 +6114,356 @@
       ],
       "note": "他列入推薦名單",
       "locationPrecision": "township"
+    },
+    {
+      "county": "台南市",
+      "township": "北區",
+      "id": "shop-9f1285a9f318b300",
+      "name": "銀絲作對",
+      "lat": 23.01092964522774,
+      "lng": 120.20609482566567,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-12T00:36:43.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@insj168/post/Dg1CBUYklO8",
+          "author": "@insj168",
+          "summary": "假日早晨各位早安，顆顆炭烤銀絲卷又與你妳相見囉。第一次吃建議來顆內餡鹹口味，早餐/午餐/下午茶，銅板價小吃。#台南北區",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-12T00:36:43.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-46756378250beb9b",
+      "name": "TUPA coffee",
+      "lat": 22.980306588845654,
+      "lng": 120.22739989013503,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 7,
+      "lastMentionedAt": "2026-12-12T00:29:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@coofootra/post/Dg1BKPiE84e",
+          "author": "@coofootra",
+          "summary": "原型1號宅真的太美了！台南東區藏著這麼美的建築，以RC+CLT混合建構打造的實驗住宅，一樓還有台南知名TUPA coffee的手沖，非常值得前往欣賞享受。",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-12T00:29:11.000Z",
+          "likes": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "中山區",
+      "id": "shop-89fe5e0a8be36fdd",
+      "name": "湯包洪",
+      "lat": 25.07012328145266,
+      "lng": 121.53738141985198,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-12T00:25:34.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tangbaohung/post/Dg1AvZWHbVi",
+          "author": "@tangbaohung",
+          "summary": "不用開鍋，也能吃到麻辣鍋。一口咬下，麻辣湯汁直接在嘴裡爆開。敢吃辣的，這顆一定要試。湯包洪 TANG BAO HUNG｜台北市中山區合江街18號 #麻辣湯包 #台北美食 #中山區美食",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-12T00:25:34.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "中山區",
+      "id": "shop-ee8fe2624f2d182e",
+      "name": "Haven Bar 寓酒館",
+      "lat": 25.072873186083772,
+      "lng": 121.54100024948501,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-11T18:34:50.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@haven.bar_ibasho/post/Dg0YmvWmabQ",
+          "author": "@haven.bar_ibasho",
+          "summary": "聖誕節快到了！來 Haven Bar 喝杯小酒、聊聊天，感受暖暖的聖誕氣氛吧！12/18、12/19聖誕特別活動，當日來店玩旋轉輪盤，四人同行招待炸薯條。Haven Bar 寓酒館，台北市中山區林森北路133巷15號，20:00～02:00。",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-11T18:34:50.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "田寮區",
+      "id": "shop-fe2c81cbf329a654",
+      "name": "雷達土雞城",
+      "lat": 22.867410118257418,
+      "lng": 120.39592908064394,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-12T00:08:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@neo__5288/post/Dg0-zAVk36z",
+          "author": "@neo__5288",
+          "summary": "雷達土雞城 大崗山藍色招牌 雷達土雞。古早味道 | 夕陽品茗 | 百萬夜景 | 景觀餐廳。感謝電視台節目採訪。訂位電話 07-6361916，地圖搜尋雷達土雞城。（高雄市田寮區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-12T00:08:33.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "中和區",
+      "id": "shop-717e0dbd47591e2b",
+      "name": "傳香痛風滷肉飯",
+      "lat": 24.99058334935531,
+      "lng": 121.49104566186007,
+      "locationPrecision": "township",
+      "categories": [
+        "滷肉飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-11T20:42:26.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tx._0101/post/Dg0nNdJErY-",
+          "author": "@tx._0101",
+          "summary": "天氣冷冷的，不想出門吃飯嗎？傳香幫你把熱騰騰的美食送到家！招牌痛風滷肉飯、現烤鮮魚、奶油白蝦、九層塔炒蛤蜊。傳香痛風滷肉飯 × 宵夜烤魚，新北市中和區保健路19巷1號，17:00－凌晨02:00，每週一公休。",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-11T20:42:26.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "中西區",
+      "id": "shop-a9b6b2159310cbea",
+      "name": "双生綠豆沙牛奶",
+      "lat": 22.996430604257267,
+      "lng": 120.19486950484475,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 228,
+      "lastMentionedAt": "2026-12-11T14:13:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jinduiyu/post/Dgzitk8EQrr",
+          "author": "@jinduiyu",
+          "summary": "双生好喝（台南市中西區）",
+          "mentionIds": [
+            "reply:17927440974222432"
+          ],
+          "lastMentionedAt": "2026-12-11T14:13:03.000Z",
+          "likes": 228
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "中西區",
+      "id": "shop-255a6f083ff1cd97",
+      "name": "福記肉圓",
+      "lat": 22.992811347371635,
+      "lng": 120.19303605706874,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 228,
+      "lastMentionedAt": "2026-12-11T12:28:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jinduiyu/post/Dgzitk8EQrr",
+          "author": "@jinduiyu",
+          "summary": "之前住晶英酒店的時候，往台南美術館的方向散步，剛好發現福記肉圓就進去吃吃看了。（台南市中西區）",
+          "mentionIds": [
+            "reply:18089877524706285"
+          ],
+          "lastMentionedAt": "2026-12-11T12:28:37.000Z",
+          "likes": 228
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "信義區",
+      "id": "shop-e930f303a0e1fb2c",
+      "name": "大方牛肋麵",
+      "lat": 25.033626317998017,
+      "lng": 121.57479495307851,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4197,
+      "lastMentionedAt": "2026-12-11T20:31:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yokunn_/post/DgzmnVik3t1",
+          "author": "@yokunn_",
+          "summary": "貴又難等 雷 推薦旁邊大方牛肋麵（台北市信義區）",
+          "mentionIds": [
+            "reply:18101261048246082"
+          ],
+          "lastMentionedAt": "2026-12-11T20:31:58.000Z",
+          "likes": 4197
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "信義區",
+      "id": "shop-82bf154a85f84975",
+      "name": "查記麵館",
+      "lat": 25.03082514305333,
+      "lng": 121.56873213168537,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 4197,
+      "lastMentionedAt": "2026-12-11T15:18:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yokunn_/post/DgzmnVik3t1",
+          "author": "@yokunn_",
+          "summary": "幫你查了，台北 查記的皮蛋抄手麵（台北市信義區）",
+          "mentionIds": [
+            "reply:18118936133136186",
+            "reply:18148570435607011",
+            "reply:18351714142282383"
+          ],
+          "lastMentionedAt": "2026-12-11T15:18:13.000Z",
+          "likes": 4197
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "信義區",
+      "id": "shop-aa3367f1290b8bc9",
+      "name": "烏弄",
+      "lat": 25.031903955901427,
+      "lng": 121.57099219119554,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4197,
+      "lastMentionedAt": "2026-12-11T13:23:24.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yokunn_/post/DgzmnVik3t1",
+          "author": "@yokunn_",
+          "summary": "隔壁的烏弄跟對面的蟬吃茶都好好喝！！！！（台北市信義區）",
+          "mentionIds": [
+            "reply:18168560227498753"
+          ],
+          "lastMentionedAt": "2026-12-11T13:23:24.000Z",
+          "likes": 4197
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "信義區",
+      "id": "shop-407341a597e3c16d",
+      "name": "蟬吃茶",
+      "lat": 25.029012310215915,
+      "lng": 121.56994499504083,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4197,
+      "lastMentionedAt": "2026-12-11T13:23:24.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yokunn_/post/DgzmnVik3t1",
+          "author": "@yokunn_",
+          "summary": "隔壁的烏弄跟對面的蟬吃茶都好好喝！！！！（台北市信義區）",
+          "mentionIds": [
+            "reply:18168560227498753"
+          ],
+          "lastMentionedAt": "2026-12-11T13:23:24.000Z",
+          "likes": 4197
+        }
+      ],
+      "note": ""
     }
   ]
 }
