@@ -13,6 +13,7 @@
   /* Four-pixel rhythm for controls, reading groups, and panel edges. */
   --gap:8px; --inset:16px; --section:24px; --target:44px;
   --page-edge:clamp(20px,3.15vw,52px);
+  --list-width:clamp(324px,29vw,410px);
   --sans:"Atlas Sans","Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;
   --serif:"Atlas Serif","Noto Serif TC","Songti TC",serif;
   font:16px/1.55 var(--sans); color:var(--ink); background:var(--paper);
@@ -72,7 +73,9 @@ h1 { font:800 clamp(30px,2.7vw,40px)/1.3 var(--serif); letter-spacing:-.035em }
 .metrics strong { display:block; font:600 25px/1.05 Georgia,var(--serif); font-variant-numeric:lining-nums tabular-nums }
 .metrics small { display:block; color:var(--soft); margin-top:4px; font-size:12px }
 
-.toolbar { position:relative; z-index:750; display:grid; grid-template-columns:minmax(180px,1fr) auto; gap:12px; padding:10px 12px; border:1px solid var(--line); border-bottom:0; border-radius:var(--radius) var(--radius) 0 0; background:var(--card) }
+/* Leaflet places its controls at 1000. */
+.toolbar,.popover { z-index:1100 }
+.toolbar { position:relative; display:grid; grid-template-columns:minmax(180px,1fr) auto; gap:12px; padding:10px 12px; border:1px solid var(--line); border-bottom:0; border-radius:var(--radius) var(--radius) 0 0; background:var(--card) }
 .search,.select-wrap,.filter-btn,.mobile-filter { min-height:var(--target); border:1px solid var(--control-line); border-radius:7px; background:var(--card); gap:8px; font-size:14px }
 .search { flex:1 1 180px; padding:0 12px; background:var(--field); color:var(--soft) }
 .search:focus-within { outline:2px solid var(--focus); outline-offset:1px }
@@ -85,7 +88,7 @@ h1 { font:800 clamp(30px,2.7vw,40px)/1.3 var(--serif); letter-spacing:-.035em }
 .select-wrap select { padding:0 33px }
 .select-wrap>svg:first-child { margin-left:11px }
 .select-wrap>svg:last-child,.sort>svg:last-child { margin-left:auto; margin-right:10px; width:14px; height:14px }
-.filter-block { position:relative; min-width:0 }
+.filter-block { min-width:0 }
 .filter-btn { width:100%; padding:0 12px; gap:8px; justify-content:flex-start; white-space:nowrap }
 .filter-btn>svg:last-child { margin-left:auto; width:14px; height:14px }
 .filter-btn:hover,.map-btn:hover,button.area-label:hover,.select-wrap:hover,.mobile-filter:hover { background:var(--field) }
@@ -96,10 +99,10 @@ h1 { font:800 clamp(30px,2.7vw,40px)/1.3 var(--serif); letter-spacing:-.035em }
 .reset { justify-content:center; gap:6px; padding:8px; font-size:13px; color:var(--accent); white-space:nowrap }
 .reset:disabled { color:var(--soft); opacity:.7 }
 .mobile-filter,#drawer-handle { display:none }
-.popover { position:absolute; top:calc(100% + 7px); left:0; width:min(360px,84vw); max-height:min(348px,48dvh); overscroll-behavior:contain; overflow:auto; padding:18px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px #222e211e }
+/* Anchor below the whole toolbar and leave the live result count visible. */
+.popover { position:absolute; top:100%; right:var(--list-width); width:320px; max-height:min(280px,40dvh); overscroll-behavior:contain; overflow:auto; padding:12px; background:var(--card); border:1px solid var(--line); border-radius:10px; box-shadow:0 8px 28px #222e211e }
 .popover h2 { font-size:16px; margin-bottom:12px }
-#category-panel { left:auto; right:0 }
-.advanced { left:auto; right:0; width:235px }
+.advanced { right:0; width:min(235px,calc(var(--list-width) - 168px)); max-height:min(348px,48dvh) }
 .advanced label { display:block; font-size:13px; color:var(--soft); margin:10px 0 0 }
 .advanced input,.advanced select { display:block; width:100%; border:1px solid var(--line); border-radius:6px; min-height:44px; padding:7px 10px; background:var(--field); margin-top:4px }
 .chips { display:flex; flex-wrap:wrap; gap:6px }
@@ -111,7 +114,7 @@ h1 { font:800 clamp(30px,2.7vw,40px)/1.3 var(--serif); letter-spacing:-.035em }
 .chips button[aria-pressed=true],.empty button { background:var(--action); border-color:var(--action); color:var(--on-action) }
 .empty button { min-height:44px; padding:6px 16px }
 main#explore { height:calc(100dvh - var(--bar-height) - env(safe-area-inset-top) - 1px); display:grid; grid-template-rows:auto auto minmax(300px,1fr) auto }
-.workspace { min-height:0; display:grid; grid-template-columns:minmax(0,1fr) clamp(324px,29vw,410px); border:1px solid var(--line); border-radius:0 0 var(--radius) var(--radius); background:var(--card) }
+.workspace { min-height:0; display:grid; grid-template-columns:minmax(0,1fr) var(--list-width); border:1px solid var(--line); border-radius:0 0 var(--radius) var(--radius); background:var(--card) }
 .map-shell,#list-panel { min-width:0; min-height:0; overflow:hidden; position:relative }
 .map-shell { border-end-start-radius:calc(var(--radius) - 1px) }
 #list-panel { border-inline-start:1px solid var(--line); border-end-end-radius:calc(var(--radius) - 1px); background:var(--card) }

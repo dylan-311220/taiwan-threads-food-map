@@ -85,12 +85,13 @@ function showFilters(open: boolean) {
   else setDrawer(false);
 }
 filters.onclick = () => showFilters(filters.getAttribute("aria-expanded") !== "true");
+// Capture outside clicks before Leaflet can stop them from bubbling.
 document.addEventListener("click", (event) => {
   const target = event.target;
   if (!(target instanceof Element)) return;
-  if (!target.closest(".filter-block, .select-wrap") && target !== filters && !filters.contains(target)) closePopovers();
+  if (!target.closest(".filter-block, #filter-toggle")) closePopovers();
   if (mobile.matches && !target.closest(".toolbar")) showFilters(false);
-});
+}, { capture: true });
 document.addEventListener("keydown", (event) => {
   if (event.key !== "Escape") return;
   const expanded = document.querySelector<HTMLButtonElement>(".filter-btn[aria-expanded=true]");
@@ -131,10 +132,6 @@ function changeCounty() {
   townChoices.clear();
   closePopovers();
   byId("town-block").hidden = !county.value;
-  if (county.value) {
-    byId("town-panel").hidden = false;
-    byId("town-toggle").setAttribute("aria-expanded", "true");
-  }
   chips(
     "town-chips",
     (townships[county.value as County] ?? []).map((t) => t[0]),

@@ -45,7 +45,105 @@ async function hit(page: Page, selector: string) {
   await control.click({ trial: true });
 }
 
+async function resultCount(page: Page) {
+  const count = Number.parseInt(await page.innerText("#result-count"), 10);
+  assert.equal(await page.locator(".shop-card").count(), count);
+  return count;
+}
+
+async function checkDesktopPanel(page: Page, name: string) {
+  const panel = page.locator(".popover:visible");
+  assert.equal(await panel.getAttribute("id"), name + "-panel");
+  assert.equal(await page.getAttribute("#" + name + "-toggle", "aria-expanded"), "true");
+  assert.ok(await panel.evaluate(el => {
+    const top = el.getBoundingClientRect().top;
+    return [...document.querySelectorAll("#county, .filter-btn, #reset")]
+      .every(button => button.getBoundingClientRect().bottom <= top);
+  }), "篩選面板應在所有篩選按鈕下方");
+  assert.ok(await panel.evaluate(el => {
+    const panel = el.getBoundingClientRect();
+    const count = document.querySelector("#result-count")!.getBoundingClientRect();
+    return panel.right <= count.left || panel.left >= count.right;
+  }), "篩選面板不應遮住結果數量");
+}
+
 try {
+  for (const width of [1440, 1024]) {
+    await check("桌機依序篩選縣市、鄉鎮市區、美食類別與討論度 " + width, async p => {
+      const total = await resultCount(p);
+      assert.equal(total, data.shops.length);
+      await p.click("#county");
+      await p.keyboard.press("ArrowDown");
+      await p.keyboard.press("Enter");
+      assert.equal(await p.inputValue("#county"), "台北市");
+      assert.ok(await p.isVisible("#town-toggle"));
+      assert.ok(await p.isHidden("#town-panel"), "選擇縣市不應自動展開鄉鎮市區");
+      assert.equal(await p.getAttribute("#town-toggle", "aria-expanded"), "false");
+      const county = await resultCount(p);
+      assert.ok(county > 0 && county < total);
+
+      await p.click("#town-toggle");
+      await checkDesktopPanel(p, "town");
+      await p.getByRole("button", { name: "信義區", exact: true }).click();
+      await checkDesktopPanel(p, "town");
+      const town = await resultCount(p);
+      assert.ok(town > 0 && town < county);
+
+      await p.click("#category-toggle");
+      await checkDesktopPanel(p, "category");
+      assert.ok(await p.isHidden("#town-panel"));
+      await p.getByRole("button", { name: "牛肉麵", exact: true }).click();
+      await checkDesktopPanel(p, "category");
+      const category = await resultCount(p);
+      assert.ok(category > 0 && category < town);
+
+      await p.click("#advanced-toggle");
+      await p.click("#mentions");
+      await p.keyboard.press("ControlOrMeta+a");
+      await p.keyboard.press("3");
+      await checkDesktopPanel(p, "advanced");
+      const advanced = await resultCount(p);
+      assert.ok(advanced > 0 && advanced < category);
+      await p.click("#reset");
+      assert.equal(await resultCount(p), total);
+      assert.ok(await p.isHidden("#town-toggle"));
+      assert.equal(await p.locator(".popover:visible").count(), 0);
+
+      await p.click("#category-toggle");
+      await checkDesktopPanel(p, "category");
+      await p.click("#map", { position: { x: 30, y: 150 } });
+      assert.ok(await p.isHidden("#category-panel"));
+    }, width);
+  }
+
+  await check("桌機重按、Escape 與點選縣市選單都能關閉面板", async p => {
+    await p.click("#category-toggle");
+    await checkDesktopPanel(p, "category");
+    await p.click("#category-toggle");
+    assert.ok(await p.isHidden("#category-panel"));
+    await p.click("#advanced-toggle");
+    await p.click("#mentions");
+    await p.keyboard.press("Escape");
+    assert.ok(await p.isHidden("#advanced-panel"));
+    assert.equal(await p.evaluate(() => document.activeElement?.id), "advanced-toggle");
+    await p.click("#category-toggle");
+    await p.click("#county");
+    assert.ok(await p.isHidden("#category-panel"));
+  });
+
+  await check("手機展開篩選後可連續選取美食類別", async p => {
+    const total = await resultCount(p);
+    await p.click("#filter-toggle");
+    await p.click("#category-toggle");
+    await p.getByRole("button", { name: "牛肉麵", exact: true }).click();
+    const first = await resultCount(p);
+    assert.ok(first > 0 && first < total);
+    await p.getByRole("button", { name: "炸雞", exact: true }).click();
+    assert.ok(await resultCount(p) > first);
+    assert.equal(await p.locator("#category-chips [aria-pressed=true]").count(), 2);
+    assert.ok(await p.isVisible("#category-panel"));
+  }, 390, 844);
+
   for (const [width, height] of [[1366, 800], [390, 844], [320, 568]]) {
     await check("店家列表與彈窗只有文字和介面圖示 " + width, async p => {
       if (width < 900) await p.click("#drawer-handle");
@@ -146,6 +244,7 @@ try {
     assert.equal(await p.locator(".shop-card").count(), 3);
     await p.click("#reset");
     await p.selectOption("#county", "台南市");
+    await p.click("#town-toggle");
     await p.getByRole("button", { name: "善化區", exact: true }).click();
     await p.click("#category-toggle");
     await p.locator("#category-chips button", { hasText: "牛肉湯" }).click();
