@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T00:36:43.000Z",
+  "updatedAt": "2026-12-12T03:52:46.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -4762,7 +4762,7 @@
       ],
       "mentions": 1,
       "postCount": 1,
-      "totalLikes": 3232,
+      "totalLikes": 3935,
       "lastMentionedAt": "2026-12-11T06:28:20.000Z",
       "sources": [
         {
@@ -4775,7 +4775,7 @@
           ],
           "estimatedThrough": "2026-12-11T22:52:08Z",
           "unverified": 0,
-          "likes": 3232,
+          "likes": 3935,
           "lastMentionedAt": "2026-12-11T06:28:20.000Z"
         }
       ],
@@ -6461,6 +6461,180 @@
           ],
           "lastMentionedAt": "2026-12-11T13:23:24.000Z",
           "likes": 4197
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "中西區",
+      "id": "shop-96b0ed514434c3d0",
+      "name": "達可波",
+      "lat": 22.995910424200808,
+      "lng": 120.19648921950103,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-12T03:52:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pengu.38431/post/Dg1YdS0GMZP",
+          "author": "@pengu.38431",
+          "summary": "今日午餐吃達可波：白醬雞肉燉飯、墨魚蝦仁燉飯，份量足、口味特別，薯片與薯塊是外面吃不到的味道。（台南市中西區青年路129號）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-12T03:52:46.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "北區",
+      "id": "shop-5d5416858350fa10",
+      "name": "小食怪現炸卡哩",
+      "lat": 23.00913197985809,
+      "lng": 120.20305577782864,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-12T03:45:24.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kari.kari_2024/post/Dg1XO5bkirr",
+          "author": "@kari.kari_2024",
+          "summary": "小食怪現炸卡哩攤位在台南市北區和緯黃昏市場，戶外停車場外牆4格。",
+          "mentionIds": [
+            "reply:17945750787401486"
+          ],
+          "lastMentionedAt": "2026-12-12T03:45:24.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-d0b16679e3254b3c",
+      "name": "鮨跡日本料理",
+      "lat": 25.01391649271382,
+      "lng": 121.45700202944991,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-12T03:33:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shi_binghong/post/Dg1WOd0D1zk",
+          "author": "@shi_binghong",
+          "summary": "鮨跡日本料理深夜生魚片，21:00－24:00，新北市板橋區文化路二段410巷10號。明太子鮭魚握壽司、綜合生魚片、丼飯。",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-12T03:33:16.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "新莊區",
+      "id": "shop-2dfe6a5c379c90cc",
+      "name": "吃甜。時",
+      "lat": 25.033677618066683,
+      "lng": 121.43617830853742,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-12T03:29:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@c_kinkikids78/post/Dg1VwSekhDR",
+          "author": "@c_kinkikids78",
+          "summary": "草莓季開跑，吃甜。時開放訂購草莓蛋糕。#新莊甜點 #新莊美食 #幸福站美食 #新北甜點 #新北美食（新北市新莊區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-12T03:29:11.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "信義區",
+      "id": "shop-edaa4c4dcfb2364d",
+      "name": "泰香泰式料理",
+      "lat": 25.03374872587167,
+      "lng": 121.57023638132296,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-12T03:02:24.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@taixiangtaishiliaoli/post/Dg1SsKljEwl",
+          "author": "@taixiangtaishiliaoli",
+          "summary": "週六的泰香泰式料理，客人比較有時間坐下來慢慢點幾道菜一起分著吃。信義區美食 #泰式料理（台北市信義區忠孝東路五段524巷16號）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-12T03:02:24.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-5c0dc12e9efa2d29",
+      "name": "暖暖窩義式廚房",
+      "lat": 25.01072705195697,
+      "lng": 121.45948233768216,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 10,
+      "lastMentionedAt": "2026-12-12T03:31:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zhi_07_04/post/Dg1JIiQk5bP",
+          "author": "@zhi_07_04",
+          "summary": "歡迎來到板橋暖暖窩義式廚房，餐點好吃，還有特色私房料理。新北市板橋區文化路一段286巷16號一樓，新埔捷運站2號出口步行5分鐘。",
+          "mentionIds": [
+            "reply:18124226363003958"
+          ],
+          "lastMentionedAt": "2026-12-12T03:31:01.000Z",
+          "likes": 10
         }
       ],
       "note": ""
