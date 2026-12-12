@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T03:52:46.000Z",
+  "updatedAt": "2026-12-12T05:06:21.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -6635,6 +6635,3800 @@
           ],
           "lastMentionedAt": "2026-12-12T03:31:01.000Z",
           "likes": 10
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "中區",
+      "id": "shop-6ebd150fc8c36e37",
+      "name": "牛肉宋",
+      "lat": 24.141258046082246,
+      "lng": 120.67769582970932,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老賴奶茶、牛肉宋、繼光香香雞、黃記鵝肉、金之園草袋飯（台中市中區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "中區",
+      "id": "shop-155593ea8f739579",
+      "name": "繼光香香雞",
+      "lat": 24.138813306630045,
+      "lng": 120.68116458686198,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老賴奶茶、牛肉宋、繼光香香雞、黃記鵝肉、金之園草袋飯（台中市中區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "中區",
+      "id": "shop-80836e8f969842bc",
+      "name": "老賴奶茶",
+      "lat": 24.141744045929656,
+      "lng": 120.6801431326772,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老賴奶茶、牛肉宋、繼光香香雞、黃記鵝肉、金之園草袋飯（台中市中區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "中區",
+      "id": "shop-72813c4158d33bee",
+      "name": "金之園草袋飯",
+      "lat": 24.141361013962005,
+      "lng": 120.6787675928893,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老賴奶茶、牛肉宋、繼光香香雞、黃記鵝肉、金之園草袋飯（台中市中區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "中區",
+      "id": "shop-c34d3a293121a0d6",
+      "name": "黃記鵝肉",
+      "lat": 24.143570337224382,
+      "lng": 120.67871034103915,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-09T02:18:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老賴奶茶、牛肉宋、繼光香香雞、黃記鵝肉、金之園草袋飯（台中市中區）",
+          "mentionIds": [
+            "post",
+            "reply:18125217950096736"
+          ],
+          "lastMentionedAt": "2026-12-09T02:18:55.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-23fb9607929da114",
+      "name": "吉仕燒臘",
+      "lat": 24.156233855954834,
+      "lng": 120.6812323727779,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-09T09:38:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "到底是誰說吉仕燒臘好吃的==？",
+          "mentionIds": [
+            "reply:17964749172256859",
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-09T09:38:42.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-ff40dda808a089be",
+      "name": "金樽葡萄酒餐酒館",
+      "lat": 24.147429598687726,
+      "lng": 120.66723100556955,
+      "locationPrecision": "township",
+      "categories": [
+        "餐酒館"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T22:54:50.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "西區 推薦平價版 篤行路一品香\n中高價位 金樽葡萄酒餐酒館",
+          "mentionIds": [
+            "reply:17982478605152998"
+          ],
+          "lastMentionedAt": "2026-12-08T22:54:50.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "霧峰區",
+      "id": "shop-9dbcdae68b99e924",
+      "name": "吳家莊頂級牛肉麵",
+      "lat": 24.044303115129317,
+      "lng": 120.72253559548334,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T23:21:45.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "吳家莊頂級牛肉麵\n濃香臭豆腐\n卡壩卷\n潮州羅燒酒雞\n鴨信薑母雞\n小園火鍋\n加分火鍋\n石蜜園便當\n金大元便當\n霧峰老牌羊肉\n久流麵攤",
+          "mentionIds": [
+            "reply:18128964100910537"
+          ],
+          "lastMentionedAt": "2026-12-08T23:21:45.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "霧峰區",
+      "id": "shop-7e64b665cb301937",
+      "name": "小園火鍋",
+      "lat": 24.043446046387427,
+      "lng": 120.72153742656596,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T23:21:45.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "吳家莊頂級牛肉麵\n濃香臭豆腐\n卡壩卷\n潮州羅燒酒雞\n鴨信薑母雞\n小園火鍋\n加分火鍋\n石蜜園便當\n金大元便當\n霧峰老牌羊肉\n久流麵攤",
+          "mentionIds": [
+            "reply:18128964100910537"
+          ],
+          "lastMentionedAt": "2026-12-08T23:21:45.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "霧峰區",
+      "id": "shop-efe00c1fcf30b3fc",
+      "name": "加分火鍋",
+      "lat": 24.046549182116426,
+      "lng": 120.71688144121462,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T23:21:45.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "吳家莊頂級牛肉麵\n濃香臭豆腐\n卡壩卷\n潮州羅燒酒雞\n鴨信薑母雞\n小園火鍋\n加分火鍋\n石蜜園便當\n金大元便當\n霧峰老牌羊肉\n久流麵攤",
+          "mentionIds": [
+            "reply:18128964100910537"
+          ],
+          "lastMentionedAt": "2026-12-08T23:21:45.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-cc443e84a0779ad4",
+      "name": "一力發",
+      "lat": 24.146035473411153,
+      "lng": 120.66287943770504,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-09T05:48:20.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "🤗 這份清單太用心了！西區向上市場自薦補充一家 1999 年開到現在的老店「一力發」🍱 從以前的排骨酥麵🍜賣到現在的肉排跟雞腿便當，很多老客都是從學生吃到變爸媽，歡迎收進清單 👍",
+          "mentionIds": [
+            "reply:18137569606783504"
+          ],
+          "lastMentionedAt": "2026-12-09T05:48:20.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-fbf4332000b8285e",
+      "name": "向上豆花",
+      "lat": 24.147339448386358,
+      "lng": 120.66256797055009,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T22:29:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "按商圈分好方便，下午走草悟道可以先吃向上豆花，晚上再去吃爌肉飯。",
+          "mentionIds": [
+            "reply:18356426296269824",
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T22:29:07.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-c981d3bfaa24327a",
+      "name": "活力印度餐廳",
+      "lat": 24.14595995651179,
+      "lng": 120.66696002059967,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T22:17:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "別這樣～西區美食也需要大家的照顧跟支持🙏🙏🙏 \n\n喜歡印度料理的話也可以試試看 活力印度餐廳，很好吃！乾淨而且環境舒適🫰🏻",
+          "mentionIds": [
+            "reply:18356808547248568"
+          ],
+          "lastMentionedAt": "2026-12-08T22:17:40.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-19b5bc32b2351b68",
+      "name": "三佳牛肉烤餅",
+      "lat": 24.155952937361718,
+      "lng": 120.68227604409857,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-5d5067a1c7a5c8ec",
+      "name": "丞星丞雞肉飯",
+      "lat": 24.15780155260548,
+      "lng": 120.67996364614328,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-f09f360c5aae97b8",
+      "name": "傻瓜麵",
+      "lat": 24.161829583428702,
+      "lng": 120.67860786678874,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-0ad738ff677f4c57",
+      "name": "吳記脆皮肉圓",
+      "lat": 24.155546406500346,
+      "lng": 120.67868851071945,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-2e70c5c3082afe70",
+      "name": "好吃河粉",
+      "lat": 24.156519794766158,
+      "lng": 120.68253762951095,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-6e72cd4e72418980",
+      "name": "小林牛肉麵",
+      "lat": 24.15827003509575,
+      "lng": 120.68274388570993,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-6a0ef0b3a2f1ad0f",
+      "name": "尚牛二館",
+      "lat": 24.158149977111467,
+      "lng": 120.68371171969176,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 30531,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        },
+        {
+          "url": "https://www.threads.com/@meetjp_smile/post/DTX70CPEoDo",
+          "author": "@meetjp_smile",
+          "summary": "好啦是我偷懶，只給三家被抓包了，補上後面幾名：\n\n4. 尚牛二館 - 溫體牛火鍋回訪率超高\n5. 淇里思印度餐廳 - 台中印度菜天花板\n6. 阿裕壽司 - 平價但每次都忍不住加點\n\n要把這6家湊滿10家，你心中還有哪幾家一定要進榜？我幫你一起排。",
+          "mentionIds": [
+            "reply:18416489608092085"
+          ],
+          "lastMentionedAt": "2026-12-06T14:39:20.000Z",
+          "likes": 29162
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-31c38fab7d3f6040",
+      "name": "幸發亭冰店",
+      "lat": 24.156610692759596,
+      "lng": 120.68105848096437,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-a094675024a9fb7e",
+      "name": "李氏蒸餃專家",
+      "lat": 24.159640875104905,
+      "lng": 120.67995499427786,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-93f167c350fca763",
+      "name": "東海素食",
+      "lat": 24.159295334554056,
+      "lng": 120.67996727779048,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-036ce8b4528138ba",
+      "name": "洪良記",
+      "lat": 24.155343568322273,
+      "lng": 120.683493073167,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-21a3e3a0fcce1390",
+      "name": "清水排骨酥麵",
+      "lat": 24.156169768062867,
+      "lng": 120.68335421606774,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-6ff774865d4d6a02",
+      "name": "湖南味",
+      "lat": 24.158311585412378,
+      "lng": 120.68031623636224,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-f7f200b2dd0db53e",
+      "name": "竹亮紅豆餅",
+      "lat": 24.1620298580911,
+      "lng": 120.67714901274128,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-84d0b04c9bd38501",
+      "name": "老向的店",
+      "lat": 24.158881647211416,
+      "lng": 120.68195069123368,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-ad1bcaa99079b5c6",
+      "name": "莊董河粉",
+      "lat": 24.159983424887464,
+      "lng": 120.68267157320516,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-46b3864c52a5a451",
+      "name": "阿嬤肉包",
+      "lat": 24.15718321126116,
+      "lng": 120.68080223620966,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-c5bd6394a696bbed",
+      "name": "馨香泡沫紅茶",
+      "lat": 24.16065698863203,
+      "lng": 120.67985288090333,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-0b40ccf289d35445",
+      "name": "龍哥鹹酥雞",
+      "lat": 24.15555762188144,
+      "lng": 120.68273405889981,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-21d8fd949b5e2d71",
+      "name": "龍記滷味",
+      "lat": 24.15617542915999,
+      "lng": 120.68406388265811,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：老向的店、吉仕燒臘、小林牛肉麵、丞星丞雞肉飯、龍哥鹹酥雞、傻瓜麵、莊董河粉、好吃河粉、馨香泡沫紅茶、東海素食、阿嬤肉包、竹亮紅豆餅、洪良記、清水排骨酥麵、幸發亭冰店、三佳牛肉烤餅、龍記滷味、李氏蒸餃專家、湖南味、尚牛二館、吳記脆皮肉圓（台中市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-1f7126144c7d4835",
+      "name": "仁室咖哩",
+      "lat": 24.141309739070724,
+      "lng": 120.66221121461814,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-16a1a3cf05c93d8c",
+      "name": "今日蜜麻花",
+      "lat": 24.141068768596934,
+      "lng": 120.66564920958267,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-a68367b62549e308",
+      "name": "哞一河粉",
+      "lat": 24.145003124284734,
+      "lng": 120.6640058892195,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-00778436973a6f71",
+      "name": "嗎哪關東煮",
+      "lat": 24.14046271076524,
+      "lng": 120.66478519798581,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-f0636e591fa1ce2f",
+      "name": "夜間部爌肉飯",
+      "lat": 24.147023174639507,
+      "lng": 120.66418736476692,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-708a3f8f84f76e65",
+      "name": "泰德牛排",
+      "lat": 24.143527286945908,
+      "lng": 120.66290795681697,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-5c0c3f91e25e6ffa",
+      "name": "美村路北平烤鴨",
+      "lat": 24.142966945143815,
+      "lng": 120.66290817044327,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-57c5b0d3af96933e",
+      "name": "讚讚甜點",
+      "lat": 24.142849984740977,
+      "lng": 120.66600511100938,
+      "locationPrecision": "township",
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-357d0c37a1255fe7",
+      "name": "龍品魚丸",
+      "lat": 24.141912592507822,
+      "lng": 120.6615040047303,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西屯區",
+      "id": "shop-e52e278e5dc01c06",
+      "name": "九合脆皮烤鴨",
+      "lat": 24.185856727702753,
+      "lng": 120.62432158999007,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：九合脆皮烤鴨、明倫蛋餅（台中市西屯區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西屯區",
+      "id": "shop-995b80942830a628",
+      "name": "明倫蛋餅",
+      "lat": 24.183783377584497,
+      "lng": 120.62675586175325,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：九合脆皮烤鴨、明倫蛋餅（台中市西屯區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-af1b9847859b5d85",
+      "name": "吉塔娜娜",
+      "lat": 24.78651811322194,
+      "lng": 121.18729389715419,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-3af0e9a641c71433",
+      "name": "曾家牛肉麵",
+      "lat": 24.78334159685664,
+      "lng": 121.1895189219501,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-977695a84ca61523",
+      "name": "林祖媽灶咖",
+      "lat": 24.785871573205156,
+      "lng": 121.18722222552833,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-45ca13375df02cf2",
+      "name": "源式仙草",
+      "lat": 24.783638323796442,
+      "lng": 121.18365541390096,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-41e6ec729bc7d7d3",
+      "name": "炒翻天",
+      "lat": 24.78353193789578,
+      "lng": 121.18959540016785,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-2d2382b8ea2c4783",
+      "name": "轉角車子燒烤",
+      "lat": 24.782964225986113,
+      "lng": 121.18670439536125,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-dabe5c93844b3557",
+      "name": "關西囍冰室",
+      "lat": 24.787711322957197,
+      "lng": 121.1856613649195,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-8982b805a5d00b03",
+      "name": "關西水餃店",
+      "lat": 24.785490036621653,
+      "lng": 121.18816186083771,
+      "locationPrecision": "township",
+      "categories": [
+        "水餃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-4a0d856847f9585b",
+      "name": "阿力香雞排",
+      "lat": 24.78375485694667,
+      "lng": 121.1867778828107,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-2a1beb3360d0ea2b",
+      "name": "龍記地瓜球",
+      "lat": 24.78288133897917,
+      "lng": 121.18956132677195,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-2d8978a1afd62e86",
+      "name": "今子食堂",
+      "lat": 24.99824512092775,
+      "lng": 121.29945849698635,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4421,
+      "lastMentionedAt": "2026-12-06T11:36:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@peishin_wu/post/DgmwxDjIHKW",
+          "author": "@peishin_wu",
+          "summary": "桃園慈文國中旁邊新開的韓式料理 \n老闆真的是韓國人喔  每到料理都很正宗韓式的味道 尤其是辣雞爪 超好吃\n\n📌今子食堂\n桃園市桃園區中正路747號 1樓（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T11:36:35.000Z",
+          "likes": 4421
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-10bdd8166c250c0e",
+      "name": "BACKHAUS 德式烘焙",
+      "lat": 24.835477694361792,
+      "lng": 120.99651869001298,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-8b45c7b266b1c435",
+      "name": "Baboş 土耳其炭火烤肉",
+      "lat": 24.838828209353778,
+      "lng": 120.99607050202182,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 635,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        },
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-02400bcf848a30ff",
+      "name": "Family Pizza",
+      "lat": 24.835081524376285,
+      "lng": 120.99093289616236,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-8d13b8514c69541e",
+      "name": "MANO MANO",
+      "lat": 24.838877557030592,
+      "lng": 120.99564997863737,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-0d7e3efee87a9b32",
+      "name": "三本柱食補炭烤薑母鴨",
+      "lat": 24.835388932631417,
+      "lng": 120.99233246890975,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-4a8f64db920553cb",
+      "name": "台灣阿成",
+      "lat": 24.837058742656595,
+      "lng": 120.99336780880446,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-cf6fa61741a6791e",
+      "name": "哈甜豬",
+      "lat": 24.84069209887846,
+      "lng": 120.99515158846418,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-6f091e2a9e5ae854",
+      "name": "小確幸紅豆餅",
+      "lat": 24.838056163881895,
+      "lng": 120.99143481116961,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-cdac16ae64af8dc9",
+      "name": "核桃蝸牛",
+      "lat": 24.840643926146335,
+      "lng": 120.99123015716793,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-378c95947782876d",
+      "name": "榅燻",
+      "lat": 24.836538883039598,
+      "lng": 120.99470008926528,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 635,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        },
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-6c279b5b992b5e40",
+      "name": "百分百豆花",
+      "lat": 24.837977335774777,
+      "lng": 120.99485806591898,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-4653c0ec21166152",
+      "name": "芝麻柚子",
+      "lat": 24.836942957198442,
+      "lng": 120.99588528801405,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 41,
+      "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@obui777/post/DgmcK8EE3YN",
+          "author": "@obui777",
+          "summary": "竹北美食推薦：\n1. 核桃蝸牛（市東公園附近，特殊的煙燻沙拉）\n2. 芝麻柚子（文化公園附近，黑咖哩跟豬排都很讚）\n3. 榅燻（牛胸肉好吃死了，離福德圖書館不遠）\n4. 哈甜豬（在星際圖書館附近，推戚風）\n5. 小確幸紅豆餅（國宴紅豆餅！）\n6. Baboş 土耳其炭火烤肉（小貴",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-06T08:36:36.000Z",
+          "likes": 41
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-611eecd027178712",
+      "name": "一鰭會",
+      "lat": 24.99965558861677,
+      "lng": 121.30263544060426,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1308,
+      "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eirian_tee/post/De_fQLxE03D",
+          "author": "@eirian_tee",
+          "summary": "最近想收集桃園藝文特區附近的美食\n\n目前吃過覺得不錯的有豚嶼、肉球尼尼、海丼、肥美、三冬、一鰭會、霧夜，還有自己私心超愛吃的鐵板燒哈哈哈\n\n大家有沒有私藏的愛店！！\n餐廳、咖啡廳、便當、小吃都可以\n\n拜託推薦給我 好吃的都想吃🤤（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+          "likes": 1308
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-1d053e4f1348f30a",
+      "name": "三冬",
+      "lat": 24.997793514915692,
+      "lng": 121.29786377660793,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 10558,
+      "lastMentionedAt": "2026-11-15T23:33:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eirian_tee/post/De_fQLxE03D",
+          "author": "@eirian_tee",
+          "summary": "最近想收集桃園藝文特區附近的美食\n\n目前吃過覺得不錯的有豚嶼、肉球尼尼、海丼、肥美、三冬、一鰭會、霧夜，還有自己私心超愛吃的鐵板燒哈哈哈\n\n大家有沒有私藏的愛店！！\n餐廳、咖啡廳、便當、小吃都可以\n\n拜託推薦給我 好吃的都想吃🤤（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+          "likes": 1308
+        },
+        {
+          "url": "https://www.threads.com/@pychixx/post/DVaQTLtEvl0",
+          "author": "@pychixx",
+          "summary": "古弟 三冬 牛山 鮨心",
+          "mentionIds": [
+            "reply:18440454538177664"
+          ],
+          "lastMentionedAt": "2026-11-15T23:33:39.000Z",
+          "likes": 9250
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-65f0fbd4baa0cff9",
+      "name": "海丼",
+      "lat": 24.99978739604791,
+      "lng": 121.30304603036545,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1308,
+      "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eirian_tee/post/De_fQLxE03D",
+          "author": "@eirian_tee",
+          "summary": "最近想收集桃園藝文特區附近的美食\n\n目前吃過覺得不錯的有豚嶼、肉球尼尼、海丼、肥美、三冬、一鰭會、霧夜，還有自己私心超愛吃的鐵板燒哈哈哈\n\n大家有沒有私藏的愛店！！\n餐廳、咖啡廳、便當、小吃都可以\n\n拜託推薦給我 好吃的都想吃🤤（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+          "likes": 1308
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-57b77426560458f5",
+      "name": "肉球尼尼",
+      "lat": 24.99939848935683,
+      "lng": 121.29933598229954,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1308,
+      "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eirian_tee/post/De_fQLxE03D",
+          "author": "@eirian_tee",
+          "summary": "最近想收集桃園藝文特區附近的美食\n\n目前吃過覺得不錯的有豚嶼、肉球尼尼、海丼、肥美、三冬、一鰭會、霧夜，還有自己私心超愛吃的鐵板燒哈哈哈\n\n大家有沒有私藏的愛店！！\n餐廳、咖啡廳、便當、小吃都可以\n\n拜託推薦給我 好吃的都想吃🤤（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+          "likes": 1308
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-1785c3e568351413",
+      "name": "肥美",
+      "lat": 24.99764312199588,
+      "lng": 121.30151657282369,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1308,
+      "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eirian_tee/post/De_fQLxE03D",
+          "author": "@eirian_tee",
+          "summary": "最近想收集桃園藝文特區附近的美食\n\n目前吃過覺得不錯的有豚嶼、肉球尼尼、海丼、肥美、三冬、一鰭會、霧夜，還有自己私心超愛吃的鐵板燒哈哈哈\n\n大家有沒有私藏的愛店！！\n餐廳、咖啡廳、便當、小吃都可以\n\n拜託推薦給我 好吃的都想吃🤤（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+          "likes": 1308
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-4144017f8802bfd8",
+      "name": "豚嶼",
+      "lat": 24.99878463416495,
+      "lng": 121.2962009094377,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1308,
+      "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eirian_tee/post/De_fQLxE03D",
+          "author": "@eirian_tee",
+          "summary": "最近想收集桃園藝文特區附近的美食\n\n目前吃過覺得不錯的有豚嶼、肉球尼尼、海丼、肥美、三冬、一鰭會、霧夜，還有自己私心超愛吃的鐵板燒哈哈哈\n\n大家有沒有私藏的愛店！！\n餐廳、咖啡廳、便當、小吃都可以\n\n拜託推薦給我 好吃的都想吃🤤（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+          "likes": 1308
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-b1d6ccd8f77e41d3",
+      "name": "霧夜",
+      "lat": 25.001862775616083,
+      "lng": 121.30176128175785,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1308,
+      "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eirian_tee/post/De_fQLxE03D",
+          "author": "@eirian_tee",
+          "summary": "最近想收集桃園藝文特區附近的美食\n\n目前吃過覺得不錯的有豚嶼、肉球尼尼、海丼、肥美、三冬、一鰭會、霧夜，還有自己私心超愛吃的鐵板燒哈哈哈\n\n大家有沒有私藏的愛店！！\n餐廳、咖啡廳、便當、小吃都可以\n\n拜託推薦給我 好吃的都想吃🤤（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-27T09:01:46.000Z",
+          "likes": 1308
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-59db657b940e8007",
+      "name": "505 Thai泰式料理",
+      "lat": 24.837477022964826,
+      "lng": 120.99338489890899,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-fa11f585f01d825b",
+      "name": "AK168 Whisky Bar",
+      "lat": 24.841857857633325,
+      "lng": 120.99732352712292,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-329f25d4b62d2a28",
+      "name": "Anjali Café & Yoga",
+      "lat": 24.836404191653315,
+      "lng": 120.99164437857634,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-0f6a9ed97b01ab27",
+      "name": "BARN bakery 穀倉烘焙工作室",
+      "lat": 24.83544148470283,
+      "lng": 120.99495355687802,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-ec5eace396b32501",
+      "name": "Caos Dining",
+      "lat": 24.841483263904784,
+      "lng": 120.99533744335089,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-56ca26c6e7d134ce",
+      "name": "Mitsu 蜜",
+      "lat": 24.837393174639505,
+      "lng": 120.99167022735944,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-3a43a82845138ec0",
+      "name": "SABI",
+      "lat": 24.836613118181123,
+      "lng": 120.99520809262226,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-65af8594e5d83fdc",
+      "name": "Shen 聖",
+      "lat": 24.837800453192948,
+      "lng": 120.99426258258946,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-9ec3036d7ce2e6db",
+      "name": "Terzo",
+      "lat": 24.83936120698863,
+      "lng": 120.99070367513544,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-82e566e88450d6cd",
+      "name": "That's Tarta 芝士塔塔",
+      "lat": 24.838599201953155,
+      "lng": 120.99342388570993,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-3fd390c6badba43b",
+      "name": "ㄚ祥薑母鴨",
+      "lat": 24.83676522011139,
+      "lng": 120.99456870908675,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-aa1fb042b633da9e",
+      "name": "上品苑",
+      "lat": 24.83967181963836,
+      "lng": 120.99542962310217,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-5f588d68e8e86e4b",
+      "name": "享廚鐵板燒",
+      "lat": 24.837627095445182,
+      "lng": 120.99447663614863,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-72b42b1268061acc",
+      "name": "半畝院子",
+      "lat": 24.83815646143282,
+      "lng": 120.99178772182803,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-17b5b2655bb69b59",
+      "name": "善菓堂",
+      "lat": 24.835668249027236,
+      "lng": 120.995488049897,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-bc28fd1443438ad1",
+      "name": "大方廣健康素食",
+      "lat": 24.84016497596704,
+      "lng": 120.99753021057451,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-78cb9647087289d0",
+      "name": "如聞心齋",
+      "lat": 24.83832298313878,
+      "lng": 120.99471920881972,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-7f03e66995421ad0",
+      "name": "岶澤",
+      "lat": 24.838493029678798,
+      "lng": 120.99691037384605,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-a9ebf95f43cd5277",
+      "name": "林李傳螃蟹薑母鴨",
+      "lat": 24.83966626535439,
+      "lng": 120.99742884489204,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-cfd73cecf62c4b41",
+      "name": "橋恩咖啡",
+      "lat": 24.840703207446403,
+      "lng": 120.99227585793851,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-36a145759a3c9d50",
+      "name": "滝天婦羅",
+      "lat": 24.836513781948575,
+      "lng": 120.99250924467842,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-85e30087209308e3",
+      "name": "灆橙甜點",
+      "lat": 24.838681020828563,
+      "lng": 120.9906244197757,
+      "locationPrecision": "township",
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-9db896ac339e349d",
+      "name": "火鍋世家",
+      "lat": 24.839332687876706,
+      "lng": 120.99472999694821,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-0badd8aa912a78b4",
+      "name": "烤肉小姐",
+      "lat": 24.835339264515145,
+      "lng": 120.99653449835967,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-5f243b4993f0c446",
+      "name": "竹北紅谷鐵板燒",
+      "lat": 24.837621541161212,
+      "lng": 120.99223110322728,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-2de95422be14ed0c",
+      "name": "老瀋陽酸菜白肉鍋",
+      "lat": 24.83627537499046,
+      "lng": 120.99291054169528,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-6133ede8a58269e1",
+      "name": "老郭專業米腸包香腸",
+      "lat": 24.837677831692986,
+      "lng": 120.99711534828718,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-5a177901fd7df408",
+      "name": "菇多多",
+      "lat": 24.837483431754023,
+      "lng": 120.99391875104907,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-0b40be1bc93f3f2d",
+      "name": "藝巷漢堡",
+      "lat": 24.835327621881436,
+      "lng": 120.99580827573052,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-28b32146fc4da5eb",
+      "name": "裏月·晴酒",
+      "lat": 24.83613288624399,
+      "lng": 120.99151983443961,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-8bc97d7b77511634",
+      "name": "豪軒",
+      "lat": 24.838842308690012,
+      "lng": 120.99404115892271,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-267bd825981f80cc",
+      "name": "貝穀",
+      "lat": 24.83607221637293,
+      "lng": 120.99652029221028,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-bf8bf4699bca72b4",
+      "name": "金月笈食",
+      "lat": 24.84025758297093,
+      "lng": 120.99729319218739,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-81694b187b8e42ca",
+      "name": "隨意鳥地方",
+      "lat": 24.83855861295491,
+      "lng": 120.9926633760586,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-d0a6981edf79299a",
+      "name": "香草微風田園廚房",
+      "lat": 24.84072531776913,
+      "lng": 120.99476951781492,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-0d9603c40b304f1b",
+      "name": "鼎香麻辣燙",
+      "lat": 24.835391496147096,
+      "lng": 120.99071296787976,
+      "locationPrecision": "township",
+      "categories": [
+        "麻辣燙"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 594,
+      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-d9b2df9348ff842d",
+      "name": "老朋友鐵板燒",
+      "lat": 25.002952697032118,
+      "lng": 121.3022734508278,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 478,
+      "lastMentionedAt": "2026-09-12T01:56:50.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@peishin_wu/post/DdK22jfASqy",
+          "author": "@peishin_wu",
+          "summary": "終於來吃桃園中正路上的平價鐵板燒\n明太子雞腿、鴨胸香柚醬也太好吃 \n\n價格不會很高 CP值超好 店員也很親切喔\n\n📌老朋友 鐵板燒\n桃園市桃園區中正路751號（桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-12T01:56:50.000Z",
+          "likes": 478
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "仁愛區",
+      "id": "shop-580a2b7f658225a2",
+      "name": "天一香",
+      "lat": 25.118907354848556,
+      "lng": 121.74105936446173,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1424,
+      "lastMentionedAt": "2026-09-06T16:20:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@otis21.21/post/Dc886BwGvmr",
+          "author": "@otis21.21",
+          "summary": "真的不要泉\n推薦全台最屌滷肉飯\n「基隆天一香」\n未報名穩坐冠軍（基隆市仁愛區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-06T16:20:22.000Z",
+          "likes": 1424
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "八德區",
+      "id": "shop-e79fcc0c03f460c9",
+      "name": "海全牛羊肉拉麵",
+      "lat": 24.95257348592355,
+      "lng": 121.29339949187457,
+      "locationPrecision": "township",
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1775,
+      "lastMentionedAt": "2026-11-11T14:22:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@h24_billy/post/Dc5WDzOEdFx",
+          "author": "@h24_billy",
+          "summary": "網友留言洗版度最高的，幫你整理好了：\n\n桃園車站周邊必吃前五名是\n1. 八德永福西街 劉記燒臘 - 五寶飯直接洗版，按讚數整串最高\n2. 可口滷味 / 滷味界天花板 - 大家說排再久都願意，南門市場跟新民街那幾家最多人推\n3. 佳樂波士頓派 - 被講到爛的伴手禮，芋頭跟原味必買\n",
+          "mentionIds": [
+            "reply:17962476714258059"
+          ],
+          "lastMentionedAt": "2026-11-11T14:22:11.000Z",
+          "likes": 1775
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "八德區",
+      "id": "shop-9c3c8f17c5c73edc",
+      "name": "健民潤餅",
+      "lat": 24.95051209887846,
+      "lng": 121.29173267261768,
+      "locationPrecision": "township",
+      "categories": [
+        "潤餅"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1775,
+      "lastMentionedAt": "2026-11-11T14:22:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@h24_billy/post/Dc5WDzOEdFx",
+          "author": "@h24_billy",
+          "summary": "網友留言洗版度最高的，幫你整理好了：\n\n桃園車站周邊必吃前五名是\n1. 八德永福西街 劉記燒臘 - 五寶飯直接洗版，按讚數整串最高\n2. 可口滷味 / 滷味界天花板 - 大家說排再久都願意，南門市場跟新民街那幾家最多人推\n3. 佳樂波士頓派 - 被講到爛的伴手禮，芋頭跟原味必買\n",
+          "mentionIds": [
+            "reply:17962476714258059"
+          ],
+          "lastMentionedAt": "2026-11-11T14:22:11.000Z",
+          "likes": 1775
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "八德區",
+      "id": "shop-d88d038fc3b05bbf",
+      "name": "姜記潤餅",
+      "lat": 24.95216140077821,
+      "lng": 121.28791730678263,
+      "locationPrecision": "township",
+      "categories": [
+        "潤餅"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1775,
+      "lastMentionedAt": "2026-11-11T14:22:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@h24_billy/post/Dc5WDzOEdFx",
+          "author": "@h24_billy",
+          "summary": "網友留言洗版度最高的，幫你整理好了：\n\n桃園車站周邊必吃前五名是\n1. 八德永福西街 劉記燒臘 - 五寶飯直接洗版，按讚數整串最高\n2. 可口滷味 / 滷味界天花板 - 大家說排再久都願意，南門市場跟新民街那幾家最多人推\n3. 佳樂波士頓派 - 被講到爛的伴手禮，芋頭跟原味必買\n",
+          "mentionIds": [
+            "reply:17962476714258059"
+          ],
+          "lastMentionedAt": "2026-11-11T14:22:11.000Z",
+          "likes": 1775
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "龜山區",
+      "id": "shop-9ccf921146f52cf1",
+      "name": "手工涼皮",
+      "lat": 25.025067800411996,
+      "lng": 121.35743406424048,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 11025,
+      "lastMentionedAt": "2026-11-16T08:29:23.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@h24_billy/post/Dc5WDzOEdFx",
+          "author": "@h24_billy",
+          "summary": "您好ᡴ⁽˶ᵔᴗᵔ˶⁾ꪫ我是隔壁龜山商家路過\n📍桃園龜山 李大嘴陝西涼皮\n小店邀請您體驗來自陝西的開胃美食\n我們主打「手工涼皮」\n入口既彈牙又滑溜🥢\n秋冬增加熱食品項\n涼風徐徐，來碗羊湯，配上肉夾饃\n不用坐飛機就能品嘗到西北美食！\n-\n⏰營業時間\n週二至週日\n上午11:30-1",
+          "mentionIds": [
+            "reply:18016262954985853"
+          ],
+          "lastMentionedAt": "2026-11-11T11:01:28.000Z",
+          "likes": 1775
+        },
+        {
+          "url": "https://www.threads.com/@pychixx/post/DVaQTLtEvl0",
+          "author": "@pychixx",
+          "summary": "感謝美女提供版面💕\n安安ᡴ⁽˶ᵔᴗᵔ˶⁾ꪫ我是小吃店路過\n📍桃園龜山 李大嘴陝西涼皮\n小店邀請您體驗來自陝西的開胃美食\n我們主打「手工涼皮」\n入口既彈牙又滑溜🥢\n秋冬增加熱食品項\n涼風徐徐，來碗羊湯，配上肉夾饃\n不用坐飛機就能品嘗到西北美食！\n-\n⏰營業時間\n週二至週日\n上",
+          "mentionIds": [
+            "reply:18196194058392083"
+          ],
+          "lastMentionedAt": "2026-11-16T08:29:23.000Z",
+          "likes": 9250
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-28eafd290c4b1980",
+      "name": "向上水餃",
+      "lat": 24.141568760967424,
+      "lng": 120.66809245365071,
+      "locationPrecision": "township",
+      "categories": [
+        "水餃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 17381,
+      "lastMentionedAt": "2026-12-09T06:56:10.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@anthony.z.1002/post/DaGKJOSDwMr",
+          "author": "@anthony.z.1002",
+          "summary": "國美館3km內幫你圈好，都是在地老店、200內吃超爽的：\n\n1. 東興市魯肉義 - 西區模範街巷口，魯肉飯+虱目魚湯一套不到150，老台中人才知道\n2. 阿坤麵 - 國美館走路10分鐘，乾麵+綜合湯剛好200內，桌上辣椒必加\n3. 向上水餃 - 向上市場旁，一顆4元水餃配酸辣湯，",
+          "mentionIds": [
+            "reply:18096652871205747"
+          ],
+          "lastMentionedAt": "2026-12-09T06:56:10.000Z",
+          "likes": 17381
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-c549ab770491bc2f",
+      "name": "利居家鄉小吃",
+      "lat": 24.16064459830625,
+      "lng": 120.68181856336308,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 17381,
+      "lastMentionedAt": "2026-10-16T03:38:20.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@anthony.z.1002/post/DaGKJOSDwMr",
+          "author": "@anthony.z.1002",
+          "summary": "北區200內吃到爽的前3，幫你濃縮好了：\n\n1. 阿球的裕翔地瓜球｜漢口路三段，1顆1元傳說，地瓜薯條100就一大袋，炸杏鮑菇也50\n2. 利居家鄉小吃 / 茅廬之味 這種古早味麵線、沙茶牛肉飯，一碗就飽還會想再去\n3. 辛峯食｜梅亭街566號，手作居酒屋但小菜丼飯都壓在200內",
+          "mentionIds": [
+            "reply:18217747780349296"
+          ],
+          "lastMentionedAt": "2026-10-16T03:38:20.000Z",
+          "likes": 17381
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北區",
+      "id": "shop-172ebec6d7af1c42",
+      "name": "梅吃夠",
+      "lat": 24.155883829251547,
+      "lng": 120.68234654077973,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 29162,
+      "lastMentionedAt": "2026-12-02T07:31:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@meetjp_smile/post/DTX70CPEoDo",
+          "author": "@meetjp_smile",
+          "summary": "可以參考一下我們！\n我們是「梅吃夠」鹽焗雞專門戶\n加熱粗鹽把雞燜熟\n一鍋一雞的手法將品質穩定\n不加一滴水\n打開裡面全是雞本身的精華\n\n‼️餐點皆是現作的 烹調時間長‼️\n*須要提前預訂（預訂請加入官方賴）\n\n營業時間11:00-19:00（每週二公休）\n📍梅吃夠 鹽焗雞專門戶 ",
+          "mentionIds": [
+            "reply:18175084108482038"
+          ],
+          "lastMentionedAt": "2026-12-02T07:31:42.000Z",
+          "likes": 29162
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "東區",
+      "id": "shop-8cb9c2d71089ee9b",
+      "name": "一私麵宅",
+      "lat": 24.7907679438468,
+      "lng": 120.9944477332723,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：菜園、粥坊、克蔓莉珈琲館、非常好吃素刈包、一私麵宅、老瀋陽酸菜白肉鍋（新竹市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "東區",
+      "id": "shop-15bdab77aa704eb8",
+      "name": "克蔓莉珈琲館",
+      "lat": 24.787514415197986,
+      "lng": 120.99380856336309,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：菜園、粥坊、克蔓莉珈琲館、非常好吃素刈包、一私麵宅、老瀋陽酸菜白肉鍋（新竹市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "東區",
+      "id": "shop-d87af4f634b3f860",
+      "name": "粥坊",
+      "lat": 24.7928393713283,
+      "lng": 120.995818252842,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：菜園、粥坊、克蔓莉珈琲館、非常好吃素刈包、一私麵宅、老瀋陽酸菜白肉鍋（新竹市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "東區",
+      "id": "shop-777f8ee6bb059ee9",
+      "name": "老瀋陽酸菜白肉鍋",
+      "lat": 24.790187521171895,
+      "lng": 120.99302743877318,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：菜園、粥坊、克蔓莉珈琲館、非常好吃素刈包、一私麵宅、老瀋陽酸菜白肉鍋（新竹市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "東區",
+      "id": "shop-0be53362fdaed288",
+      "name": "菜園",
+      "lat": 24.78724524605173,
+      "lng": 120.9905250202182,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：菜園、粥坊、克蔓莉珈琲館、非常好吃素刈包、一私麵宅、老瀋陽酸菜白肉鍋（新竹市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "東區",
+      "id": "shop-6fa52d234554a1c1",
+      "name": "非常好吃素刈包",
+      "lat": 24.78997282673381,
+      "lng": 120.99035422598611,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：菜園、粥坊、克蔓莉珈琲館、非常好吃素刈包、一私麵宅、老瀋陽酸菜白肉鍋（新竹市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "北區",
+      "id": "shop-4af1413964782387",
+      "name": "CURRY WU",
+      "lat": 24.824189210345615,
+      "lng": 120.94452345922026,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：北門來呷、CURRY WU、西市汕頭館、徠食堂（新竹市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "北區",
+      "id": "shop-1b7b910bedba0ee7",
+      "name": "北門來呷",
+      "lat": 24.822891430533303,
+      "lng": 120.94670607919433,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：北門來呷、CURRY WU、西市汕頭館、徠食堂（新竹市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "北區",
+      "id": "shop-36982a033794251e",
+      "name": "徠食堂",
+      "lat": 24.8236328206302,
+      "lng": 120.94388877546349,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：北門來呷、CURRY WU、西市汕頭館、徠食堂（新竹市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "北區",
+      "id": "shop-b148721e9ad1ef7a",
+      "name": "西市汕頭館",
+      "lat": 24.82698760814832,
+      "lng": 120.94586043945984,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1327,
+      "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lakeshorehoteltw/post/DTDg6Plkliu",
+          "author": "@lakeshorehoteltw",
+          "summary": "新竹回訪率超高的餐廳：北門來呷、CURRY WU、西市汕頭館、徠食堂（新竹市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-01-03T16:16:29.000Z",
+          "likes": 1327
         }
       ],
       "note": ""
