@@ -12,7 +12,7 @@ import { resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { parseArgs } from "node:util";
 import { nameKey, parseShopData, threadUrl, timestamp, type Shop, type ShopData, type Source } from "../src/model";
-import { townships } from "../src/townships";
+import { openCounties } from "../src/townships";
 import { initializeBaselines, setLikes } from "./baselines";
 import { markerPosition, type Region } from "./geography";
 import { parsePost, type RawPost } from "./posts";
@@ -273,7 +273,7 @@ if (import.meta.main) {
       options: { "backfill-account": { type: "string" } },
     });
     const token = process.env.THREADS_ACCESS_TOKEN;
-    const keywords = process.env.THREADS_KEYWORDS ?? Object.keys(townships).map((c) => c.slice(0, -1) + "美食").join(",");
+    const keywords = process.env.THREADS_KEYWORDS ?? openCounties.map(c => c.slice(0, -1) + "美食").join(",");
     await scan({
       dir: resolve(import.meta.dir, "../data"),
       client: token ? new ThreadsClient(token) : undefined,

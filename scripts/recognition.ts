@@ -1,15 +1,10 @@
 import { nameKey, type Shop } from "../src/model";
-import { otherCounties, townships, type County } from "../src/townships";
+import { openCounties, type County } from "../src/townships";
+import { hasPlace, regionSignals } from "./regions";
 import type { RawMention, RawPost } from "./posts";
 import type { Region } from "./geography";
 
 const normalize = (text: string) => text.normalize("NFKC").replaceAll("臺", "台").trim();
-const counties = Object.keys(townships) as County[];
-const regions = counties.flatMap((county) =>
-  townships[county].map(([township]) => ({ county, township })),
-);
-const districtAliases = regions.filter((r) => r.township.length > 2).map((r) => r.township.slice(0, -1));
-const districtStreetNames = new RegExp(`(?:${districtAliases.join("|")})(?:路|街|大道)`, "gu");
 export const foodTypes = [
   "牛肉麵",
   "牛肉湯",
@@ -38,32 +33,20 @@ const foodName = new RegExp(
   "gu",
 );
 
-// 先遮住店名及路名，再由左至右讀取完整地名。「安南區」不能另算「南區」。
-const districts = new Map<string, Region>();
-for (const r of regions) {
-  districts.set(r.township, r);
-  if (r.township.length > 2) districts.set(r.township.slice(0, -1), r);
-}
-const districtPattern = new RegExp([...districts.keys()].sort((a,b) => b.length - a.length).join("|"), "gu");
-
 function location(text: string, parent?: Region, parentCounty?: County) {
-  if (otherCounties.some(c => text.includes(c.slice(0, -1)))) return {};
-  const named = counties.filter(c => text.includes(c.slice(0, -1)));
-  if (named.length > 1) return {};
-  const county = named[0] ?? parent?.county ?? parentCounty;
-  const found = new Set([...text.replace(districtStreetNames, " ").matchAll(districtPattern)]
-    .map(match => districts.get(match[0])!));
-  if (!found.size) return { county, region: county === parent?.county ? parent : undefined };
-  const [region] = found;
-  if (found.size !== 1 || (county && county !== region.county)) return {};
-  return { county: region.county, region };
+  const { open, towns, closed } = regionSignals(text, parent?.county ?? parentCounty);
+  if (closed.length || open.length !== 1 || towns.length > 1) return {};
+  const [county] = open;
+  const [township] = towns;
+  if (township) return { county, region: { county, township } };
+  return { county, region: county === parent?.county ? parent : undefined };
 }
 
-const quoted = /[「【『“"]([^「」【】『』“”"\n]{1,60})[」】』”"]|(?:店名|店家)\s*:\s*([^,。.!?、;；\n]{1,60})/gu;
+export const explicitShopPattern = /[「【『“"]([^「」【】『』“”"\n]{1,60})[」】』”"]|(?:店名|店家)\s*:\s*([^,。.!?、;；\n]{1,60})/gu;
 function extract(item: RawMention) {
   const explicit = item.shopNames?.length;
   const names = explicit ? item.shopNames!.map(normalize) : [];
-  let plain = normalize(item.text).replace(quoted, (_, first, second) => {
+  let plain = normalize(item.text).replace(explicitShopPattern, (_, first, second) => {
     if (!explicit) names.push((first ?? second).trim());
     return " ";
   });
@@ -91,7 +74,7 @@ function matchText(dict: Dictionary, text: string, matches: Set<Candidate>) {
 }
 
 export function recognize(posts: RawPost[], shops: Shop[]) {
-  const dictionaries = new Map(counties.map(c => [c, new Map<string, Candidate>()]));
+  const dictionaries = new Map(openCounties.map(c => [c, new Map<string, Candidate>()]));
   const labels = new Set<string>();
   for (const shop of shops) {
     if (!nameKey(shop.name)) continue;
@@ -111,7 +94,7 @@ export function recognize(posts: RawPost[], shops: Shop[]) {
   });
 
   // 「我推永和豆漿」沿用主文地區，不把店名內的「永和」當成另一區。
-  const withPlace = [...labels].filter(name => name.length > 2 && name.match(districtPattern))
+  const withPlace = [...labels].filter(name => name.length > 2 && hasPlace(name))
     .sort((a,b) => b.length - a.length);
   function resolveItem(part: ReturnType<typeof extract>, parent?: Region, parentCounty?: County) {
     const { item, names, explicit } = part;
@@ -120,9 +103,10 @@ export function recognize(posts: RawPost[], shops: Shop[]) {
     const { region, county } = location(address, parent, parentCounty);
     const dict = county && dictionaries.get(county);
     let plain = explicit ? "" : part.plain;
+    if (region) plain = plain.replaceAll(region.township, " ");
     if (county) plain = plain.replaceAll(county, " ").replaceAll(county.slice(0, -1), " ");
     if (region && dict) {
-      plain = plain.replaceAll(region.township, " ").replace(/我推薦|我推|大推|推薦|必吃|推:?/gu, " ");
+      plain = plain.replace(/我推薦|我推|大推|推薦|必吃|推:?/gu, " ");
       for (const name of names) {
         const key = nameKey(name);
         if (!dict.has(key)) dict.set(key, { name, region });

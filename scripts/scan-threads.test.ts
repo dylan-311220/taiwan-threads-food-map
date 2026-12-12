@@ -146,11 +146,11 @@ test("P1-01 無法拆分的舊總讚數在取得所有基準前保留，不能�
 
 test("P1-02 空白、純標點和空店名不會建立或命中", () => {
   const bad = [example("台北市中山區「  」"), example("台北市中山區我只是在散步", "walk"),
-    { ...example("中山區", "invalid"), shopNames: ["　", "！ 。"] }];
+    { ...example("台北市中山區", "invalid"), shopNames: ["　", "！ 。"] }];
   const data = collect(bad);
   mergePosts(data, bad);
   expect(data.shops).toHaveLength(0);
-  const old = collect([example("中山區「測試」")]);
+  const old = collect([example("台北市中山區「測試」")]);
   old.shops[0].name = "";
   mergePosts(old, [bad[1]]);
   expect(old.shops[0].mentions).toBe(1);
@@ -192,15 +192,37 @@ test("P2-03 長店名只命中一次，獨立短名可命中，別名併回原�
   expect(find("十一香牛肉麵").mentions).toBe(3);
   expect(find("福順牛肉湯").mentions).toBe(4);
   expect(data.shops.length).toBe(count);
-  mergePosts(data, [example("中山區「福大蒸餃」和福大", "both")]);
+  mergePosts(data, [example("台北市中山區「福大蒸餃」和福大", "both")]);
   expect(find("福大").mentions).toBe(2);
   expect(find("福大蒸餃").mentions).toBe(5);
 });
 
-test("P2-02 全部 116 區全名皆可辨識，留言排除店名內地名後沿用主文", () => {
+test("同名行政區需縣市佐證，留言可沿用主文縣市，跨縣市同名店分開且重掃不重計", () => {
+  const posts = [
+    ...["中山區", "中正", "信義區", "大安區", "東區", "北區", "南區", "中永和",
+      "新竹", "新竹市竹北市", "嘉義市東區"].map((place, i) => example(place + "「測試咖啡」", "x" + i)),
+    example("台北市中山區「測試咖啡」", "taipei"),
+    { ...example("基隆美食", "keelung"), comments: [{ id: "c", text: "中山區「測試咖啡」", timestamp: time }] },
+    { ...example("新竹市北區", "city"), comments: [{ id: "c", text: "新竹推「測試咖啡」", timestamp: time }] },
+    example("新竹縣竹北市「測試咖啡」", "county"),
+    example("臺中西區「測試咖啡」", "taichung"),
+    example("桃園中壢「測試咖啡」", "taoyuan"),
+    example("桃園市「未指明地點咖啡」", "noTown"),
+  ];
+  const data = collect(posts);
+  expect(data.shops.map(s => s.county + s.township).sort()).toEqual([
+    "台北市中山區", "基隆市中山區", "新竹市北區", "新竹縣竹北市", "台中市西區", "桃園市中壢區",
+  ].sort());
+  expect(data.shops.every(s => s.mentions === 1 && s.totalLikes === 20)).toBe(true);
+  const saved = structuredClone(data);
+  mergePosts(data, [...posts].reverse());
+  expect(data).toEqual(saved);
+});
+
+test("P2-02 全部開放鄉鎮市區全名皆可辨識，留言排除店名內地名後沿用主文", () => {
   for (const [county, areas] of Object.entries(townships)) for (const [town] of areas) {
     const result = collect([example(county + town + "推薦「阿春牛肉麵」")]);
-    expect(result.shops.map(s => s.township)).toEqual([town]);
+    expect(result.shops.map(s => [s.county, s.township]), county + town).toEqual([[county, town]]);
   }
   const data = collect([{ ...example("台北市南港區，吃什麼？"), comments: [
     { id: "1", text: "我推「永和豆漿」。", timestamp: time },
@@ -244,7 +266,7 @@ test("跨貼文及留言的正規化與別名都與輸入順序無關", () => {
   const first = { ...example("台北市中山區「ＡＢ・餐廳」", "xyz"), comments: [
     { id: "z", timestamp: time, text: "推AB餐廳" }, { id: "a", timestamp: time, text: "AB-餐廳總店" },
   ] };
-  const second = example("大安區「AB餐廳本店」", "abc");
+  const second = example("台北市大安區「AB餐廳本店」", "abc");
   const posts = [second, { ...first, comments: [...first.comments].reverse() }];
   const data = collect([first, second]);
   expect(data.shops).toHaveLength(1);

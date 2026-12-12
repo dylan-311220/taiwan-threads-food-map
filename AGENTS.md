@@ -6,7 +6,7 @@ Guidance for AI coding agents (Codex, Antigravity/agy, Muse, etc.) working in th
 
 A pure-frontend Taiwan food map built from Threads food posts. TypeScript + Bun, Leaflet + OpenStreetMap, no backend. All shop data lives in `data/shops.json`; `bun run build` produces a static `dist/` deployed to GitHub Pages (https://dylan-311220.github.io/taiwan-threads-food-map/). A local Bun server (`serve.ts`, port 8090) serves the same build on the owner's machine (dylan-playground) behind Tailscale Serve.
 
-Open regions: Taipei, New Taipei, Tainan, Kaohsiung. Other counties render as 開發中 (in development).
+The nine open regions in UI order are 基隆市、台北市、新北市、桃園市、新竹市、新竹縣、台中市、台南市、高雄市. Other counties render as 開發中 (in development).
 
 ## Hard rules (do not violate)
 
@@ -28,7 +28,7 @@ Muse runs daily at 12:00 Asia/Taipei. Fetch dumps → prep → read summary → 
    end=$(date -u +%Y-%m-%dT%H:%M:%SZ)
    ```
 
-2. Use the existing fixed Threads connector commands for 台北美食, 新北美食, 台南美食, 高雄美食, @zeke_6973's threads/replies and post comments. Redirect each JSON response to its own `"$dumps/NAME.json"` (one file per page). Request text and metadata only. For a comment page without parent IDs, save it under `{"postId":"…","comments":[…]}` using the ID passed to the fetch. Never infer the parent from the filename. Only add accounts the owner names to `SPECIAL_ACCOUNTS`.
+2. Use the existing fixed Threads connector commands for 基隆美食, 台北美食, 新北美食, 桃園美食, 新竹美食, 台中美食, 台南美食, 高雄美食, @zeke_6973's threads/replies and post comments. Redirect each JSON response to its own `"$dumps/NAME.json"` (one file per page). Request text and metadata only. For a comment page without parent IDs, save it under `{"postId":"…","comments":[…]}` using the ID passed to the fetch. Never infer the parent from the filename. Only add accounts the owner names to `SPECIAL_ACCOUNTS`.
 3. Run prep and read the summary. Check the input, review and orphan counts. An unexpected zero can mean a failed fetch or an unsupported shape.
 
    ```sh
@@ -53,7 +53,8 @@ Muse runs daily at 12:00 Asia/Taipei. Fetch dumps → prep → read summary → 
 - Supply a stable `id` (also `pk`, `postId`, `thread_id`, `media_id`) and `text` (also `body`, `message`, `content`, `caption.text`). Use `author`, `username`, `handle` or a nested user/author/owner username. A Threads `url`, `permalink` or `link` can supply the handle. A real `shortcode` or `code` plus handle can supply the permalink.
 - Times include `timestamp`, `created_at`, `taken_at`, `published_at` and camelCase variants. Use zoned ISO strings or Unix seconds/milliseconds. Likes accept `likes`, `likes.count`, `like_count`, `likes_count` and camelCase variants. Missing likes stay omitted so scan preserves existing totals.
 - Nested `comments`/`replies` inherit the post ID. Separate comments can use `parent_id`, `root_post_id`, `reply_to_id`, `post_id` distinct from the comment ID, camelCase equivalents or `replied_to.id`. Unlinked profile replies with their own permalinks are posts. Prep groups by ID, keeps the longest text and maximum likes, merges unique comments and counts missing parents in `counts.orphanComments`. `deduped` counts unique posts. Output sorts by UTC timestamp then ID.
-- Across post and comments, a candidate needs one open county (a district can imply it), at most one district, a food term and no exclusion. Prep uses `src/townships.ts`, scan's `foodTypes`, shop categories except 其他, plus 美食、夜市、餐廳、早午餐、好吃、必吃、推薦. It appends a unique clue such as （台北市信義區） once. Only exact name or alias occurrences in each item's text supply canonical `shopNames` for that county. Scan still performs its own recognition, mention dedupe and likes updates.
+- Across post and comments, a candidate needs one open county (a unique township can imply it), at most one township, a food term and no exclusion. Prep uses `src/townships.ts`, scan's `foodTypes`, shop categories except 其他, plus 美食、夜市、餐廳、早午餐、好吃、必吃、推薦. It appends a unique clue such as （台北市信義區） once. Only exact name or alias occurrences in each item's text supply canonical `shopNames` for that county. Scan still performs its own recognition, mention dedupe and likes updates.
+- Prep and scan share `scripts/regions.ts`. When a township name or abbreviation belongs to several open counties (e.g. 中山區 in 台北市 and 基隆市), require county context. A reply can inherit that context from its parent. Bare 新竹 needs another clue to distinguish 新竹市 and 新竹縣. 桃園 alone means the city, and 桃園區 identifies the district. Send unresolved or conflicting matches to prep review and skip them in scan. Never choose by list order.
 - Drop posts outside the inclusive window, posts confined to closed counties, posts lacking food evidence, and 活動、美食節、快閃、擺攤、批發、販售、團購 without shop evidence. Review conflicting counties or districts (including 中永和), food without a region, invalid post times, unusable candidate sources or comment times, and exclusions with shop evidence such as a known or quoted name, address, business hours or restaurant wording. Review entries never enter scan automatically.
 
 ### Publish
@@ -85,6 +86,7 @@ Publish checks the Pages JSON count and contents for up to five minutes, includi
 - `src/model.ts` — data parsing/validation, stats (provisional exclusion)
 - `src/style.css` — all styles incl. responsive breakpoints
 - `scripts/prep-raw-posts.ts`, `scripts/threads-dumps.ts` — connector normalization, classification and review
+- `scripts/regions.ts`, `scripts/recognition.ts` — shared county and township signals, shop recognition
 - `scripts/scan-threads.ts` — ingestion, dedupe, special accounts
 - `scripts/publish-scan.ts` — daily data checks, commit, push and deployment verification
 - `scripts/check-ui.ts` — Playwright UI regression checks

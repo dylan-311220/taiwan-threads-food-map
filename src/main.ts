@@ -3,7 +3,7 @@ import { setupLocationControl } from "./location-control";
 import { createFoodMap } from "./map";
 import { countyOnly, escapeHtml as esc, parseShopData, rankingStats, type Shop } from "./model";
 import { distanceMeters, nearbyRadiusMeters, type Coordinates } from "./nearby";
-import { otherCounties, townships, type County } from "./townships";
+import { openCounties, otherCounties, townships, type County } from "./townships";
 
 const byId = <T extends HTMLElement = HTMLElement>(id: string) => document.getElementById(id) as T;
 const keyword = byId<HTMLInputElement>("keyword");
@@ -42,9 +42,9 @@ const map = createFoodMap((id, restoreFocus) => {
 let shops: Shop[] = [];
 let loaded = false;
 let nearbyCenter: Coordinates | null = null;
-const enabledCounties = Object.keys(townships);
-byId("county-total").textContent = number.format(enabledCounties.length);
-for (const name of enabledCounties) county.add(new Option(name, name));
+byId("county-total").textContent = number.format(openCounties.length);
+byId("open-counties").textContent = openCounties.join("、");
+for (const name of openCounties) county.add(new Option(name, name));
 for (const name of otherCounties) {
   const option = new Option(name + "（開發中）", name);
   option.disabled = true;

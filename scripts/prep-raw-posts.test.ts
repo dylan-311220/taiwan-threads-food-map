@@ -4,7 +4,9 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import seed from "../data/shops.json";
 import { parseShopData } from "../src/model";
+import { otherCounties, townships } from "../src/townships";
 import { prepare } from "./prep-raw-posts";
+import { mergePosts } from "./scan-threads";
 import { readDumps } from "./threads-dumps";
 
 const now = "2026-12-12T04:00:00Z";
@@ -15,11 +17,77 @@ const post = (id: string, text: string, timestamp = now) => ({
 });
 const prep = (...dumps: unknown[]) => prepare(dumps, shops, Date.parse(now));
 
+test("同名行政區及單寫新竹需確認，縣市與行政區的線索可分布在貼文和留言", () => {
+  const ambiguous = ["中山區", "中山", "中正區", "大安區", "信義區", "東區", "北區", "南區", "新竹"];
+  const { raw, summary } = prep([
+    ...ambiguous.map((area, i) => post("a" + i, area + "推薦福大蒸餃館")),
+    post("conflict", "新竹市竹北市美食"),
+    post("both", "新竹縣和新竹市美食"),
+    { ...post("reply", "中山區咖啡"), comments: [{ id: "c", text: "基隆市", timestamp: now }] },
+  ]);
+  expect(summary.review).toHaveLength(ambiguous.length + 2);
+  expect(summary.review.every(r => r.reason === "multipleCounties")).toBe(true);
+  expect(summary.review[0].signals).toEqual(expect.arrayContaining(["中山區", "台北市", "基隆市"]));
+  expect(raw.map(p => p.text)).toEqual(["中山區咖啡（基隆市中山區）"]);
+});
+
+test("開放地區全名與簡稱可提供唯一位置，桃園市名不等於桃園區", () => {
+  const cases: [string, string, string | null][] = [
+    ["台中市西區", "台中市", "西區"], ["臺中市北區", "台中市", "北區"],
+    ["台中西區", "台中市", "西區"], ["台中大安", "台中市", "大安區"],
+    ["基隆市仁愛區", "基隆市", "仁愛區"], ["基隆信義區", "基隆市", "信義區"],
+    ["新竹縣竹北市", "新竹縣", "竹北市"], ["新竹竹東", "新竹縣", "竹東鎮"],
+    ["新竹北區", "新竹市", "北區"], ["新竹市東區", "新竹市", "東區"],
+    ["桃園市", "桃園市", null], ["桃園", "桃園市", null], ["桃園區", "桃園市", "桃園區"],
+    ["桃園中壢區", "桃園市", "中壢區"], ["竹北市", "新竹縣", "竹北市"],
+    ["台北信義區基隆路", "台北市", "信義區"], ["台南中西區", "台南市", "中西區"],
+    ["高雄路竹", "高雄市", "路竹區"],
+  ];
+  for (const [county, areas] of Object.entries(townships))
+    for (const [area] of areas) cases.push([county + area, county, area]);
+  const inputs = cases.map(([area], i) => post(String(i), area + "美食"));
+  const { summary, raw } = prep(inputs);
+  expect(summary.review).toEqual([]);
+  expect(summary.candidates).toHaveLength(inputs.length);
+  for (const { id, county, township } of summary.candidates)
+    expect([county, township], inputs[Number(id)].text).toEqual(cases[Number(id)].slice(1));
+  expect(prep(raw).raw).toEqual(raw);
+});
+
+test("其餘縣市仍排除，開放與未開放地名混寫需確認", () => {
+  const { raw, summary } = prep([
+    ...otherCounties.map((county, i) => post(String(i), county + "美食")),
+    post("mixed", "台中市西區與彰化美食"),
+  ]);
+  expect(raw).toEqual([]);
+  expect(summary.droppedReasons).toEqual({ nonOpenCounty: 13 });
+  expect(summary.review.map(r => r.reason)).toEqual(["mixedCounties"]);
+});
+
+test("prep 和 scan 區分引號內店名與地區，桃園區不殘留在店名前", () => {
+  const { raw } = prep([
+    post("a", "基隆市仁愛區推薦「和平咖啡」"),
+    post("b", "桃園市桃園區阿春咖啡"),
+    post("c", "新竹縣竹北市推薦「中山咖啡」"),
+    post("d", "新竹市東區推薦「中山咖啡」"),
+    post("e", "台中市西區推薦「中山咖啡」"),
+  ]);
+  const data = parseShopData({ updatedAt: now, shops: [] });
+  mergePosts(data, raw);
+  expect(data.shops.map(s => [s.county, s.township, s.name])).toEqual([
+    ["基隆市", "仁愛區", "和平咖啡"],
+    ["桃園市", "桃園區", "阿春咖啡"],
+    ["新竹縣", "竹北市", "中山咖啡"],
+    ["新竹市", "東區", "中山咖啡"],
+    ["台中市", "西區", "中山咖啡"],
+  ]);
+});
+
 test("跨縣市、跨區、中永和、留言衝突及缺少地點均待確認，保留精簡的線索", () => {
   const { raw, summary } = prep([
     post("two", "#高雄美食 #台南美食"),
     post("area", "新北中永和必吃" + "🍵".repeat(90)),
-    post("mixed", "新北美食 桃園小吃"),
+    post("mixed", "新北美食 苗栗小吃"),
     post("unknown", "推薦牛肉麵"),
     { ...post("comments", "台北市信義區餐廳"), comments: [{ id: "c", text: "大安區", timestamp: now }] },
   ]);
@@ -34,7 +102,7 @@ test("跨縣市、跨區、中永和、留言衝突及缺少地點均待確認�
 
 test("未開放地區、無店家線索的活動與批發丟棄，有店家線索的活動待確認", () => {
   const { raw, summary } = prep([
-    post("closed", "臺中市北區美食"), post("stall", "台北美食節快閃擺攤活動"),
+    post("closed", "嘉義市東區美食"), post("stall", "台北美食節快閃擺攤活動"),
     post("sale", "高雄甜點批發團購販售"), post("unrelated", "天氣真好"), post("nofood", "台北散步"),
     post("shop", "台北小陳牛肉麵快閃"), post("new", "台南「測試食堂」活動"),
   ]);
@@ -65,7 +133,7 @@ test("缺漏、無時區、無效日期與不合規的來源待確認，視窗�
 
 test("依縣市填入完整名稱或別名，避開重疊短名、路名與重複註記，不採用輸入猜測", () => {
   const { raw } = prep([
-    post("alias", "中山區推薦福大蒸餃館"),
+    post("alias", "台北市中山區推薦福大蒸餃館"),
     post("long", "台南市安南區中山路咖啡（台南市安南區）"),
     { ...post("new", "板橋推薦「新餐廳」"), shopNames: ["猜測"] },
     post("other", "高雄推薦小陳牛肉麵"),

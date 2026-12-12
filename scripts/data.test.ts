@@ -4,10 +4,28 @@ import snapshot from "./fixtures/seed-shops.json";
 import { countyOnly, mapsUrl, parseShopData, rankingStats, threadUrl, type ShopData } from "../src/model";
 import { migrateSeeds } from "./baselines";
 import { insideTownship, markerPosition } from "./geography";
-import { townships } from "../src/townships";
+import { openCounties, otherCounties, townships } from "../src/townships";
 import { mergePosts } from "./scan-threads";
 
 const dataset = () => parseShopData(structuredClone(seed));
+
+test("九個開放縣市依地理順序排列，181 個行政區中心均通過區界及店家驗證", () => {
+  expect(openCounties).toEqual(["基隆市", "台北市", "新北市", "桃園市", "新竹市", "新竹縣", "台中市", "台南市", "高雄市"]);
+  expect(openCounties.map(c => townships[c].length)).toEqual([7, 12, 29, 13, 3, 13, 29, 37, 38]);
+  expect(new Set([...openCounties, ...otherCounties]).size).toBe(22);
+  const validate = (county: string, township: string) =>
+    parseShopData({ updatedAt: seed.updatedAt, shops: [{ ...seed.shops[0], county, township }] });
+  for (const county of openCounties) {
+    const rows = townships[county];
+    expect(new Set(rows.map(([name]) => name)).size).toBe(rows.length);
+    for (const [township, lat, lng] of rows) {
+      expect(insideTownship({ county, township, lat, lng }), county + township).toBe(true);
+      expect(validate(county, township).shops[0].county).toBe(county);
+    }
+  }
+  expect(() => validate("新竹市", "竹北市")).toThrow("township");
+  for (const county of otherCounties) expect(() => validate(county, "東區")).toThrow("county");
+});
 
 test("shops.json 的店家和來源都沒有圖片欄位或圖片網址", () => {
   for (const shop of seed.shops) {

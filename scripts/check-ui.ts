@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import { chromium, type Page } from "playwright-core";
 import { serve } from "../serve";
 import { countyOnly, rankingStats, parseShopData } from "../src/model";
+import { openCounties, otherCounties, townships } from "../src/townships";
 import seed from "../data/shops.json";
 import { checkZoom } from "./check-zoom";
 
@@ -68,11 +69,47 @@ async function checkDesktopPanel(page: Page, name: string) {
 }
 
 try {
+  for (const [width, height] of [[1366, 800], [390, 844]]) {
+    await check("縣市順序、鄉鎮市區、空結果與全台概覽 " + width, async p => {
+      assert.equal(await p.textContent("#county-total"), "9");
+      assert.equal(await p.textContent("#open-counties"), openCounties.join("、"));
+      if (width < 900) await p.click("#filter-toggle");
+      assert.deepEqual(await p.locator("#county option:enabled").allTextContents(), ["全部縣市", ...openCounties]);
+      assert.deepEqual(await p.locator("#county option:disabled").allTextContents(),
+        otherCounties.map(c => c + "（開發中）"));
+      for (const county of openCounties) {
+        await p.selectOption("#county", county);
+        const shops = data.shops.filter(s => s.county === county);
+        assert.equal(await resultCount(p), shops.length, county);
+        assert.equal(await p.textContent("#area"), county);
+        assert.ok(await p.isHidden("#town-panel"));
+        if (!shops.length) {
+          assert.equal(await p.innerText("#shops .empty strong"), "沒有符合條件的店家");
+          assert.equal(await p.locator(".food-marker, .cluster").count(), 0);
+        }
+        await p.click("#town-toggle");
+        const towns = townships[county].map(([name]) => name);
+        const chips = p.locator("#town-chips button");
+        assert.deepEqual(await chips.allTextContents(), towns);
+        await chips.first().click();
+        assert.equal(await p.textContent("#area"), county + " · " + towns[0]);
+        assert.equal(await resultCount(p), shops.filter(s => !countyOnly(s) && s.township === towns[0]).length);
+        await p.click("#town-toggle");
+      }
+      if (width < 900) await p.click("#filter-toggle");
+      await p.click("#home-map");
+      assert.equal(await p.inputValue("#county"), "");
+      assert.equal(await resultCount(p), data.shops.length);
+      assert.ok(await p.locator(".cluster").count() > 0);
+    }, width, height);
+  }
+
   for (const width of [1440, 1024]) {
     await check("桌機依序篩選縣市、鄉鎮市區、美食類別與討論度 " + width, async p => {
       const total = await resultCount(p);
       assert.equal(total, data.shops.length);
       await p.click("#county");
+      await p.keyboard.press("ArrowDown");
       await p.keyboard.press("ArrowDown");
       await p.keyboard.press("Enter");
       assert.equal(await p.inputValue("#county"), "台北市");

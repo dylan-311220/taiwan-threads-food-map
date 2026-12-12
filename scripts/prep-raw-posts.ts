@@ -2,28 +2,14 @@ import { mkdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { parseArgs } from "node:util";
 import { parseShopData, timestamp, type Shop } from "../src/model";
-import { otherCounties, townships, type County } from "../src/townships";
+import type { County } from "../src/townships";
+import { regionSignals } from "./regions";
 import { parsePost, type RawMention, type RawPost } from "./posts";
-import { foodTypes } from "./recognition";
+import { explicitShopPattern, foodTypes } from "./recognition";
 import { chronological, normalizeDumps, readDumps } from "./threads-dumps";
 
-const counties = Object.keys(townships) as County[];
-const outside = [...new Set(otherCounties.map(c => c.slice(0, -1)))];
 const exclusions = ["活動", "美食節", "快閃", "擺攤", "批發", "販售", "團購"];
 const food = [...foodTypes, "美食", "夜市", "餐廳", "早午餐", "好吃", "必吃", "推薦"];
-const districts = new Map<string, { county: County; township: string }>();
-for (const county of counties) for (const [township] of townships[county]) {
-  const region = { county, township };
-  districts.set(township, region);
-  if (township.length > 2) districts.set(township.slice(0, -1), region);
-}
-// 與 recognition 一樣，遮住路名並優先匹配長地名，避免把安南區拆成南區。
-const names = [...districts.keys()].sort((a, b) => b.length - a.length);
-const streets = new RegExp(`(?:${names.filter(n => !n.endsWith("區")).join("|")})(?:路|街|大道)`, "gu");
-const districtPattern = new RegExp(names.join("|"), "gu");
-// 「台中市北區」的北區不是獨立的台南線索。
-const fullNames = names.filter(n => n.endsWith("區"));
-const outsideAddress = new RegExp(`(?:${outside.join("|")})[縣市]?\\s*(?:${fullNames.join("|")})`, "gu");
 const normalize = (s: string) => s.normalize("NFKC").replaceAll("臺", "台");
 
 function dictionary(shops: Shop[]) {
@@ -51,30 +37,26 @@ function signalsFor(post: RawPost, { terms, labels }: ReturnType<typeof dictiona
       plain = plain.replaceAll(label, " ");
     }
     if (matches.length) known.set(item, matches);
-    return normalize(plain);
-  }).join("\n").replace(streets, " ").replace(outsideAddress, " ").replaceAll("中永和", "中和 永和");
+    return normalize(plain).replace(explicitShopPattern, " ");
+  }).join("\n");
 
-  const explicit = counties.filter(c => text.includes(c.slice(0, -1)));
-  const regions = new Set([...address.matchAll(districtPattern)].map(m => districts.get(m[0])!));
-  const open = new Set([...explicit, ...[...regions].map(r => r.county)]);
+  const { open, towns, closed } = regionSignals(address);
   const [county] = open;
-  const [region] = regions;
-  const township = region?.township ?? null;
-  const closed = hits(outside);
+  const township = towns[0] ?? null;
   const excluded = hits(exclusions);
   const foods = hits(terms);
   const shop = known.size > 0 || /店名|店家|門市|地址|營業時間|餐廳|餐館|小館|麵店|早餐店|[「『“"][^」』”"\n]{1,60}[」』”"]/u.test(text);
-  const signals = [...open, ...[...regions].map(r => r.township), ...closed, ...foods, ...excluded];
+  const signals = [...open, ...towns, ...closed, ...foods, ...excluded];
   if (shop) signals.push("店家線索");
 
   function classify() {
     if (!post.timestamp) return "invalidTimestamp";
-    if (closed.length && !open.size) return "nonOpenCounty";
-    if (open.size > 1) return "multipleCounties";
-    if (regions.size > 1) return "multipleTownships";
+    if (closed.length && !open.length) return "nonOpenCounty";
+    if (open.length > 1) return "multipleCounties";
+    if (towns.length > 1) return "multipleTownships";
     if (closed.length) return "mixedCounties";
     if (excluded.length) return shop ? "exclusionWithShop" : "exclusion";
-    if (!open.size) return foods.length ? "foodWithoutRegion" : "noRegion";
+    if (!open.length) return foods.length ? "foodWithoutRegion" : "noRegion";
     if (!foods.length) return "noFood";
     if (post.comments!.some(c => !c.timestamp)) return "invalidCommentTimestamp";
     return "candidate";
