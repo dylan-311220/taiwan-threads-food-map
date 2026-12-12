@@ -60,6 +60,10 @@ try {
       assert.equal(await p.innerText(".popup h3"), name);
       assert.equal(await p.locator(".leaflet-popup img, .leaflet-popup .thumbnail").count(), 0);
       await hit(p, ".map-link");
+      const popup = (await p.locator(".popup").boundingBox())!;
+      const controls = (await p.locator(".map-controls").boundingBox())!;
+      assert.ok(popup.x + popup.width <= controls.x || popup.y + popup.height <= controls.y,
+        "地圖控制項不應遮住店家彈窗");
     }, width, height);
   }
 

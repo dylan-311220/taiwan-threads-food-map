@@ -104,9 +104,11 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
 
   function popupOptions(): L.PopupOptions {
     const size = map.getSize();
-    const maxWidth = size.y < 320 ? Math.max(220, size.x - 320) : size.x - 28;
+    // 一般彈窗右側留出縮放按鈕及間距，避免窄螢幕上遮住地圖搜尋連結。
+    const controlsPadding = 64;
+    const maxWidth = size.y < 320 ? Math.max(220, size.x - 320) : size.x - 16 - controlsPadding;
     return { maxWidth: Math.min(288, maxWidth), autoPan: size.y >= 320,
-      autoPanPaddingTopLeft: L.point(12, 64), autoPanPaddingBottomRight: L.point(12, 44), offset: L.point(0, -10) };
+      autoPanPaddingTopLeft: L.point(12, 64), autoPanPaddingBottomRight: L.point(controlsPadding, 44), offset: L.point(0, -10) };
   }
 
   function resize() {
