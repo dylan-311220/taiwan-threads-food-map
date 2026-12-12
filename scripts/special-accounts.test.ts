@@ -54,6 +54,45 @@ function mockGraph(intercept?: (path: string, url: URL) => Response | undefined)
   return { client, requests, delays };
 }
 
+test("掃描只要求文字及統計欄位，忽略貼文與留言夾帶的媒體", async () => {
+  const image = "https://example.org/dish.jpg";
+  const { client, requests } = mockGraph((path, url) => {
+    if (path === "profile_posts") return Response.json({ data: [{ ...feed.shared, media_url: image }] });
+    if (path === "keyword_search") return Response.json({ data: [] });
+    if (path === "shared/conversation" && !url.searchParams.has("after")) return Response.json({
+      data: [{ ...feed.sharedReply, image, photos: [image] }],
+      paging: { next: "https://graph.threads.net/v1.0/shared/conversation?after=more&fields=id,media_url" },
+    });
+  });
+  await scan({ dir, client, queries, now });
+  for (const url of requests) {
+    if (url.pathname.endsWith("/insights")) continue;
+    expect(url.searchParams.get("fields")).toBe(url.pathname.endsWith("/conversation")
+      ? "id,text,timestamp" : "id,text,timestamp,username,permalink,has_replies");
+  }
+  expect((await readData()).shops[0].mentions).toBe(2);
+  expect(await shopsFile().text()).not.toContain(image);
+});
+
+test("手動重掃不保存貼文和留言的媒體，沒有新增提及也會清除舊圖片欄位", async () => {
+  const image = "https://example.org/dish.jpg";
+  const post = { ...feed.shared, url: feed.shared.permalink, author: feed.shared.username,
+    text: feed.shared.text + " " + image + "?size=800",
+    media: [{ url: image }], image, comments: [{ ...feed.sharedReply, photoUrl: image }] };
+  await Bun.write(join(dir, "raw-posts.json"), JSON.stringify([post]));
+  await scan({ dir, queries });
+  const clean = await readData();
+  expect(clean.shops[0].mentions).toBe(2);
+  expect(clean.shops[0].sources[0].summary).toBe(feed.shared.text);
+  expect(JSON.stringify(clean)).not.toContain(image);
+  const legacy = structuredClone(clean);
+  Object.assign(legacy.shops[0], { imageUrl: image });
+  Object.assign(legacy.shops[0].sources[0], { photos: [image] });
+  await Bun.write(shopsFile(), JSON.stringify(legacy));
+  await scan({ dir, queries });
+  expect(await readData()).toEqual(clean);
+});
+
 test("同一小時內合併指定帳號與搜尋結果，收錄只在留言出現的店家", async () => {
   const { client, requests } = mockGraph();
   await scan({ dir, client, queries, now });

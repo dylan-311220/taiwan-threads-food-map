@@ -4,6 +4,7 @@ import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { serve } from "../serve";
 import { build } from "./build";
+import seed from "../data/shops.json";
 
 test("P2-13、P2-15 開發伺服器重建期間仍可讀取上一版，且僅發布公開資料", async () => {
   const project = await mkdtemp(join(tmpdir(), "static-map-"));
@@ -16,12 +17,18 @@ test("P2-13、P2-15 開發伺服器重建期間仍可讀取上一版，且僅發
     await put("public/backup.db");
     await put("data/scan.sqlite");
     await put("data/raw-posts.json", "[]");
-    await put("data/shops.json", JSON.stringify({ updatedAt: "2026-12-11T00:00:00Z", shops: [] }));
+    await mkdir(join(project, "public/assets/food"), { recursive: true });
+    await put("public/assets/food/old.webp");
+    const shop = seed.shops[0];
+    await put("data/shops.json", JSON.stringify({ updatedAt: seed.updatedAt,
+      shops: [{ ...shop, photo: "https://example.org/food.jpg" }] }));
     const server = await serve({ project, port: 0, dev: true });
     try {
       const get = (path: string, method = "GET") => fetch(`http://localhost:${server.port}${path}`, { method });
       const files = await readdir(join(project, "dist"), { recursive: true });
       expect(files.filter(p => /\.(sqlite|db|json)$/.test(p))).toEqual(["data/shops.json"]);
+      expect(files).not.toContain("assets/food/old.webp");
+      expect(await (await get("/data/shops.json")).json()).toEqual({ updatedAt: seed.updatedAt, shops: [shop] });
       expect((await get("/", "POST")).status).toBe(405);
       expect((await get("/%ff")).status).toBe(400);
       expect((await get("/..%2fdata%2fshops.json")).status).toBe(404);

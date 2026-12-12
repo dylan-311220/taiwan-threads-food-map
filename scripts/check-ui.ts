@@ -16,8 +16,13 @@ async function check(name: string, test: (p: Page) => Promise<void>, width = 136
   const page = await browser.newPage({ viewport: { width, height }, reducedMotion: "reduce" });
   const errors: Error[] = [];
   page.on("pageerror", e => errors.push(e));
+  page.on("console", message => {
+    if (message.type() === "error") errors.push(new Error(message.text()));
+  });
   page.setDefaultTimeout(4000);
-  await page.route("https://tile.openstreetmap.org/**", r => r.abort());
+  await page.route("https://tile.openstreetmap.org/**", route => route.fulfill({
+    contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"/>'
+  }));
   try {
     await page.goto(site);
     await page.waitForSelector(".shop-card", { state: "attached" });
@@ -41,9 +46,26 @@ async function hit(page: Page, selector: string) {
 }
 
 try {
+  for (const [width, height] of [[1366, 800], [390, 844], [320, 568]]) {
+    await check("店家列表與彈窗只有文字和介面圖示 " + width, async p => {
+      if (width < 900) await p.click("#drawer-handle");
+      await p.evaluate(() => document.fonts.ready);
+      assert.equal(await p.locator("#shops .shop-card").count(), data.shops.length);
+      assert.equal(await p.locator("#shops img, #shops .thumbnail").count(), 0);
+      assert.ok(await p.locator("#shops").evaluate(el => el.clientWidth > 0 && el.scrollWidth <= el.clientWidth));
+      const first = p.locator(".shop-card").first();
+      const name = await first.locator("h3").innerText();
+      await first.click();
+      await p.waitForSelector(".popup");
+      assert.equal(await p.innerText(".popup h3"), name);
+      assert.equal(await p.locator(".leaflet-popup img, .leaflet-popup .thumbnail").count(), 0);
+      await hit(p, ".map-link");
+    }, width, height);
+  }
+
   await check("排序、縮放保留彈窗與卡片，跨區搜尋更新視野", async p => {
     const card = await p.locator(".shop-card").first().elementHandle();
-    const first = await p.locator(".shop-info h3").first().innerText();
+    const first = await p.locator(".shop-card h3").first().innerText();
     await p.fill("#keyword", " ");
     assert.ok(await card!.evaluate(el => el.isConnected));
     await p.locator(".locate-card").first().click();
@@ -148,7 +170,7 @@ try {
     await p.click("#retry");
     await p.waitForSelector("#empty-reset");
     await p.click("#empty-reset");
-    assert.equal(await p.innerText(".shop-info h3"), name);
+    assert.equal(await p.innerText(".shop-card h3"), name);
     await p.click(".locate-card");
     assert.equal(await p.locator(".popup em, .popup b, .shop-card b, .shop-card a, .popup h3 a").count(), 0);
     const link = new URL((await p.getAttribute(".map-link", "href"))!);

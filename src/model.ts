@@ -35,6 +35,30 @@ export interface Shop {
 }
 export interface ShopData { updatedAt: string; shops: Shop[] }
 
+// 只保留資料模型內的欄位，舊快照夾帶的媒體等額外資料不隨掃描或建置發布。
+const shopFields: Record<keyof Shop, true> = {
+  id: true, name: true, aliases: true, county: true, township: true, locationPrecision: true,
+  lat: true, lng: true, categories: true, mentions: true, postCount: true, totalLikes: true,
+  lastMentionedAt: true, sources: true, note: true, unallocatedLikes: true, unallocatedMentions: true,
+};
+const sourceFields: Record<keyof Source, true> = {
+  url: true, author: true, summary: true, kind: true, provisional: true, mentionIds: true, likes: true,
+  lastMentionedAt: true, estimatedThrough: true, unverified: true, pendingLikes: true,
+};
+
+function keepFields(row: object, fields: object) {
+  for (const key of Object.keys(row)) {
+    if (!Object.hasOwn(fields, key)) Reflect.deleteProperty(row, key);
+  }
+}
+
+// 貼文也可能直接貼上圖片連結。只檢查文字，不連線查詢網址。
+export function stripImageLinks(text: string) {
+  const cleaned = text.replace(/(?:https?:\/\/|data:image\/)[^\s"'<>，。！？、」】]+/gi, url =>
+    /^(?:data:image\/)|\.(?:jpe?g|png|gif|webp|avif|heic|svg|bmp|tiff?)\b/i.test(url) ? "" : url);
+  return cleaned === text ? text : cleaned.trim();
+}
+
 export function timestamp(value: unknown, field = "timestamp"): number {
   const match = typeof value === "string" &&
     /^(\d{4}-\d{2}-\d{2})T(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d(?:\.\d+)?(?:Z|[+-](?:[01]\d|2[0-3]):?[0-5]\d)$/.exec(value);
@@ -127,6 +151,7 @@ export function parseShopData(value: unknown): ShopData {
     check(strings(shop.categories) && shop.categories.length, "categories");
     if (shop.note === undefined) shop.note = "";
     check(typeof shop.note === "string", "note");
+    shop.note = stripImageLinks(shop.note);
     for (const field of ["mentions", "postCount", "totalLikes"] as const) check(validCount(shop[field]), field);
     for (const field of ["unallocatedLikes", "unallocatedMentions"] as const)
       check(shop[field] === undefined || validCount(shop[field]), field);
@@ -140,6 +165,8 @@ export function parseShopData(value: unknown): ShopData {
       codes.add(link!.code);
       check(nonempty(source.author) && source.author.toLowerCase() === link!.author, field + "author");
       check(typeof source.summary === "string", field + "summary");
+      source.url = link!.url;
+      source.summary = stripImageLinks(source.summary);
       check(source.kind === undefined || source.kind === "special-account", field + "kind");
       for (const key of ["provisional", "pendingLikes"] as const)
         check(source[key] === undefined || typeof source[key] === "boolean", field + key);
@@ -150,6 +177,7 @@ export function parseShopData(value: unknown): ShopData {
       const refs = source.mentionIds;
       check(refs === undefined || (strings(refs) && refs.length === new Set(refs).size), field + "mentionIds");
       if (source.unverified) check(source.estimatedThrough, field + "estimatedThrough");
+      keepFields(source, sourceFields);
     }
     check(shop.sources.some(s => s.pendingLikes) === (shop.unallocatedLikes !== undefined), "unallocatedLikes");
     if (shop.sources.every(s => s.mentionIds)) {
@@ -160,6 +188,7 @@ export function parseShopData(value: unknown): ShopData {
       check(mentions === shop.mentions, "mentions");
       check(likes === shop.totalLikes, "totalLikes");
     }
+    keepFields(shop, shopFields);
   }
-  return value as ShopData;
+  return { updatedAt: (value as ShopData).updatedAt, shops: value.shops };
 }

@@ -1,4 +1,4 @@
-import { threadUrl, timestamp } from "../src/model";
+import { stripImageLinks, threadUrl, timestamp } from "../src/model";
 import { accountName } from "./special-accounts";
 
 export interface RawMention {
@@ -20,7 +20,7 @@ function mention(item: RawMention): RawMention {
         item.shopNames.some(s => typeof s !== "string"))))
     throw new Error("貼文或留言格式錯誤，請檢查 id、text 與 shopNames。");
   return {
-    id: item.id, text: item.text,
+    id: item.id, text: stripImageLinks(item.text),
     timestamp: new Date(timestamp(item.timestamp)).toISOString(),
     shopNames: item.shopNames?.slice().sort(),
   };

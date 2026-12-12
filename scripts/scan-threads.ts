@@ -129,13 +129,19 @@ function saveBatch(db: Database, dir: string, posts: RawPost[], checkpoint?: Che
       throw new Error("另一個回補程序已更新此帳號的進度，請重新執行。");
 
     const output = resolve(dir, "shops.json");
-    const data = parseShopData(JSON.parse(readFileSync(output, "utf8")));
-    const before = JSON.stringify(data.shops);
+    const raw = JSON.parse(readFileSync(output, "utf8"));
+    const stored = JSON.stringify(raw);
+    const data = parseShopData(raw);
+    const before = JSON.stringify(data);
     const matched = mergePosts(data, posts);
-    if (matched && JSON.stringify(data.shops) !== before) {
+    const changed = matched > 0 && JSON.stringify(data) !== before;
+    if (changed) {
       const latest = posts.flatMap(p => [p, ...(p.comments ?? [])])
         .reduce((time, item) => Math.max(time, timestamp(item.timestamp)), timestamp(data.updatedAt));
       data.updatedAt = new Date(latest).toISOString();
+    }
+    // 單純移除舊欄位時保留原有的資料更新時間。
+    if (changed || before !== stored) {
       parseShopData(data);
       const temp = output + "." + process.pid + ".tmp";
       try {
@@ -174,7 +180,7 @@ function pendingWindows(db: Database, source: string, end: number) {
 
 async function backfill(db: Database, dir: string, client: ThreadsClient, username: string) {
   let current = savedCursor(db, username);
-  // 只在回補期間暫存完整頁，供續跑及跨頁店名辨識。分頁網址可能有權杖，只記游標。
+  // 只暫存已經 parsePost 篩選的貼文，供續跑及跨頁店名辨識。分頁網址可能有權杖，只記游標。
   const posts = db.query<{ posts: string }, [string]>("SELECT posts FROM staged WHERE account=? ORDER BY rowid")
     .all(username).flatMap(row => JSON.parse(row.posts) as RawPost[]);
   try {

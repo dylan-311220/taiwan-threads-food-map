@@ -22,12 +22,7 @@ export async function checkZoom(page: Page) {
       }
     });
   });
-  await page.route("https://tile.openstreetmap.org/**", route => route.fulfill({
-    contentType: "image/svg+xml", body: '<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256"/>'
-  }));
   await page.emulateMedia({ reducedMotion: "no-preference" });
-  const errors: string[] = [];
-  page.on("console", message => { if (message.type() === "error") errors.push(message.text()); });
   await page.reload();
   await page.waitForSelector(".cluster");
   await page.evaluate(async () => {
@@ -92,5 +87,4 @@ export async function checkZoom(page: Page) {
   assert.equal(await page.evaluate(() => window.testMap.getZoom()), home + 0.5);
   const tasks = await page.evaluate(() => window.longTasks);
   assert.ok(tasks.every(ms => ms <= 200), JSON.stringify(tasks));
-  assert.deepEqual(errors, []);
 }

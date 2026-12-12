@@ -95,8 +95,12 @@ export class ThreadsClient {
       let next: URL | undefined;
       if (page.paging?.next) {
         next = new URL(page.paging.next);
-        if (next.origin !== origin) throw new Error("Threads API 分頁連結無效。");
+        if (next.origin !== origin || next.pathname !== first.pathname)
+          throw new Error("Threads API 分頁連結無效。");
         next.searchParams.delete("access_token");
+        // 每一頁只要求原查詢指定的欄位，不沿用分頁網址夾帶的媒體欄位。
+        if (params.fields) next.searchParams.set("fields", params.fields);
+        else next.searchParams.delete("fields");
       } else if (page.data.length && page.paging?.cursors?.after) {
         // Threads 也會只提供游標，這時持續讀到空頁或沒有下一個游標。
         next = new URL(first);

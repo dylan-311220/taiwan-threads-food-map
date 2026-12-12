@@ -9,6 +9,24 @@ import { mergePosts } from "./scan-threads";
 
 const dataset = () => parseShopData(structuredClone(seed));
 
+test("shops.json 的店家和來源都沒有圖片欄位或圖片網址", () => {
+  for (const shop of seed.shops) {
+    for (const row of [shop, ...shop.sources]) {
+      expect(Object.keys(row).join(" ")).not.toMatch(/image|photo|picture|thumbnail|media|img/i);
+    }
+    expect(JSON.stringify(shop)).not.toMatch(/data:image\/|\/assets\/food\/|\.(?:jpe?g|webp|png|gif|avif)\b/i);
+  }
+});
+
+test("舊快照可載入，捨棄店家及來源中的媒體欄位", () => {
+  const shop = dataset().shops[0];
+  const url = "https://example.org/food.jpg";
+  const legacy = { ...shop, image: url, photoUrl: url, photos: [url], note: shop.note + " " + url,
+    sources: shop.sources.map(s => ({ ...s, media_url: url, thumbnail: url,
+      url: s.url + "?image=" + url, summary: s.summary + " " + url + "?size=1024" })) };
+  expect(parseShopData({ updatedAt: seed.updatedAt, shops: [legacy] }).shops).toEqual([shop]);
+});
+
 test("P2-15 真實資料逐店核對統計、來源與位置", () => {
   const { shops } = dataset();
   expect(shops.length).toBeGreaterThanOrEqual(203);

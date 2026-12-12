@@ -27,18 +27,6 @@ const formatDate = new Intl.DateTimeFormat("zh-TW", {
   hour12: false,
 });
 const number = new Intl.NumberFormat("zh-TW");
-const foodImages: Record<string, string> = {
-  牛肉麵: "noodles",
-  牛肉湯: "beef-soup",
-  炸雞: "chicken",
-  潤餅: "roll",
-  炒飯: "rice",
-  廣東粥: "congee",
-  拉麵: "ramen",
-  水餃: "dumpling",
-  滷肉飯: "pork",
-  火鍋: "hotpot",
-};
 
 renderIcons();
 const cards = new Map<string, HTMLElement>();
@@ -163,17 +151,14 @@ county.onchange = changeCounty;
 
 function shopCard(shop: Shop) {
   const stats = rankingStats(shop);
-  const image = shop.categories.map((c) => foodImages[c]).find(Boolean);
-  const photo = image
-    ? `<div class="thumbnail"><img width="64" height="64" loading="lazy" src="./assets/food/${image}.webp" alt=""></div>`
-    : "";
   return `<article class="shop-card">
-    <div class="shop-info">
-      <h3>${esc(shop.name)}</h3>
+    <h3>${esc(shop.name)}</h3>
+    <div class="shop-details">
       <button class="locate-card shop-meta" data-id="${esc(shop.id)}" aria-label="在地圖查看${esc(shop.name)}" title="在地圖查看${esc(shop.name)}">${icon("map-pin")}${esc(shop.county)}<span>·</span>${countyOnly(shop) ? "位置待確認" : esc(shop.township)}</button>
-      <div class="shop-details">${shop.categories.map((c) => `<span class="category-tag">${esc(c)}</span>`).join("")}
-        <span class="mentions-tag">${stats ? icon("flame") + number.format(stats.mentions) + " 次提及" : "來源待確認"}</span></div>
-    </div>${photo}</article>`;
+      ${shop.categories.map((c) => `<span class="category-tag">${esc(c)}</span>`).join("")}
+      <span class="mentions-tag">${stats ? icon("flame") + number.format(stats.mentions) + " 次提及" : "來源待確認"}</span>
+    </div>
+  </article>`;
 }
 list.onclick = (event) => {
   const button = event.target instanceof Element && event.target.closest<HTMLButtonElement>(".locate-card");
