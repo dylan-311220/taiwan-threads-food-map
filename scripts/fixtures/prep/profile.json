@@ -1,0 +1,11 @@
+[
+  {
+    "id": "1234567890123456789",
+    "author": "@prep_test",
+    "url": "https://www.threads.com/@prep_test/post/PrepKnown",
+    "text": "台北信義區推薦小陳牛肉麵",
+    "likes": 3,
+    "timestamp": "2026-12-12T01:00:00Z",
+    "comments": [{"id": "b", "text": "小陳牛肉麵！", "timestamp": "2026-12-12T02:00:00Z"}]
+  }
+]

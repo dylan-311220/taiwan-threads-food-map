@@ -20,6 +20,7 @@ docs/ux/
 # .scan.lock, .scan-state/ and temporary files produced by the scanner.
 /data/*
 !/data/shops.json
+/prep-summary.json
 *.sqlite*
 *.db
 *.db-*

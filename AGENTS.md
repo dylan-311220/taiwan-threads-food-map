@@ -19,10 +19,48 @@ Open regions: Taipei, New Taipei, Tainan, Kaohsiung. Other counties render as �
 
 ## Data pipeline
 
-- `bun run scan` (`scripts/scan-threads.ts`) ingests posts from `data/raw-posts.json` (written by the owner's Muse daily scan) or, if a token is configured, the official API. It extracts shops, dedupes, updates mentions （討論度） and likes, and rewrites `data/shops.json`.
-- Special accounts (e.g. @zeke_6973 饕餮熊） are listed in the scan script's SPECIAL_ACCOUNTS mechanism; their posts and comments are included in scans, and backfill mode is resumable/idempotent. Only add accounts the owner names.
-- Scanning schedule: the owner's Muse runs a daily 12:00 Asia/Taipei scan of the past 24h of Threads food posts, writes `data/raw-posts.json`, runs `bun run scan`, commits changed `shops.json`, and pushes. Push to `main` triggers `.github/workflows/deploy.yml` (build + GitHub Pages deploy). There is intentionally NO scheduled GitHub Actions scan.
-- Data corrections (wrong township, duplicates, mis-extractions) are verified against real-world sources first, then applied as explicit edits with the evidence noted; do not guess a shop's township.
+Muse runs daily at 12:00 Asia/Taipei. Fetch dumps → prep → read summary → resolve review items → scan → publish → report. **On the normal path Muse reads only `prep-summary.json` and the single publish JSON on stdout.** Keep the full results, logs and intermediate JSON out of the conversation and out of Git. Stop on any command failure and report the failed step.
+
+1. From the repo root on `main`, create a fresh ignored directory and pin the end of the 24-hour window.
+
+   ```sh
+   dumps=$(mktemp -d data/threads.XXXXXXXX)
+   end=$(date -u +%Y-%m-%dT%H:%M:%SZ)
+   ```
+
+2. Use the existing fixed Threads connector commands for 台北美食, 新北美食, 台南美食, 高雄美食, @zeke_6973's threads/replies and post comments. Redirect each JSON response to its own `"$dumps/NAME.json"` (one file per page). Request text and metadata only. For a comment page without parent IDs, save it under `{"postId":"…","comments":[…]}` using the ID passed to the fetch. Never infer the parent from the filename. Only add accounts the owner names to `SPECIAL_ACCOUNTS`.
+3. Run prep and read the summary. Check the input, review and orphan counts. An unexpected zero can mean a failed fetch or an unsupported shape.
+
+   ```sh
+   bun run prep -- --input "$dumps" --hours 24 --now "$end" --out data/raw-posts.json --summary prep-summary.json &&
+     cat prep-summary.json
+   ```
+
+4. Only for flagged IDs, consult the relevant source if necessary. Leave uncertain items out. Append verified records to `data/raw-posts.json` in the scanner's existing array format before scanning. Resolve conflicting clues and supply new `shopNames` only with evidence. Re-running prep replaces this file. Verify corrections against real-world sources, record the evidence, and never guess a township or promote provisional sources.
+5. Scan the local file and publish. The empty token keeps the official API dormant. Playwright requires Chromium and its system libraries (see README). On dylan-playground the current local library directory is included below. Omit that setting when the dependencies are installed system-wide. Report the summary counts, review decisions, added/updated shops and deployment status.
+
+   ```sh
+   libs=/tmp/foodmap-work/browser-libs/usr/lib/x86_64-linux-gnu
+   if [ -O "$libs" ]; then export LD_LIBRARY_PATH="$libs${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"; fi
+   THREADS_ACCESS_TOKEN='' bun run scan >"$dumps/scan.log" 2>&1 &&
+     bun run publish 2>"$dumps/publish.log"
+   ```
+
+### Prep input and decisions
+
+`bun run prep -- --input <dir>` uses the paths and 24 hours above by default. `--now` accepts ISO time with a timezone and defaults to the current time. Reuse the same value for reproducible output, including `generatedAt`. Prep reads JSON files recursively, including normalized post arrays and nested objects such as `data.edges[].node`, search results and profile feeds. Examples live in `scripts/fixtures/prep/`.
+
+- Supply a stable `id` (also `pk`, `postId`, `thread_id`, `media_id`) and `text` (also `body`, `message`, `content`, `caption.text`). Use `author`, `username`, `handle` or a nested user/author/owner username. A Threads `url`, `permalink` or `link` can supply the handle. A real `shortcode` or `code` plus handle can supply the permalink.
+- Times include `timestamp`, `created_at`, `taken_at`, `published_at` and camelCase variants. Use zoned ISO strings or Unix seconds/milliseconds. Likes accept `likes`, `likes.count`, `like_count`, `likes_count` and camelCase variants. Missing likes stay omitted so scan preserves existing totals.
+- Nested `comments`/`replies` inherit the post ID. Separate comments can use `parent_id`, `root_post_id`, `reply_to_id`, `post_id` distinct from the comment ID, camelCase equivalents or `replied_to.id`. Unlinked profile replies with their own permalinks are posts. Prep groups by ID, keeps the longest text and maximum likes, merges unique comments and counts missing parents in `counts.orphanComments`. `deduped` counts unique posts. Output sorts by UTC timestamp then ID.
+- Across post and comments, a candidate needs one open county (a district can imply it), at most one district, a food term and no exclusion. Prep uses `src/townships.ts`, scan's `foodTypes`, shop categories except 其他, plus 美食、夜市、餐廳、早午餐、好吃、必吃、推薦. It appends a unique clue such as （台北市信義區） once. Only exact name or alias occurrences in each item's text supply canonical `shopNames` for that county. Scan still performs its own recognition, mention dedupe and likes updates.
+- Drop posts outside the inclusive window, posts confined to closed counties, posts lacking food evidence, and 活動、美食節、快閃、擺攤、批發、販售、團購 without shop evidence. Review conflicting counties or districts (including 中永和), food without a region, invalid post times, unusable candidate sources or comment times, and exclusions with shop evidence such as a known or quoted name, address, business hours or restaurant wording. Review entries never enter scan automatically.
+
+### Publish
+
+`bun run publish` runs `bun test`, checks only `data/shops.json`, and compares shop IDs and contents against pre-commit `git show HEAD:data/shops.json`. No changes means exit 0 with `changed:false`. `bun run publish -- --dry-run` stops after tests and the diff. For changes, publish builds, runs the UI checks, commits only that file, then pushes `origin main`. The push triggers `.github/workflows/deploy.yml`. There is no scheduled GitHub Actions scan.
+
+Publish checks the Pages JSON count and contents for up to five minutes, including updates with unchanged counts. It uses Linux `/proc` and `lsof` on dylan-playground to restart only this project's `bun serve.ts` on 8090 and verify HTTP 200. `deployed` and `localServer` are true only for completed checks. Progress and errors go to stderr. A nonzero exit after commit needs investigation of the push, deployment or local restart even if the working tree is now clean.
 
 ## Frontend conventions
 
@@ -46,7 +84,9 @@ Open regions: Taipei, New Taipei, Tainan, Kaohsiung. Other counties render as �
 - `src/map.ts` — Leaflet map, markers, popups, zoom
 - `src/model.ts` — data parsing/validation, stats (provisional exclusion)
 - `src/style.css` — all styles incl. responsive breakpoints
+- `scripts/prep-raw-posts.ts`, `scripts/threads-dumps.ts` — connector normalization, classification and review
 - `scripts/scan-threads.ts` — ingestion, dedupe, special accounts
+- `scripts/publish-scan.ts` — daily data checks, commit, push and deployment verification
 - `scripts/check-ui.ts` — Playwright UI regression checks
 - `data/shops.json` — the dataset (single source of truth)
 - `SPEC.md` — original product spec

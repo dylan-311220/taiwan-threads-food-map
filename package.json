@@ -7,7 +7,9 @@
     "dev": "bun --hot serve.ts --dev",
     "build": "tsc --noEmit && bun scripts/build.ts",
     "start": "bun serve.ts",
+    "prep": "bun scripts/prep-raw-posts.ts",
     "scan": "bun scripts/scan-threads.ts",
+    "publish": "bun scripts/publish-scan.ts",
     "test:ui": "bun scripts/check-ui.ts"
   },
   "dependencies": {
