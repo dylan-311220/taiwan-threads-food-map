@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#f6f4ec">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#202824">
+  <meta name="description" content="從 Threads 的在地討論，探索台灣各地被推薦的美食店家。">
+  <title>脆食地圖｜台灣美食探索地圖</title>
+  <link rel="icon" href="./assets/brand.svg"><link rel="stylesheet" href="./assets/style.css">
+  <script type="module" src="./assets/main.js"></script>
+</head>
+<body>
+<a class="skip" href="#keyword">跳至店家搜尋</a>
+<header class="topbar"><div class="bar-inner">
+  <a class="brand" href="./" aria-label="脆食地圖首頁"><img src="./assets/brand.svg" width="42" height="42" alt=""><span>脆食地圖<small>TAIWAN FOOD ATLAS</small></span></a>
+  <nav aria-label="主選單"><a class="active-nav" href="#explore"><i data-icon="map"></i>地圖探索</a><button id="about-open"><i data-icon="book-open"></i>使用說明</button></nav>
+  <div class="updated"><span class="status-dot"></span>資料更新<span id="updated">讀取中</span></div>
+</div></header>
+<main id="explore">
+  <section class="intro"><div><h1>台灣美食探索地圖<span class="title-dot">.</span></h1><p>跟著 Threads 的在地推薦，找到下一間想吃的店。</p></div>
+    <div class="metrics"><div><span class="metric-icon coral"><i data-icon="store"></i></span><span><strong id="shop-total">－</strong><small>收錄店家</small></span></div><div><span class="metric-icon gold"><i data-icon="map-pinned"></i></span><span><strong id="county-total">－</strong><small>開放縣市</small></span></div><div><span class="metric-icon sage"><i data-icon="messages-square"></i></span><span><strong id="mentions-total">－</strong><small>討論提及</small></span></div></div>
+  </section>
+  <section class="toolbar" aria-label="搜尋與篩選">
+    <div class="search"><label class="sr" for="keyword">搜尋店名或關鍵字</label><i data-icon="search"></i><input id="keyword" type="search" placeholder="搜尋店名或關鍵字…"></div>
+    <button class="mobile-filter" id="filter-toggle" aria-expanded="false" aria-controls="filter-controls"><i data-icon="sliders-horizontal"></i>篩選<span id="filter-count" hidden></span></button>
+    <div class="filter-controls" id="filter-controls">
+      <div class="select-wrap"><i data-icon="map-pin"></i><label class="sr" for="county">縣市</label><select id="county"><option value="">全部縣市</option></select><i data-icon="chevron-down"></i></div>
+      <div class="filter-block" id="town-block" hidden><button id="town-toggle" class="filter-btn" aria-expanded="false" aria-controls="town-panel"><span>鄉鎮市區</span><i data-icon="chevron-down"></i></button>
+        <section class="popover" id="town-panel" hidden><h2>鄉鎮市區</h2><div class="chips" id="town-chips"></div></section></div>
+      <div class="filter-block"><button id="category-toggle" class="filter-btn" aria-expanded="false" aria-controls="category-panel"><i data-icon="utensils"></i><span>美食類別</span><i data-icon="chevron-down"></i></button>
+        <section class="popover" id="category-panel" hidden><h2>美食類別</h2><div id="category-chips" class="chips"></div></section></div>
+      <div class="filter-block"><button id="advanced-toggle" class="filter-btn" aria-expanded="false" aria-controls="advanced-panel"><i data-icon="sliders-horizontal"></i><span>進階篩選</span><i data-icon="chevron-down"></i></button>
+        <section class="popover advanced" id="advanced-panel" hidden><h2>進階篩選</h2><label>最低討論度（次）<input id="mentions" type="number" min="0" step="1" value="0"></label><label>最低總讚數<input id="likes" type="number" min="0" step="1" value="0"></label><label>最近提及時間<select id="recency"><option value="">全部時間</option><option value="1">近 24 小時</option><option value="7">近 7 天</option></select></label></section></div>
+      <button class="reset" id="reset" disabled><i data-icon="rotate-ccw"></i>重設篩選</button>
+    </div>
+  </section>
+  <div class="workspace">
+    <section class="map-shell" aria-label="台灣互動美食地圖">
+      <div id="map" aria-label="可用方向鍵移動的美食地圖"></div>
+      <div class="map-top">
+        <div class="map-area">
+          <button type="button" class="area-label" id="area-label" title="回到全台概覽" aria-label="回到全台概覽"><i data-icon="map"></i><span id="area">全台概覽</span></button>
+          <div id="nearby-chip" class="area-label nearby-chip" hidden>
+            <span id="nearby-count">附近 5 公里</span><button id="clear-nearby" aria-label="清除附近篩選" title="清除附近篩選"><i data-icon="x"></i></button>
+          </div>
+        </div>
+        <div class="map-actions">
+          <button id="locate-user" class="map-btn locate-user" aria-label="定位我的位置" title="定位我的位置"><i data-icon="locate-fixed"></i></button>
+          <button id="expand-map" class="map-btn" aria-label="展開地圖" title="展開地圖"><i data-icon="maximize"></i></button>
+        </div>
+        <div id="location-status" class="location-status" role="status"></div>
+      </div>
+      <div class="map-controls"><button id="zoom-in" class="map-btn" aria-label="放大地圖" title="放大地圖"><i data-icon="plus"></i></button><button id="zoom-out" class="map-btn" aria-label="縮小地圖" title="縮小地圖"><i data-icon="minus"></i></button><button id="home-map" class="map-btn" aria-label="回到全台概覽" title="回到全台概覽"><i data-icon="map"></i></button></div>
+      <div class="map-key"><div class="compass" aria-hidden="true">N<span></span></div><div class="legend"><strong>討論熱度</strong><span><b class="low"></b>低</span><span><b class="medium"></b>中</span><span><b class="high"></b>高</span></div></div>
+    </section>
+    <aside id="list-panel" aria-label="店家列表">
+      <div class="list-heading"><div class="list-title"><h2><i data-icon="list"></i>店家列表 <span id="result-count" aria-live="polite" aria-atomic="true">0</span></h2><button id="drawer-handle" aria-controls="shops" aria-expanded="false" aria-label="展開店家列表"><i data-icon="chevron-down"></i></button></div><div class="sort"><i data-icon="arrow-down-wide-narrow"></i><label class="sr" for="sort">排序</label><select id="sort"><option value="mentions">討論度最高</option><option value="recent">最新提及</option><option value="likes">讚數最高</option></select><i data-icon="chevron-down"></i></div></div>
+      <div id="shops" class="shops" aria-label="篩選後店家"><div class="empty">正在載入店家…</div></div>
+    </aside>
+  </div>
+  <footer><span><i data-icon="messages-square"></i>資料來源：Threads 公開討論串</span><span>地圖標示為店家概略位置</span></footer>
+</main>
+<dialog id="about" aria-labelledby="about-heading"><div class="dialog-header"><h2 id="about-heading">使用說明</h2><button id="about-close" aria-label="關閉使用說明"><i data-icon="x"></i></button></div><p>點選地圖上的數字可放大查看店家。點選店家卡片可定位並閱讀推薦來源。店名為純文字，只有彈窗內的「Google 地圖搜尋」按鈕會開啟 Google 地圖。</p><h3>討論度怎麼看？</h3><p>討論度是貼文與留言提及店家的總次數。地圖以黃色（1 次）、橘色（2–3 次）、紅色（4 次以上）標示單店熱度。群組中的數字代表店家數量。</p><h3>資料範圍</h3><p>目前開放台北市、新北市、台南市與高雄市。種子資料取自 2026 年 12 月 11 日整理的討論串，提及次數為估計值，未提供的讚數以 0 計。待確認來源不列入統計與排名。位置依行政區估算，位置待確認的店家不列入附近搜尋。餐點照片為類別示意。</p><a class="credits-link" href="./credits.html" target="_blank" rel="noopener">地圖與影像來源 <i data-icon="external-link"></i></a></dialog>
+</body></html>

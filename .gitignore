@@ -1,0 +1,39 @@
+node_modules/
+dist/
+.build-*/
+
+# Local tools, logs and working notes
+.codex/
+.impeccable/
+codex-*.log
+server.log
+*.log
+ZEKE-SEED.json
+ZEKE-FIX.md
+PROMPT.txt
+CODE-REVIEW.md
+FIX-REPORT.md
+UX-CRITIQUE.md
+docs/ux/
+
+# Only the published shop list belongs in Git. This also excludes raw posts,
+# .scan.lock, .scan-state/ and temporary files produced by the scanner.
+/data/*
+!/data/shops.json
+*.sqlite*
+*.db
+*.db-*
+
+# Local credentials
+.env
+.env.*
+.dev.vars*
+.npmrc
+.secrets*
+secrets/
+secrets.json
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx

@@ -1,0 +1,26 @@
+{
+  "name": "taiwan-threads-food-map",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "bun --hot serve.ts --dev",
+    "build": "tsc --noEmit && bun scripts/build.ts",
+    "start": "bun serve.ts",
+    "scan": "bun scripts/scan-threads.ts",
+    "test:ui": "bun scripts/check-ui.ts"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4",
+    "lucide": "^0.577.0"
+  },
+  "devDependencies": {
+    "@turf/boolean-point-in-polygon": "^7.5.1",
+    "@types/bun": "^1.3.0",
+    "@types/leaflet": "^1.9.20",
+    "@types/topojson-client": "^3.1.5",
+    "playwright-core": "1.66.0",
+    "taiwan-atlas": "2021.9.20",
+    "topojson-client": "^3.1.0",
+    "typescript": "^5.9.3"
+  }
+}

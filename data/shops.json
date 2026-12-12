@@ -1,0 +1,6104 @@
+{
+  "updatedAt": "2026-12-11T22:52:08Z",
+  "shops": [
+    {
+      "id": "xinyi-01",
+      "name": "小陳牛肉麵",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.041331,
+      "lng": 121.5765,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 6,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到小陳牛肉麵的牛肉麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 6,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-02",
+      "name": "東加炸雞",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.038755,
+      "lng": 121.577824,
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 4,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到東加炸雞的炸雞。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 4,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-03",
+      "name": "大肥媽潤餅",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.040421,
+      "lng": 121.57398,
+      "categories": [
+        "潤餅"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到大肥媽潤餅的潤餅。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-04",
+      "name": "聚鼎",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.042021,
+      "lng": 121.578875,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到聚鼎的小吃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-05",
+      "name": "香廚炒飯",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.036858,
+      "lng": 121.575909,
+      "categories": [
+        "炒飯"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到香廚炒飯的炒飯。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-06",
+      "name": "牛味牛肉麵",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.043366,
+      "lng": 121.574486,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "牛味牛肉麵，有人認為比小陳好吃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "有人認為比小陳好吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-07",
+      "name": "老王牛肉麵",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.039141,
+      "lng": 121.580439,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到老王牛肉麵的牛肉麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-08",
+      "name": "易鄉涼麵",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.03818,
+      "lng": 121.572611,
+      "categories": [
+        "涼麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到易鄉涼麵的涼麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-09",
+      "name": "陳家涼麵",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.044582,
+      "lng": 121.5781,
+      "categories": [
+        "涼麵",
+        "水餃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到陳家涼麵的涼麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-10",
+      "name": "老翔記麻辣燙",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.035642,
+      "lng": 121.578382,
+      "categories": [
+        "麻辣燙"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到老翔記麻辣燙的麻辣燙。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-11",
+      "name": "玉里傳統小吃店",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.042397,
+      "lng": 121.571804,
+      "categories": [
+        "乾拌麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到玉里傳統小吃店的乾拌麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-12",
+      "name": "品豐小食",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.041824,
+      "lng": 121.581677,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到品豐小食的小吃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-13",
+      "name": "阿諦海鮮麵疙瘩",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.035306,
+      "lng": 121.573664,
+      "categories": [
+        "麵疙瘩"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到阿諦海鮮麵疙瘩的麵疙瘩。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-14",
+      "name": "施家麻油腰花",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.045942,
+      "lng": 121.575237,
+      "categories": [
+        "滷肉飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到施家麻油腰花的滷肉飯。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-15",
+      "name": "燕山湯圓永春店",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.036696,
+      "lng": 121.581484,
+      "categories": [
+        "湯圓"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到燕山湯圓永春店的湯圓。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-16",
+      "name": "道食樂",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.03939,
+      "lng": 121.570253,
+      "categories": [
+        "韓式"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到道食樂的韓式。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-17",
+      "name": "無敵水餃",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.04517,
+      "lng": 121.580688,
+      "categories": [
+        "水餃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-10-19T09:32:28Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@artemis.doll/post/Deq8aDjD0tO",
+          "author": "@artemis.doll",
+          "summary": "虎林街一帶的討論串提到無敵水餃的水餃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinyi-18",
+      "name": "永春油飯",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.033512,
+      "lng": 121.576777,
+      "categories": [
+        "油飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2724,
+      "lastMentionedAt": "2026-10-01T01:43:07Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yuyanapaq.10/post/Dd7wYuAEs-d",
+          "author": "@yuyanapaq.10",
+          "summary": "永春油飯，店名未確認。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 2724
+        }
+      ],
+      "note": "店名未確認",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-01",
+      "name": "福順牛肉湯",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.133431,
+      "lng": 120.2955,
+      "categories": [
+        "牛肉湯"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "福順牛肉湯，另稱順福牛肉湯。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 0
+        }
+      ],
+      "note": "另稱順福牛肉湯",
+      "aliases": [
+        "順福牛肉湯"
+      ],
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-02",
+      "name": "好口味廣東粥",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.130855,
+      "lng": 120.296824,
+      "categories": [
+        "廣東粥"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到好口味廣東粥的廣東粥。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-03",
+      "name": "洪城牛肉麵",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.132521,
+      "lng": 120.29298,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到洪城牛肉麵的牛肉麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-04",
+      "name": "玉竹根",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.134121,
+      "lng": 120.297875,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到玉竹根的小吃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-05",
+      "name": "連長牛肉麵",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.128958,
+      "lng": 120.294909,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到連長牛肉麵的牛肉麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-06",
+      "name": "味道食堂",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.135466,
+      "lng": 120.293486,
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "味道食堂，善化高中對面。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "善化高中對面",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-07",
+      "name": "滿粵餐館",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.131241,
+      "lng": 120.299439,
+      "categories": [
+        "粵菜",
+        "煲仔飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到滿粵餐館的粵菜。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-08",
+      "name": "曾記熱炒",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.13028,
+      "lng": 120.291611,
+      "categories": [
+        "熱炒"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到曾記熱炒的熱炒。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-09",
+      "name": "芬菊健康餐廳",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.136682,
+      "lng": 120.2971,
+      "categories": [
+        "健康餐"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到芬菊健康餐廳的健康餐。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-10",
+      "name": "CFB餐酒館",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.127742,
+      "lng": 120.297382,
+      "categories": [
+        "餐酒館"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到CFB餐酒館的餐酒館。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-11",
+      "name": "錢樂日式涮涮鍋善化店",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.134497,
+      "lng": 120.290804,
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到錢樂日式涮涮鍋善化店的火鍋。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-12",
+      "name": "海老大叔炸蝦本鋪",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.133924,
+      "lng": 120.300677,
+      "categories": [
+        "炸蝦"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "海老大叔炸蝦本鋪，黃昏市場。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "黃昏市場",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-13",
+      "name": "豚吉屋",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.127406,
+      "lng": 120.292664,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-27T13:25:09Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chopper_foodlife/post/DdytjE9lJ9S",
+          "author": "@chopper_foodlife",
+          "summary": "善化區美食討論串提到豚吉屋的拉麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-14",
+      "name": "麵家壹霖丸",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.138042,
+      "lng": 120.294237,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到麵家壹霖丸的拉麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-15",
+      "name": "八方緣烤鴨潛艇堡",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.128796,
+      "lng": 120.300484,
+      "categories": [
+        "烤鴨"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到八方緣烤鴨潛艇堡的烤鴨。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-16",
+      "name": "米點子",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.13149,
+      "lng": 120.289253,
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到米點子的甜點。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shanhua-17",
+      "name": "阿呆海鮮湯",
+      "county": "台南市",
+      "township": "善化區",
+      "lat": 23.13727,
+      "lng": 120.299688,
+      "categories": [
+        "海鮮湯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-11-18T05:40:30Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bud_626/post/Df3xtVZEwID",
+          "author": "@bud_626",
+          "summary": "善化區美食討論串提到阿呆海鮮湯的海鮮湯。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinshi-01",
+      "name": "阿華意麵",
+      "county": "台南市",
+      "township": "新市區",
+      "lat": 23.081531,
+      "lng": 120.293,
+      "categories": [
+        "意麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-14T02:33:40Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@iamlunaho/post/DdQEqBrE-x0",
+          "author": "@iamlunaho",
+          "summary": "阿華意麵，鮮蝦餛飩乾麵。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "鮮蝦餛飩乾麵",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinshi-02",
+      "name": "古早味麵店",
+      "county": "台南市",
+      "township": "新市區",
+      "lat": 23.078955,
+      "lng": 120.294324,
+      "categories": [
+        "板條"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-14T02:33:40Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@iamlunaho/post/DdQEqBrE-x0",
+          "author": "@iamlunaho",
+          "summary": "新市區美食討論串提到古早味麵店的板條。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinshi-03",
+      "name": "新市椒點乾鍋",
+      "county": "台南市",
+      "township": "新市區",
+      "lat": 23.080621,
+      "lng": 120.29048,
+      "categories": [
+        "乾鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-14T02:33:40Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@iamlunaho/post/DdQEqBrE-x0",
+          "author": "@iamlunaho",
+          "summary": "新市區美食討論串提到新市椒點乾鍋的乾鍋。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinshi-04",
+      "name": "日日夜宵",
+      "county": "台南市",
+      "township": "新市區",
+      "lat": 23.082221,
+      "lng": 120.295375,
+      "categories": [
+        "宵夜"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-14T02:33:40Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@iamlunaho/post/DdQEqBrE-x0",
+          "author": "@iamlunaho",
+          "summary": "新市區美食討論串提到日日夜宵的宵夜。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinshi-05",
+      "name": "花躲田間",
+      "county": "台南市",
+      "township": "新市區",
+      "lat": 23.077058,
+      "lng": 120.292409,
+      "categories": [
+        "餐廳"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-14T02:33:40Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@iamlunaho/post/DdQEqBrE-x0",
+          "author": "@iamlunaho",
+          "summary": "花躲田間，好停車。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "好停車",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinshi-06",
+      "name": "端出牛肉小紅堂南科店",
+      "county": "台南市",
+      "township": "新市區",
+      "lat": 23.083566,
+      "lng": 120.290986,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-14T02:33:40Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@iamlunaho/post/DdQEqBrE-x0",
+          "author": "@iamlunaho",
+          "summary": "端出牛肉小紅堂南科店，大順三路125號2樓。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 0
+        }
+      ],
+      "note": "大順三路125號2樓",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinshi-07",
+      "name": "遇山茶",
+      "county": "台南市",
+      "township": "新市區",
+      "lat": 23.079341,
+      "lng": 120.296939,
+      "categories": [
+        "茶飲"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-14T02:33:40Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@iamlunaho/post/DdQEqBrE-x0",
+          "author": "@iamlunaho",
+          "summary": "新市區美食討論串提到遇山茶的茶飲。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "xinshi-08",
+      "name": "麻辣串串香",
+      "county": "台南市",
+      "township": "新市區",
+      "lat": 23.07838,
+      "lng": 120.289111,
+      "categories": [
+        "串串"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-14T02:33:40Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@iamlunaho/post/DdQEqBrE-x0",
+          "author": "@iamlunaho",
+          "summary": "新市區美食討論串提到麻辣串串香的串串。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 0
+        }
+      ],
+      "note": "",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-2b7f106c7ccd4b53",
+      "name": "堀江麵",
+      "county": "高雄市",
+      "township": "鹽埕區",
+      "lat": 22.621639,
+      "lng": 120.281389,
+      "categories": [
+        "麵店"
+      ],
+      "mentions": 5,
+      "postCount": 1,
+      "totalLikes": 34949,
+      "lastMentionedAt": "2026-02-01T13:18:37Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@heyitsmintea/post/DUN3m5OEyp7",
+          "author": "@heyitsmintea",
+          "summary": "乾麵+甘蔗燻雞、土魠魚粥，留言區最多人點名。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 5,
+          "likes": 34949
+        }
+      ],
+      "note": "乾麵+甘蔗燻雞、土魠魚粥，留言區最多人點名（heyitsmintea 串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-303bacc72d320a70",
+      "name": "鴨肉珍",
+      "county": "高雄市",
+      "township": "鹽埕區",
+      "lat": 22.621769,
+      "lng": 120.285664,
+      "categories": [
+        "鴨肉飯"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 34949,
+      "lastMentionedAt": "2026-02-01T13:18:37Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@heyitsmintea/post/DUN3m5OEyp7",
+          "author": "@heyitsmintea",
+          "summary": "吃完散步去駁二。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 34949
+        }
+      ],
+      "note": "吃完散步去駁二",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-e886a0ab38cc367d",
+      "name": "國秀",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.626228,
+      "lng": 120.321033,
+      "categories": [
+        "燒烤串燒"
+      ],
+      "mentions": 4,
+      "postCount": 1,
+      "totalLikes": 34949,
+      "lastMentionedAt": "2026-02-01T13:18:37Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@heyitsmintea/post/DUN3m5OEyp7",
+          "author": "@heyitsmintea",
+          "summary": "不好訂，燒烤串與每月限定菜。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 4,
+          "likes": 34949
+        }
+      ],
+      "note": "不好訂，燒烤串與每月限定菜（heyitsmintea 串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-1149ec060a9c1afd",
+      "name": "京都竹庵六合店",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.620343,
+      "lng": 120.323094,
+      "categories": [
+        "日式定食",
+        "丼飯"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "六合路41號，日籍主廚。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 1973
+        }
+      ],
+      "note": "六合路41號，日籍主廚",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-21a8e894f7bccf7f",
+      "name": "鮪魚海產粥",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.62079,
+      "lng": 120.323,
+      "categories": [
+        "海產粥"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "四維二路。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "四維二路",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-8ccd09c3a329b95a",
+      "name": "心滿義廚",
+      "county": "高雄市",
+      "township": "左營區",
+      "lat": 22.68537,
+      "lng": 120.288787,
+      "categories": [
+        "義大利麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "華夏路598號，手工醬，寵物友善。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "華夏路598號，手工醬，寵物友善（aasta 串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-7e316f78ddddfd89",
+      "name": "吳家鴨肉飯",
+      "county": "高雄市",
+      "township": "左營區",
+      "lat": 22.684971,
+      "lng": 120.291568,
+      "categories": [
+        "鴨肉飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "榮總附近。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "榮總附近",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-3909f6996c3ec7cd",
+      "name": "好賀炸雞正忠店",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.64791,
+      "lng": 120.321133,
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "正忠路115號，中藥炸雞。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "正忠路115號，中藥炸雞（aasta 串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-2c179ba483743f44",
+      "name": "三鳳宮麵",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.647556,
+      "lng": 120.318646,
+      "categories": [
+        "麵店"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "三鳳宮旁。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "三鳳宮旁",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-443081e7725a6d88",
+      "name": "德記陽春麵",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.648215,
+      "lng": 120.317942,
+      "categories": [
+        "陽春麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "麻醬乾麵配豬皮。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "麻醬乾麵配豬皮",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-01f15a2c11b71082",
+      "name": "好賀炸雞凱旋店",
+      "county": "高雄市",
+      "township": "鳳山區",
+      "lat": 22.610433,
+      "lng": 120.354416,
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "凱旋路288號。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "凱旋路288號",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-90a45feae44657ec",
+      "name": "三民路早餐之家",
+      "county": "高雄市",
+      "township": "鳳山區",
+      "lat": 22.614335,
+      "lng": 120.354573,
+      "categories": [
+        "早餐",
+        "小籠包"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "厚皮小籠包（50歲在地人口袋名單）。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "厚皮小籠包（50歲在地人口袋名單）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-b4fef55b7ea094f4",
+      "name": "李家肉圓",
+      "county": "高雄市",
+      "township": "鳳山區",
+      "lat": 22.615329,
+      "lng": 120.358659,
+      "categories": [
+        "肉圓"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "瑞興街。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "瑞興街",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-8e0770738671e5a7",
+      "name": "國民市場魚丸",
+      "county": "高雄市",
+      "township": "鳳山區",
+      "lat": 22.614264,
+      "lng": 120.355025,
+      "categories": [
+        "魚丸"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "返鄉伴手禮，要跟店家要高湯。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "返鄉伴手禮，要跟店家要高湯",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-cc47634bf2ec1c7a",
+      "name": "鳳山蚵仔麵線",
+      "county": "高雄市",
+      "township": "鳳山區",
+      "lat": 22.615966,
+      "lng": 120.354665,
+      "categories": [
+        "蚵仔麵線"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "25年老字號。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "25年老字號",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-4c8a1b07213a78d4",
+      "name": "四目食堂",
+      "county": "高雄市",
+      "township": "楠梓區",
+      "lat": 22.719383,
+      "lng": 120.297569,
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "魚套餐。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "魚套餐",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-89535b3337e4ca84",
+      "name": "京都竹庵復興店",
+      "county": "高雄市",
+      "township": "前鎮區",
+      "lat": 22.592645,
+      "lng": 120.311454,
+      "categories": [
+        "日式定食",
+        "丼飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "復興三路197號。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "復興三路197號",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-2bf640a10e2f9baf",
+      "name": "雷神",
+      "county": "高雄市",
+      "township": "前鎮區",
+      "lat": 22.590092,
+      "lng": 120.310727,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "瑞隆路。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "瑞隆路",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-3eb3eba9cef616f8",
+      "name": "大樹菜市場臭豆腐",
+      "county": "高雄市",
+      "township": "大樹區",
+      "lat": 22.709284,
+      "lng": 120.428354,
+      "categories": [
+        "臭豆腐"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "從小吃到大，泡菜好吃。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "從小吃到大，泡菜好吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-3832e3460c74b093",
+      "name": "厚德福",
+      "county": "高雄市",
+      "township": "新興區",
+      "lat": 22.627997,
+      "lng": 120.309425,
+      "categories": [
+        "湯包",
+        "麵食"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 34949,
+      "lastMentionedAt": "2026-02-01T13:18:37Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@heyitsmintea/post/DUN3m5OEyp7",
+          "author": "@heyitsmintea",
+          "summary": "連 BTS 都來朝聖。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 34949
+        }
+      ],
+      "note": "連 BTS 都來朝聖（heyitsmintea 串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-ac0ed06748e58265",
+      "name": "山西有珍牛肉麵",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.651055,
+      "lng": 120.320089,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-9f8db5e08896f53d",
+      "name": "愛嬌姨臭豆腐",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.650713,
+      "lng": 120.319363,
+      "categories": [
+        "臭豆腐"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-82658c9edca62c51",
+      "name": "輝哥鱔魚花枝麵",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.649916,
+      "lng": 120.318235,
+      "categories": [
+        "鱔魚麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-836e2f523cb0c0dd",
+      "name": "木易蒸食",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.649944,
+      "lng": 120.315684,
+      "categories": [
+        "蒸餃",
+        "湯包"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認，蒸餃與鮮肉湯包。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認，蒸餃與鮮肉湯包",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-5eca741184a6264e",
+      "name": "金香館",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.648942,
+      "lng": 120.317564,
+      "categories": [
+        "石頭火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-72d0714c0848d1d5",
+      "name": "吉胤家",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.623009,
+      "lng": 120.319738,
+      "categories": [
+        "咖哩飯",
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-0c831bff7478b0b4",
+      "name": "鋒勝豚王豬排",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.620212,
+      "lng": 120.317406,
+      "categories": [
+        "豬排"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-376bd67d43f3b3a0",
+      "name": "中村製麵",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.621385,
+      "lng": 120.322505,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-4b5de64d3a7a82d6",
+      "name": "初熙咖哩",
+      "county": "高雄市",
+      "township": "新興區",
+      "lat": 22.628521,
+      "lng": 120.309507,
+      "categories": [
+        "咖哩"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 34949,
+      "lastMentionedAt": "2026-02-01T13:18:37Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@heyitsmintea/post/DUN3m5OEyp7",
+          "author": "@heyitsmintea",
+          "summary": "鄉鎮待確認，內用免費續咖哩醬。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 34949
+        }
+      ],
+      "note": "鄉鎮待確認，內用免費續咖哩醬",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-c7a87fa909250b48",
+      "name": "牛老二",
+      "county": "高雄市",
+      "township": "三民區",
+      "lat": 22.651809,
+      "lng": 120.317881,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-8a00d7ad3c80b222",
+      "name": "秀麵館",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.623643,
+      "lng": 120.322537,
+      "categories": [
+        "麵館"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認，湯頭濃郁清爽。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認，湯頭濃郁清爽",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-d29dbbb6e6305296",
+      "name": "川壽司",
+      "county": "高雄市",
+      "township": "苓雅區",
+      "lat": 22.625629,
+      "lng": 120.321773,
+      "categories": [
+        "壽司"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-08T05:00:01Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "鄉鎮待確認。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        }
+      ],
+      "note": "鄉鎮待確認",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-e6749f73e5ea6cd7",
+      "name": "誠贊號",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.01225,
+      "lng": 121.47482,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 43,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "留言最高讚推薦：回板橋必騰一餐，整張菜單都好吃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 43,
+          "likes": 12405
+        }
+      ],
+      "note": "留言讚數 493（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-0bd84072805d3aad",
+      "name": "老曹餛飩",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.00953,
+      "lng": 121.45934,
+      "categories": [
+        "麵食"
+      ],
+      "mentions": 53,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "留言高讚推薦的餛飩店。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 53,
+          "likes": 12405
+        }
+      ],
+      "note": "座標為板橋區中心附近，整合時建議再校準；留言讚數 270（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-5e8deaf3f619b0ce",
+      "name": "葉家藥燉排骨",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.02023,
+      "lng": 121.48131,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 11,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "藥燉排骨與滷肉飯被推。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 11,
+          "likes": 12405
+        }
+      ],
+      "note": "留言讚數 180（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-60f83ca9b65035bb",
+      "name": "盧卡樹",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.03042,
+      "lng": 121.46784,
+      "categories": [
+        "餐廳"
+      ],
+      "mentions": 13,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "吳鳳路上的店，被留言高讚推薦。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 13,
+          "likes": 12405
+        }
+      ],
+      "note": "留言讚數 121（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-7218d6068b8052be",
+      "name": "品都串燒",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.00795,
+      "lng": 121.46362,
+      "categories": [
+        "燒烤串燒"
+      ],
+      "mentions": 12,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "留言推薦品都串燒。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 12,
+          "likes": 12405
+        }
+      ],
+      "note": "留言讚數 105（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-04c20c90d5f0832c",
+      "name": "古早味小吃（小餛飩肉羹湯油飯）",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.01195,
+      "lng": 121.46575,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 9,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "留言稱餛飩湯加半熟蛋包、乾麵都好吃，清晨營業。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 9,
+          "likes": 12405
+        }
+      ],
+      "note": "座標為板橋區中心附近，整合時建議再校準；留言讚數 87（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-21e4b83a4e813794",
+      "name": "咖喱小屋",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.01599,
+      "lng": 121.47404,
+      "categories": [
+        "咖哩"
+      ],
+      "mentions": 7,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "留言推薦的咖哩店。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 7,
+          "likes": 12405
+        }
+      ],
+      "note": "留言讚數 63（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-0fc0a4c94f8a3535",
+      "name": "懿品小珍",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.02692,
+      "lng": 121.45898,
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "留言推薦的烘焙甜點店。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 12405
+        }
+      ],
+      "note": "留言讚數 29（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-b57389d82b83d83b",
+      "name": "攏氏麵",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.01532,
+      "lng": 121.45439,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-11-30T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "大智街牛肉麵，留言稱肉大塊、湯頭濃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 12405
+        }
+      ],
+      "note": "留言讚數 1（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-bd135192d51ea3f1",
+      "name": "新海路虱目魚",
+      "county": "新北市",
+      "township": "板橋區",
+      "lat": 25.02503,
+      "lng": 121.45974,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "新海路虱目魚，出現在留言的板橋口袋清單中。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 12405
+        }
+      ],
+      "note": "留言讚數 27（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-114b85957af2043b",
+      "name": "八條壽司",
+      "county": "新北市",
+      "township": "三峽區",
+      "lat": 24.93875,
+      "lng": 121.37362,
+      "categories": [
+        "壽司"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 12405,
+      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
+          "author": "@li.sijing13491",
+          "summary": "板橋串留言順帶推薦三峽八條壽司為口袋必吃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 12405
+        }
+      ],
+      "note": "座標為三峽國光街一帶，整合時建議再校準；留言讚數 1（板橋神級美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-3503928e379e2864",
+      "name": "羊叔叔",
+      "county": "新北市",
+      "township": "新莊區",
+      "lat": 25.03568,
+      "lng": 121.45046,
+      "categories": [
+        "早餐"
+      ],
+      "mentions": 19,
+      "postCount": 1,
+      "totalLikes": 5405,
+      "lastMentionedAt": "2026-01-03T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yutong_44/post/DTDQAYikWT1",
+          "author": "@yutong_44",
+          "summary": "早餐推薦：藍莓乳酪醬與瑪格麗特蛋餅被大推。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 19,
+          "likes": 5405
+        }
+      ],
+      "note": "座標為新莊區中心附近，整合時建議再校準；留言讚數 348（新莊美食戰區串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-1cd5a53090571cab",
+      "name": "熟度精緻鍋物（新莊昌平店）",
+      "county": "新北市",
+      "township": "新莊區",
+      "lat": 25.05371,
+      "lng": 121.45469,
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 23,
+      "postCount": 1,
+      "totalLikes": 5405,
+      "lastMentionedAt": "2026-01-03T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yutong_44/post/DTDQAYikWT1",
+          "author": "@yutong_44",
+          "summary": "被稱為新莊第一名火鍋，推酒釀番茄湯底加霜降牛肉。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 23,
+          "likes": 5405
+        }
+      ],
+      "note": "座標為昌平街一帶；留言讚數 224（新莊美食戰區串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-91a259ed31d3fef5",
+      "name": "QQ蛋芝麻球",
+      "county": "新北市",
+      "township": "新莊區",
+      "lat": 25.034,
+      "lng": 121.448,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 14,
+      "postCount": 1,
+      "totalLikes": 5405,
+      "lastMentionedAt": "2026-01-03T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yutong_44/post/DTDQAYikWT1",
+          "author": "@yutong_44",
+          "summary": "從小吃到大的地瓜球。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 14,
+          "likes": 5405
+        }
+      ],
+      "note": "座標為新莊區中心附近，整合時建議再校準；留言讚數 171（新莊美食戰區串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-c099bb18a86b8502",
+      "name": "劉家豆花",
+      "county": "新北市",
+      "township": "新莊區",
+      "lat": 25.02725,
+      "lng": 121.4292,
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 5,
+      "postCount": 1,
+      "totalLikes": 5405,
+      "lastMentionedAt": "2026-01-03T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yutong_44/post/DTDQAYikWT1",
+          "author": "@yutong_44",
+          "summary": "後港一路豆花，推芋頭豆花與黑糖綿綿冰。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 5,
+          "likes": 5405
+        }
+      ],
+      "note": "留言讚數 38（新莊美食戰區串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-dcbff01606791bdb",
+      "name": "阿忠牛肉麵",
+      "county": "新北市",
+      "township": "新莊區",
+      "lat": 25.01959,
+      "lng": 121.42705,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 4,
+      "postCount": 1,
+      "totalLikes": 5405,
+      "lastMentionedAt": "2026-01-03T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yutong_44/post/DTDQAYikWT1",
+          "author": "@yutong_44",
+          "summary": "出現在留言的新莊牛肉麵清單中。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 4,
+          "likes": 5405
+        }
+      ],
+      "note": "留言讚數 6（新莊美食戰區串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-d662f5f58c1d36a6",
+      "name": "胖師傅川味牛肉麵",
+      "county": "新北市",
+      "township": "新莊區",
+      "lat": 25.04368,
+      "lng": 121.44485,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 4,
+      "postCount": 1,
+      "totalLikes": 5405,
+      "lastMentionedAt": "2026-01-03T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yutong_44/post/DTDQAYikWT1",
+          "author": "@yutong_44",
+          "summary": "出現在留言的新莊牛肉麵清單中。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 4,
+          "likes": 5405
+        }
+      ],
+      "note": "留言讚數 6（新莊美食戰區串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-17b1f530e93351bf",
+      "name": "徐記雞腿",
+      "county": "新北市",
+      "township": "新莊區",
+      "lat": 25.02337,
+      "lng": 121.42331,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 5405,
+      "lastMentionedAt": "2026-12-06T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yutong_44/post/DTDQAYikWT1",
+          "author": "@yutong_44",
+          "summary": "留言稱每天首選的雞腿。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 5405
+        }
+      ],
+      "note": "留言讚數 13（新莊美食戰區串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-e50aa04402b625ae",
+      "name": "蕭家臭豆腐",
+      "county": "新北市",
+      "township": "中和區",
+      "lat": 25.0017,
+      "lng": 121.50075,
+      "categories": [
+        "臭豆腐"
+      ],
+      "mentions": 6,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-05-20T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "中和大廟旁臭豆腐，留言高讚。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 6,
+          "likes": 303
+        }
+      ],
+      "note": "留言讚數 98（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-40209e40558b338d",
+      "name": "大胖肉羹",
+      "county": "新北市",
+      "township": "中和區",
+      "lat": 25.00432,
+      "lng": 121.50456,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 5,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-05-20T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "光華街肉羹與家庭炒飯被推。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 5,
+          "likes": 303
+        }
+      ],
+      "note": "留言讚數 14（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-d165d8154ce2f5b1",
+      "name": "許家莊雞魯飯",
+      "county": "新北市",
+      "township": "中和區",
+      "lat": 25.00236,
+      "lng": 121.47256,
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-05-20T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "莒光路雞魯飯被推。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 303
+        }
+      ],
+      "note": "留言讚數 25（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-891488f1320f4ddc",
+      "name": "香珍鍋貼",
+      "county": "新北市",
+      "township": "中和區",
+      "lat": 24.99616,
+      "lng": 121.48341,
+      "categories": [
+        "麵食"
+      ],
+      "mentions": 5,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-05-20T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "出現在中和留言的必吃清單中。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 5,
+          "likes": 303
+        }
+      ],
+      "note": "留言讚數 7（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-693d443203511fbe",
+      "name": "洪記涼麵",
+      "county": "新北市",
+      "township": "中和區",
+      "lat": 24.99592,
+      "lng": 121.4837,
+      "categories": [
+        "涼麵"
+      ],
+      "mentions": 5,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-05-20T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "出現在中和留言的必吃清單中。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 5,
+          "likes": 303
+        }
+      ],
+      "note": "留言讚數 7（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-e09a18c9c55e2c60",
+      "name": "Pizza Power",
+      "county": "新北市",
+      "township": "中和區",
+      "lat": 25.00135,
+      "lng": 121.50267,
+      "categories": [
+        "披薩"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-12-08T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "福和宮附近廣福路巷內的羅馬式方形披薩。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 303
+        }
+      ],
+      "note": "座標為廣福路一帶；留言讚數 3（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-9b26199b67c43022",
+      "name": "暖日",
+      "county": "新北市",
+      "township": "永和區",
+      "lat": 24.99885,
+      "lng": 121.52036,
+      "categories": [
+        "餐廳"
+      ],
+      "mentions": 6,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-05-20T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "秀朗國小附近餐廳，推薯泥、義大利麵與法式吐司。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 6,
+          "likes": 303
+        }
+      ],
+      "note": "座標為秀朗國小一帶；留言讚數 138（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-8977ec61f792bc10",
+      "name": "katsu鑫",
+      "county": "新北市",
+      "township": "永和區",
+      "lat": 25.00431,
+      "lng": 121.51428,
+      "categories": [
+        "豬排"
+      ],
+      "mentions": 6,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-05-20T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "永安市場站附近的豬排店，被留言點名。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 6,
+          "likes": 303
+        }
+      ],
+      "note": "座標為永安市場一帶；留言讚數 138（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-deabc64a360c386b",
+      "name": "通庵咖哩",
+      "county": "新北市",
+      "township": "永和區",
+      "lat": 25.006,
+      "lng": 121.51674,
+      "categories": [
+        "咖哩"
+      ],
+      "mentions": 6,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-05-20T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@daniel.exia/post/DYjMXtOibrb",
+          "author": "@daniel.exia",
+          "summary": "永安市場站附近的咖哩店，被留言點名。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 6,
+          "likes": 303
+        }
+      ],
+      "note": "座標為永和中正路一帶，整合時建議再校準；留言讚數 138（中和私房美食徵集串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-5672392bc51c20a8",
+      "name": "葉家小籠包",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.05432,
+      "lng": 121.4916,
+      "categories": [
+        "小籠包"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-06T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "原串作者心目中第一名，留言亦多次附議。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 663
+        }
+      ],
+      "note": "原串作者心目中第一名（非留言讚數）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-31c38715e3a2e034",
+      "name": "西班牙樹",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.067408,
+      "lng": 121.500485,
+      "categories": [
+        "餐廳"
+      ],
+      "mentions": 6,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-06T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "烤雞與潛艇堡被大推，常與家人朋友去吃。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 6,
+          "likes": 663
+        }
+      ],
+      "note": "三和路二段一帶；留言讚數 139（三重蘆洲私藏美食串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-34fc5415012f4144",
+      "name": "椈壽司",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.0564,
+      "lng": 121.49169,
+      "categories": [
+        "壽司"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-06T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "留言推薦的壽司店。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 663
+        }
+      ],
+      "note": "留言讚數 32（三重蘆洲私藏美食串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-75dd0a29299036cc",
+      "name": "店小二",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.06265,
+      "lng": 121.4954,
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-06T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "留言清單中的三重老店。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 663
+        }
+      ],
+      "note": "留言讚數 26（三重蘆洲私藏美食串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-f73dc1f07be8bcdb",
+      "name": "睿盛香麵村",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.06137,
+      "lng": 121.48836,
+      "categories": [
+        "麵店"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-07T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "留言推薦的麵店。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 663
+        }
+      ],
+      "note": "座標為三重區中心附近，整合時建議再校準；留言讚數 8（三重蘆洲私藏美食串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-a23e267a2bd4eb49",
+      "name": "弘記豆漿",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.05366,
+      "lng": 121.48885,
+      "categories": [
+        "早餐"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-06T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "留言推蛋餅。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 663
+        }
+      ],
+      "note": "座標為集美街一帶，整合時建議再校準；留言讚數 0（三重蘆洲私藏美食串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-de2113d853ca1178",
+      "name": "阿榮切仔麵",
+      "county": "新北市",
+      "township": "蘆洲區",
+      "lat": 25.08152,
+      "lng": 121.46344,
+      "categories": [
+        "麵店"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-06T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "留言稱蘆洲切仔麵，天天吃都沒問題。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 663
+        }
+      ],
+      "note": "留言讚數 22（三重蘆洲私藏美食串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-1ae1a6238f15922d",
+      "name": "添丁切仔麵",
+      "county": "新北市",
+      "township": "蘆洲區",
+      "lat": 25.08307,
+      "lng": 121.47128,
+      "categories": [
+        "麵店"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-06T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "留言稱從小吃到大。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 663
+        }
+      ],
+      "note": "留言讚數 1（三重蘆洲私藏美食串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-68802bd6080b7dc5",
+      "name": "家常大滷麵",
+      "county": "新北市",
+      "township": "蘆洲區",
+      "lat": 25.08867,
+      "lng": 121.47158,
+      "categories": [
+        "麵店"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 663,
+      "lastMentionedAt": "2026-12-07T00:00:00Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fefefood66/post/Dgm5TdzElhC",
+          "author": "@fefefood66",
+          "summary": "招牌大滷麵、紅油抄手被推，常賣光。",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 663
+        }
+      ],
+      "note": "留言讚數 2（三重蘆洲私藏美食串）",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-7df399a249dd67f8",
+      "name": "五燈獎",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.063044,
+      "lng": 121.487861,
+      "categories": [
+        "豬腳飯"
+      ],
+      "mentions": 7,
+      "postCount": 2,
+      "totalLikes": 27617,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXXC-WIPrm",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 豬腳豆腐配蘿蔔湯，清爽不膩",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 27319
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfCRmh8AShr",
+          "author": "@zeke_6973",
+          "summary": "2026-10-28 · 討論串提及五燈獎。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 298
+        }
+      ],
+      "note": "豬腳豆腐配蘿蔔湯，清爽不膩",
+      "locationPrecision": "township",
+      "unallocatedMentions": 5
+    },
+    {
+      "id": "shop-6ec269fb50e79b41",
+      "name": "十一香",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.988189,
+      "lng": 121.573358,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 7,
+      "postCount": 4,
+      "totalLikes": 9167,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfEObM2ID6l",
+          "author": "@zeke_6973",
+          "summary": "2026-10-28 · 世新景美愛店，必加辣椒油榨菜碎",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfEPZk4IGxq",
+          "author": "@zeke_6973",
+          "summary": "2026-10-28 · 討論串提及十一香。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd8P6hLoCDe",
+          "author": "@zeke_6973",
+          "summary": "2026-09-30 · 討論串提及十一香。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 討論串提及十一香。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "世新景美愛店，必加辣椒油榨菜碎",
+      "locationPrecision": "township",
+      "unallocatedMentions": 3,
+      "unallocatedLikes": 1184
+    },
+    {
+      "id": "shop-748c1851e05f7849",
+      "name": "天使雞排",
+      "county": "新北市",
+      "township": "永和區",
+      "lat": 25.007917,
+      "lng": 121.513915,
+      "categories": [
+        "雞排"
+      ],
+      "mentions": 6,
+      "postCount": 1,
+      "totalLikes": 718,
+      "lastMentionedAt": "2026-11-02T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfPHDxGoFEl",
+          "author": "@zeke_6973",
+          "summary": "2026-11-02 · 皮薄肉厚，脆皮超酥脆。留言指向新北市永和區樂華夜市店。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 6,
+          "likes": 718
+        }
+      ],
+      "note": "皮薄肉厚，脆皮超酥脆。樂華夜市店（新北市永和區永平路32號1樓）。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-8309867092925d84",
+      "name": "一番地",
+      "county": "台北市",
+      "township": "中正區",
+      "lat": 25.032553,
+      "lng": 121.520016,
+      "categories": [
+        "壽喜燒"
+      ],
+      "mentions": 5,
+      "postCount": 2,
+      "totalLikes": 11106,
+      "lastMentionedAt": "2026-11-21T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgAR1N7oLOv",
+          "author": "@zeke_6973",
+          "summary": "2026-11-21 · 北車店，肉比Mo-Mo好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgASBfEIIxT",
+          "author": "@zeke_6973",
+          "summary": "2026-11-21 · 討論串提及一番地。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "北車店，肉比Mo-Mo好吃",
+      "locationPrecision": "township",
+      "unallocatedMentions": 3,
+      "unallocatedLikes": 11106
+    },
+    {
+      "id": "shop-10fe6cf886e0c9be",
+      "name": "SIMPLE KAFFA興波咖啡",
+      "county": "台北市",
+      "township": "中正區",
+      "lat": 25.029435,
+      "lng": 121.51932,
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 5,
+      "postCount": 2,
+      "totalLikes": 1356,
+      "lastMentionedAt": "2026-11-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Ded4XFrIAvP",
+          "author": "@zeke_6973",
+          "summary": "2026-10-14 · 茶香咖啡融合佳，不苦不酸",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgM7VwrIMII",
+          "author": "@zeke_6973",
+          "summary": "2026-11-26 · 討論串提及SIMPLE KAFFA興波咖啡。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "茶香咖啡融合佳，不苦不酸",
+      "locationPrecision": "township",
+      "unallocatedMentions": 3,
+      "unallocatedLikes": 1356
+    },
+    {
+      "id": "shop-97a95892b7606f3b",
+      "name": "Curry Lab Tokyo",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.027527,
+      "lng": 121.542352,
+      "categories": [
+        "咖喱飯"
+      ],
+      "mentions": 4,
+      "postCount": 3,
+      "totalLikes": 3248,
+      "lastMentionedAt": "2026-12-09T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgunRx3EWxf",
+          "author": "@zeke_6973",
+          "summary": "2026-12-09 · 歐姆蛋要早點去才吃得到",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1470
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfUSS7YgZ21",
+          "author": "@zeke_6973",
+          "summary": "2026-11-04 · 討論串提及Curry Lab Tokyo。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 497
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfMbtCUoJ_N",
+          "author": "@zeke_6973",
+          "summary": "2026-11-01 · 討論串提及Curry Lab Tokyo。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1281
+        }
+      ],
+      "note": "歐姆蛋要早點去才吃得到",
+      "locationPrecision": "township",
+      "unallocatedMentions": 1
+    },
+    {
+      "id": "shop-16f2b150a739ba01",
+      "name": "陸光大姐",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024007,
+      "lng": 121.544778,
+      "categories": [
+        "眷村熱炒"
+      ],
+      "mentions": 4,
+      "postCount": 3,
+      "totalLikes": 3708,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Df4DMN5oP4e",
+          "author": "@zeke_6973",
+          "summary": "2026-11-18 · 花椒炸蛋超下飯，老闆熱情",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Df4D2FcIPn9",
+          "author": "@zeke_6973",
+          "summary": "2026-11-18 · 討論串提及陸光大姐。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgMY0PHIEeo",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 討論串提及陸光大姐。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "花椒炸蛋超下飯，老闆熱情",
+      "locationPrecision": "township",
+      "unallocatedMentions": 1,
+      "unallocatedLikes": 3708
+    },
+    {
+      "id": "shop-c9f5aad59991cc91",
+      "name": "丹丹漢堡",
+      "county": "高雄市",
+      "township": "連鎖（分店未定）",
+      "lat": 22.972022,
+      "lng": 120.611171,
+      "categories": [
+        "漢堡速食"
+      ],
+      "mentions": 4,
+      "postCount": 3,
+      "totalLikes": 10813,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfeAaJ0INcA",
+          "author": "@zeke_6973",
+          "summary": "2026-11-07 · 高雄特產，首推米糕，單點都好吃。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfeBU3CIGZa",
+          "author": "@zeke_6973",
+          "summary": "2026-11-07 · 討論串提及丹丹漢堡。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgMWqRYoBjW",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 討論串提及丹丹漢堡。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "高雄特產，首推米糕，單點都好吃。品牌總店位於前金區七賢二路224號。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county",
+      "unallocatedMentions": 1,
+      "unallocatedLikes": 10813
+    },
+    {
+      "id": "shop-5edfd0c39d64a5e7",
+      "name": "迷客夏",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.084094,
+      "lng": 121.562208,
+      "categories": [
+        "手搖飲"
+      ],
+      "mentions": 4,
+      "postCount": 2,
+      "totalLikes": 452,
+      "lastMentionedAt": "2026-10-28T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeyxjSZgeo2",
+          "author": "@zeke_6973",
+          "summary": "2026-10-22 · 芋頭牛奶一生推。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfCFVMloJyS",
+          "author": "@zeke_6973",
+          "summary": "2026-10-28 · 討論串提及迷客夏。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "芋頭牛奶一生推。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county",
+      "unallocatedMentions": 2,
+      "unallocatedLikes": 452
+    },
+    {
+      "id": "shop-994464227ac773b4",
+      "name": "麥味登",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.085691,
+      "lng": 121.559238,
+      "categories": [
+        "早餐店"
+      ],
+      "mentions": 4,
+      "postCount": 1,
+      "totalLikes": 167,
+      "lastMentionedAt": "2026-10-15T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeivZXnoK7Y",
+          "author": "@zeke_6973",
+          "summary": "2026-10-15 · 中午仍賣早餐類，味道不錯。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 4,
+          "likes": 167
+        }
+      ],
+      "note": "中午仍賣早餐類，味道不錯。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-afd6d51651771740",
+      "name": "木麒麟",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.072105733577477,
+      "lng": 121.53589874647135,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 4,
+      "postCount": 1,
+      "totalLikes": 151,
+      "lastMentionedAt": "2026-10-11T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeWWbKJoFSS",
+          "author": "@zeke_6973",
+          "summary": "2026-10-11 · 竹莢魚湯麵，不吃魚也吃光",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 4,
+          "likes": 151
+        }
+      ],
+      "note": "竹莢魚湯麵，不吃魚也吃光",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-19da0a9d6b2dfd2c",
+      "name": "優仕紳烘焙館 USS Bakery",
+      "county": "台北市",
+      "township": "中正區",
+      "lat": 25.029677,
+      "lng": 121.51663,
+      "categories": [
+        "烘焙甜點"
+      ],
+      "mentions": 3,
+      "postCount": 2,
+      "totalLikes": 21261,
+      "lastMentionedAt": "2026-12-10T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgxK6aQIAwB",
+          "author": "@zeke_6973",
+          "summary": "2026-12-10 · 蛋塔普通，另兩款復烤更好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgxorHVIPBo",
+          "author": "@zeke_6973",
+          "summary": "2026-12-10 · 討論串提及優仕紳烘焙館 USS Bakery。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "蛋塔普通，另兩款復烤更好吃",
+      "locationPrecision": "township",
+      "unallocatedMentions": 1,
+      "unallocatedLikes": 21261
+    },
+    {
+      "id": "shop-9d1f115a96c09d3e",
+      "name": "春山茶水",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.027676,
+      "lng": 121.540404,
+      "categories": [
+        "手搖飲"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 435,
+      "lastMentionedAt": "2026-11-18T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Df44ByygWy1",
+          "author": "@zeke_6973",
+          "summary": "2026-11-18 · 茶味濃，建議點微糖",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 435
+        }
+      ],
+      "note": "茶味濃，建議點微糖。春山茶水舖（台北市大安區復興南路二段323號）。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-a1cb474212b418ac",
+      "name": "貴族世家",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.064024,
+      "lng": 121.485608,
+      "categories": [
+        "牛排"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 804,
+      "lastMentionedAt": "2026-11-15T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfwU-15IASS",
+          "author": "@zeke_6973",
+          "summary": "2026-11-15 · 重新橋一帶，酥皮奶油湯受好評",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 804
+        }
+      ],
+      "note": "重新橋一帶，酥皮奶油湯受好評。地圖標示三重自強二店（新北市三重區自強路二段100號）。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-ba678602656ea3f0",
+      "name": "烏弄",
+      "county": "高雄市",
+      "township": "連鎖（分店未定）",
+      "lat": 22.971597,
+      "lng": 120.610164,
+      "categories": [
+        "茶飲"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 2660,
+      "lastMentionedAt": "2026-11-07T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dfd-XRloDUL",
+          "author": "@zeke_6973",
+          "summary": "2026-11-07 · 菊花茶一分甜純天然，解暑。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 2660
+        }
+      ],
+      "note": "菊花茶一分甜純天然，解暑。品牌總店位於前鎮區復興三路168號。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-69b7717e8206751c",
+      "name": "金孫",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.069241,
+      "lng": 121.537913,
+      "categories": [
+        "義大利麵"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 441,
+      "lastMentionedAt": "2026-11-03T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfT5l7UoAt7",
+          "author": "@zeke_6973",
+          "summary": "2026-11-03 · 海鮮餅和奶昔不錯，環境氛圍佳",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 441
+        }
+      ],
+      "note": "海鮮餅和奶昔不錯，環境氛圍佳",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-fde9a6d1f01b290f",
+      "name": "muji cafe",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.034193,
+      "lng": 121.572711,
+      "categories": [
+        "咖啡廳"
+      ],
+      "mentions": 3,
+      "postCount": 2,
+      "totalLikes": 790,
+      "lastMentionedAt": "2026-10-27T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De_cYaJoB9T",
+          "author": "@zeke_6973",
+          "summary": "2026-10-27 · 市政府旁，推冰淇淋奶茶與布丁",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De_ddkgoDNO",
+          "author": "@zeke_6973",
+          "summary": "2026-10-27 · 討論串提及muji cafe。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "市政府旁，推冰淇淋奶茶與布丁",
+      "locationPrecision": "township",
+      "unallocatedMentions": 1,
+      "unallocatedLikes": 790
+    },
+    {
+      "id": "shop-dd210e6afc620c4b",
+      "name": "胖老爹",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.087547,
+      "lng": 121.556894,
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 3,
+      "postCount": 2,
+      "totalLikes": 406,
+      "lastMentionedAt": "2026-10-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De8-Hw9IE2V",
+          "author": "@zeke_6973",
+          "summary": "2026-10-26 · 再選一次他還是選胖老爹。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 279
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeuNyM7AbK5",
+          "author": "@zeke_6973",
+          "summary": "2026-10-20 · 討論串提及胖老爹。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 127
+        }
+      ],
+      "note": "再選一次他還是選胖老爹。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county",
+      "unallocatedMentions": 1
+    },
+    {
+      "id": "shop-5ea83f88d9edfd3d",
+      "name": "伊禾白湯",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.029838,
+      "lng": 121.569887,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 3,
+      "postCount": 2,
+      "totalLikes": 752,
+      "lastMentionedAt": "2026-10-20T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DetkdHEIEno",
+          "author": "@zeke_6973",
+          "summary": "2026-10-20 · 名不虛傳，沙茶醬有巧克力香",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DetQdscoMTu",
+          "author": "@zeke_6973",
+          "summary": "2026-10-20 · 討論串提及伊禾白湯。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "名不虛傳，沙茶醬有巧克力香。台北市信義區光復南路519巷9號。",
+      "locationPrecision": "township",
+      "unallocatedMentions": 1,
+      "unallocatedLikes": 752
+    },
+    {
+      "id": "shop-ab76c4f1160896b2",
+      "name": "麒麟",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.069084096284428,
+      "lng": 121.53751942244601,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 3,
+      "postCount": 2,
+      "totalLikes": 11726,
+      "lastMentionedAt": "2026-10-12T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeY8Oo0oAVR",
+          "author": "@zeke_6973",
+          "summary": "2026-10-12 · 限量叉燒飯美味，湯頭濃郁偏鹹",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeMQ86gAfSi",
+          "author": "@zeke_6973",
+          "summary": "2026-10-07 · 討論串提及麒麟。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "限量叉燒飯美味，湯頭濃郁偏鹹",
+      "locationPrecision": "township",
+      "unallocatedMentions": 1,
+      "unallocatedLikes": 11726
+    },
+    {
+      "id": "shop-17bc7dd8bc31b31a",
+      "name": "福大蒸餃",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.066999,
+      "lng": 121.538251,
+      "categories": [
+        "蒸餃"
+      ],
+      "mentions": 3,
+      "postCount": 1,
+      "totalLikes": 2158,
+      "lastMentionedAt": "2026-10-11T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeWjrBFgc_d",
+          "author": "@zeke_6973",
+          "summary": "2026-10-11 · 蒸餃皮薄韌，紅油抄手麻醬香",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 3,
+          "likes": 2158
+        }
+      ],
+      "note": "蒸餃皮薄韌，紅油抄手麻醬香",
+      "aliases": [
+        "福大山東蒸餃大王",
+        "福大蒸餃館"
+      ],
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-5e6cc22bca0db457",
+      "name": "富霸王",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.067020359349964,
+      "lng": 121.53571556191348,
+      "categories": [
+        "豬腳"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 8805,
+      "lastMentionedAt": "2026-12-06T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgnB_BgIJQq",
+          "author": "@zeke_6973",
+          "summary": "2026-12-06 · 筍湯是他心中的台北標竿",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 822
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 討論串提及富霸王。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "筍湯是他心中的台北標竿",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-292e577d0b19a026",
+      "name": "柑橘",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024506,
+      "lng": 121.542322,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 14377,
+      "lastMentionedAt": "2026-12-04T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DghwZaooA2_",
+          "author": "@zeke_6973",
+          "summary": "2026-12-04 · 柑橘清香湯底，套餐附哈根達斯",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 14377
+        }
+      ],
+      "note": "柑橘清香湯底，套餐附哈根達斯",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-ee347bdc28123207",
+      "name": "Mo-Mo-Paradise",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.029893,
+      "lng": 121.543317,
+      "categories": [
+        "壽喜燒吃到飽"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 8626,
+      "lastMentionedAt": "2026-11-15T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dfy1lKFoNwk",
+          "author": "@zeke_6973",
+          "summary": "2026-11-15 · 500多元肉菜吃到飽，服務勤快",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dfy2C6CoONT",
+          "author": "@zeke_6973",
+          "summary": "2026-11-15 · 討論串提及Mo-Mo-Paradise。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "500多元肉菜吃到飽，服務勤快",
+      "locationPrecision": "township",
+      "unallocatedLikes": 8626
+    },
+    {
+      "id": "shop-2a01587709e2609a",
+      "name": "無名米糕",
+      "county": "台南市",
+      "township": "中西區",
+      "lat": 22.992939,
+      "lng": 120.192419,
+      "categories": [
+        "米糕"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 1937,
+      "lastMentionedAt": "2026-11-11T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfmO8l9E_Bx",
+          "author": "@zeke_6973",
+          "summary": "2026-11-11 · 台南獨旅第二天吃的在地小吃。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 1937
+        }
+      ],
+      "note": "台南獨旅第二天吃的在地小吃。炮店米糕（台南市中西區中山路8巷5號）。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-29e5dce6eacc07ed",
+      "name": "榮興水果店",
+      "county": "台南市",
+      "township": "鄉鎮待確認",
+      "lat": 23.142646,
+      "lng": 120.34254,
+      "categories": [
+        "水果冰品"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 8459,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 討論串提及榮興水果店。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "台南獨旅第一天清單之一。查無此店、疑轉錄錯誤。地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-8db4004a6397aef4",
+      "name": "米栗豆",
+      "county": "高雄市",
+      "township": "鼓山區",
+      "lat": 22.648485,
+      "lng": 120.270588,
+      "categories": [
+        "鍋燒意麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 377,
+      "lastMentionedAt": "2026-11-09T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfhJ26_IJz_",
+          "author": "@zeke_6973",
+          "summary": "2026-11-09 · 咖喱牛奶湯底濃郁，意面微炸口感",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 377
+        }
+      ],
+      "note": "咖喱牛奶湯底濃郁，意面微炸口感。高雄市鼓山區壽山街42之1號。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-cbaa641340c232d1",
+      "name": "海之冰",
+      "county": "高雄市",
+      "township": "旗津區",
+      "lat": 22.584999,
+      "lng": 120.288306,
+      "categories": [
+        "刨冰"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 204,
+      "lastMentionedAt": "2026-11-08T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfeZZQHINcw",
+          "author": "@zeke_6973",
+          "summary": "2026-11-08 · 水果煉乳刨冰，香蕉好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 204
+        }
+      ],
+      "note": "水果煉乳刨冰，香蕉好吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-e89d7a1fe1860ebc",
+      "name": "圖南社",
+      "county": "台北市",
+      "township": "中正區",
+      "lat": 25.035331,
+      "lng": 121.519679,
+      "categories": [
+        "日式料理"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 552,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfZh9C3AWmz",
+          "author": "@zeke_6973",
+          "summary": "2026-11-06 · 小南門附近吃的晚餐",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgMFP8ooK-A",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 討論串提及圖南社。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "小南門附近吃的晚餐",
+      "locationPrecision": "township",
+      "unallocatedLikes": 552
+    },
+    {
+      "id": "shop-335c29a9d85a419b",
+      "name": "農萃",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024784,
+      "lng": 121.541069,
+      "categories": [
+        "咖喱飯"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 497,
+      "lastMentionedAt": "2026-11-04T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfUSS7YgZ21",
+          "author": "@zeke_6973",
+          "summary": "2026-11-04 · 可免費加飯加醬，學生愛店",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 497
+        }
+      ],
+      "note": "可免費加飯加醬，學生愛店",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-bd62ba9815f62dfa",
+      "name": "waku waku kitchen",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.071529,
+      "lng": 121.539912,
+      "categories": [
+        "披薩"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-11-02T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfO1a65ICE6",
+          "author": "@zeke_6973",
+          "summary": "2026-11-02 · 薄底窯烤披薩，辣豬肉鳳梨口味",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 303
+        }
+      ],
+      "note": "薄底窯烤披薩，辣豬肉鳳梨口味",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-c6588287339fa627",
+      "name": "小川",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.028804,
+      "lng": 121.543499,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 289,
+      "lastMentionedAt": "2026-10-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfHd7_wgb3Y",
+          "author": "@zeke_6973",
+          "summary": "2026-10-30 · 台大附近，牛肉麵特別不錯吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 289
+        }
+      ],
+      "note": "台大附近，牛肉麵特別不錯吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-8956fd1445580b3e",
+      "name": "burntburger",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.031005,
+      "lng": 121.57507,
+      "categories": [
+        "漢堡"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 161,
+      "lastMentionedAt": "2026-10-27T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De_niX-oNXg",
+          "author": "@zeke_6973",
+          "summary": "2026-10-27 · 花生藍莓培根大漢堡，口感厚重",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 161
+        }
+      ],
+      "note": "花生藍莓培根大漢堡，口感厚重。BURNT BURGER SOCIAL CLUB（台北市信義區基隆路一段147巷54號）。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-8a8a8ed48f7091d3",
+      "name": "胡鬚張",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.085288,
+      "lng": 121.560406,
+      "categories": [
+        "滷肉飯"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 51,
+      "lastMentionedAt": "2026-10-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De93gVWgb_-",
+          "author": "@zeke_6973",
+          "summary": "2026-10-26 · 他目前最喜歡的滷肉飯。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 51
+        }
+      ],
+      "note": "他目前最喜歡的滷肉飯。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-fe3f6b7197f1686d",
+      "name": "永和豆漿",
+      "county": "台北市",
+      "township": "南港區",
+      "lat": 25.039512,
+      "lng": 121.609178,
+      "categories": [
+        "早餐"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 495,
+      "lastMentionedAt": "2026-10-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De9qXQGAfHl",
+          "author": "@zeke_6973",
+          "summary": "2026-10-26 · 24小時營業，南港店現做",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 495
+        }
+      ],
+      "note": "24小時營業，南港店現做",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-4d2c08fb3e0f3584",
+      "name": "德克士",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.08361,
+      "lng": 121.556746,
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 279,
+      "lastMentionedAt": "2026-10-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De8-Hw9IE2V",
+          "author": "@zeke_6973",
+          "summary": "2026-10-26 · 手槍腿超大，漢堡也好吃。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 279
+        }
+      ],
+      "note": "手槍腿超大，漢堡也好吃。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-36e53e1f5b38a286",
+      "name": "台一牛奶冰",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024881,
+      "lng": 121.541629,
+      "categories": [
+        "冰品"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 239,
+      "lastMentionedAt": "2026-10-24T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De3-qNyoLlw",
+          "author": "@zeke_6973",
+          "summary": "2026-10-24 · 牛奶冰又漂亮又好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 239
+        }
+      ],
+      "note": "牛奶冰又漂亮又好吃。台北市大安區新生南路三段82號。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-5d56410204fe90fb",
+      "name": "亞米亞米",
+      "county": "台北市",
+      "township": "士林區",
+      "lat": 25.124652,
+      "lng": 121.549158,
+      "categories": [
+        "飲料"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 548,
+      "lastMentionedAt": "2026-10-15T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DehAMOAAT9Z",
+          "author": "@zeke_6973",
+          "summary": "2026-10-15 · 老式奶茶味，排20-30分鐘",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 548
+        }
+      ],
+      "note": "老式奶茶味，排20-30分鐘",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-31546475fa1822f0",
+      "name": "VWI by CHADWANG",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024729,
+      "lng": 121.542677,
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1356,
+      "lastMentionedAt": "2026-11-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Ded4XFrIAvP",
+          "author": "@zeke_6973",
+          "summary": "2026-10-14 · 不限時，手沖配手工甜點佳",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgM7VwrIMII",
+          "author": "@zeke_6973",
+          "summary": "2026-11-26 · 討論串提及VWI by CHADWANG。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "pendingLikes": true
+        }
+      ],
+      "note": "不限時，手沖配手工甜點佳",
+      "locationPrecision": "township",
+      "unallocatedLikes": 1356
+    },
+    {
+      "id": "shop-277557f5de2a343d",
+      "name": "紅葉蛋糕",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024459,
+      "lng": 121.542335,
+      "categories": [
+        "蛋糕"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 138,
+      "lastMentionedAt": "2026-10-06T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeJVyStIIhi",
+          "author": "@zeke_6973",
+          "summary": "2026-10-06 · 黑森林老味道，黑芝麻卷香甜",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 138
+        }
+      ],
+      "note": "黑森林老味道，黑芝麻卷香甜",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-ffc069a0ff9ae8d0",
+      "name": "一蘭拉麵",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.034243,
+      "lng": 121.571038,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 61,
+      "lastMentionedAt": "2026-10-03T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeBn38boGRY",
+          "author": "@zeke_6973",
+          "summary": "2026-10-03 · 台北店人多，味道一般",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 61
+        }
+      ],
+      "note": "台北店人多，味道一般",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-b8669a24bda24248",
+      "name": "十一香牛肉麵",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.990202,
+      "lng": 121.574675,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 409,
+      "lastMentionedAt": "2026-10-02T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd_T2fQAXTU",
+          "author": "@zeke_6973",
+          "summary": "2026-10-02 · 干拌半筋半肉麵好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 409
+        }
+      ],
+      "note": "干拌半筋半肉麵好吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-3082d8effdca9ab9",
+      "name": "八方雲集",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.082826,
+      "lng": 121.562432,
+      "categories": [
+        "麵食"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 73,
+      "lastMentionedAt": "2026-10-02T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd-8TkBoH-x",
+          "author": "@zeke_6973",
+          "summary": "2026-10-02 · 排骨麵105元，便宜好吃。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 73
+        }
+      ],
+      "note": "排骨麵105元，便宜好吃。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-0a971b477003b4a6",
+      "name": "景美好汁味",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.98545,
+      "lng": 121.571206,
+      "categories": [
+        "果汁"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 294,
+      "lastMentionedAt": "2026-10-01T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd8tQDZAVPs",
+          "author": "@zeke_6973",
+          "summary": "2026-10-01 · 蘋果牛奶純正，自封景美必喝",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 294
+        }
+      ],
+      "note": "蘋果牛奶純正，自封景美必喝",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-935a95698c1e9aa0",
+      "name": "景美祖傳牛肉麵",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.989189,
+      "lng": 121.574545,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 97,
+      "lastMentionedAt": "2026-09-23T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdqHkQFoLow",
+          "author": "@zeke_6973",
+          "summary": "2026-09-23 · 評價一般，不喜歡其掛麵",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 97
+        }
+      ],
+      "note": "評價一般，不喜歡其掛麵",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-8f54408efa6b50cf",
+      "name": "台鐵便當",
+      "county": "台北市",
+      "township": "中正區",
+      "lat": 25.032889,
+      "lng": 121.518105,
+      "categories": [
+        "便當"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 326,
+      "lastMentionedAt": "2026-09-19T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdfzubooIBl",
+          "author": "@zeke_6973",
+          "summary": "2026-09-19 · 北車排骨便當100元稱便宜",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 2,
+          "likes": 326
+        }
+      ],
+      "note": "北車排骨便當100元稱便宜",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-9f9221b70e20e50d",
+      "name": "景美豆花",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.989523,
+      "lng": 121.571382,
+      "categories": [
+        "豆花"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2037,
+      "lastMentionedAt": "2026-12-11T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dgz8ZeXoOiW",
+          "author": "@zeke_6973",
+          "summary": "2026-12-11 · 芋頭與小涼圓好吃，豆花香",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 2037
+        }
+      ],
+      "note": "芋頭與小涼圓好吃，豆花香",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-1cdbb118cafb7ecb",
+      "name": "抹more",
+      "county": "台北市",
+      "township": "中正區",
+      "lat": 25.029759,
+      "lng": 121.521182,
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1470,
+      "lastMentionedAt": "2026-12-09T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgunRx3EWxf",
+          "author": "@zeke_6973",
+          "summary": "2026-12-09 · 草莓肉鬆蛋糕超好吃，店裡有貓",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1470
+        }
+      ],
+      "note": "草莓肉鬆蛋糕超好吃，店裡有貓。台北市中正區寧波西街221號。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-f9ef4d5b5d249b60",
+      "name": "金豬烤肉",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.073184,
+      "lng": 121.536925,
+      "categories": [
+        "烤肉"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 893,
+      "lastMentionedAt": "2026-11-18T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Df4klWwoFud",
+          "author": "@zeke_6973",
+          "summary": "2026-11-18 · 全程幫烤，辛拉麵湯底濃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 893
+        }
+      ],
+      "note": "全程幫烤，辛拉麵湯底濃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-ddcbbebe51a4fbb9",
+      "name": "陳季",
+      "county": "台北市",
+      "township": "北投區",
+      "lat": 25.150755,
+      "lng": 121.519556,
+      "categories": [
+        "甜不辣"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 10490,
+      "lastMentionedAt": "2026-11-17T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Df1xHLDIHYU",
+          "author": "@zeke_6973",
+          "summary": "2026-11-17 · 甜不辣魷魚有咬勁，雞腿香嫩",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 10490
+        }
+      ],
+      "note": "甜不辣魷魚有咬勁，雞腿香嫩",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-2eef54d70d2165bc",
+      "name": "路易莎",
+      "county": "台北市",
+      "township": "南港區",
+      "lat": 25.033843,
+      "lng": 121.60856,
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 207,
+      "lastMentionedAt": "2026-11-16T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Df1EZUYgWlS",
+          "author": "@zeke_6973",
+          "summary": "2026-11-16 · 南港店，常點大冰美無糖",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 207
+        }
+      ],
+      "note": "南港店，常點大冰美無糖",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-70cb745fa0eac9e7",
+      "name": "雙月",
+      "county": "台北市",
+      "township": "中正區",
+      "lat": 25.032054,
+      "lng": 121.519522,
+      "categories": [
+        "雞湯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 5191,
+      "lastMentionedAt": "2026-11-16T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfzSWeNoL8f",
+          "author": "@zeke_6973",
+          "summary": "2026-11-16 · 剝皮辣椒甜辣，想買罐裝回家。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 5191
+        }
+      ],
+      "note": "剝皮辣椒甜辣，想買罐裝回家。創始店（台北市中正區青島東路6之2號）。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-4c4c7d7b96fde6ec",
+      "name": "釜山豬肉湯飯",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.025466,
+      "lng": 121.543361,
+      "categories": [
+        "韓式湯飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2485,
+      "lastMentionedAt": "2026-11-13T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfrplLFgY_w",
+          "author": "@zeke_6973",
+          "summary": "2026-11-13 · 豬肉片嫩、湯鮮清淡，一人食友善",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 2485
+        }
+      ],
+      "note": "豬肉片嫩、湯鮮清淡，一人食友善",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-70cb5354791cc0a9",
+      "name": "豆腐洋行國華店",
+      "county": "台南市",
+      "township": "中西區",
+      "lat": 22.994874,
+      "lng": 120.192279,
+      "categories": [
+        "豆花甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 476,
+      "lastMentionedAt": "2026-11-10T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        }
+      ],
+      "note": "台南獨旅第一天清單之一",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-4df7d9019b821c2b",
+      "name": "鬍鬚忠牛肉湯",
+      "county": "台南市",
+      "township": "中西區",
+      "lat": 22.993922,
+      "lng": 120.195934,
+      "categories": [
+        "牛肉湯"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 8459,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 牛肉滷肉飯很特別",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "台南獨旅第一天清單之一。牛肉滷肉飯很特別。本店（台南市中西區民族路三段91號）。",
+      "aliases": [
+        "胡鬚忠",
+        "鬍鬚忠",
+        "胡鬚忠牛肉湯"
+      ],
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-5c995cc03c610d1f",
+      "name": "清珍鴨肉羹",
+      "county": "台南市",
+      "township": "中西區",
+      "lat": 22.994322,
+      "lng": 120.192536,
+      "categories": [
+        "鴨肉羹"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 476,
+      "lastMentionedAt": "2026-11-10T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        }
+      ],
+      "note": "台南獨旅第一天清單之一。台南市中西區金華路四段93號。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-90858d399d12a115",
+      "name": "天蠍座燒烤（創始老店）",
+      "county": "台南市",
+      "township": "東區",
+      "lat": 22.982332,
+      "lng": 120.228542,
+      "categories": [
+        "燒烤"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 476,
+      "lastMentionedAt": "2026-11-10T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        }
+      ],
+      "note": "台南獨旅第一天清單之一。台南市東區育樂街206號。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-c8c407ede1daf431",
+      "name": "黑工號嫩仙草育樂店",
+      "county": "台南市",
+      "township": "東區",
+      "lat": 22.98387,
+      "lng": 120.224897,
+      "categories": [
+        "嫩仙草"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 476,
+      "lastMentionedAt": "2026-11-10T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        }
+      ],
+      "note": "台南獨旅第一天清單之一",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-416070ec43c03df3",
+      "name": "國華牛肉湯",
+      "county": "台南市",
+      "township": "中西區",
+      "lat": 22.993578,
+      "lng": 120.193088,
+      "categories": [
+        "牛肉湯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 476,
+      "lastMentionedAt": "2026-11-10T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        }
+      ],
+      "note": "台南獨旅第一天清單之一",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-d269445753f90df7",
+      "name": "奉茶",
+      "county": "台南市",
+      "township": "中西區",
+      "lat": 22.997543,
+      "lng": 120.191869,
+      "categories": [
+        "茶飲"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 476,
+      "lastMentionedAt": "2026-11-10T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        }
+      ],
+      "note": "台南獨旅第一天清單之一。疑為奉茶來恁兜（公園路85號）。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-d3d468709645ae3d",
+      "name": "木子樑室",
+      "county": "台南市",
+      "township": "連鎖（分店未定）",
+      "lat": 23.147292,
+      "lng": 120.339356,
+      "categories": [
+        "茶飲"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 585,
+      "lastMentionedAt": "2026-11-10T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 台南獨旅第一天清單之一。當天的店面照可見木子樑室台南總站招牌。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 476
+        },
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dfjpq_qoIjr",
+          "author": "@zeke_6973",
+          "summary": "2026-11-10 · 冬瓜青35元便宜好喝，台南限定。當天的店面照可見木子樑室台南總站招牌。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 109
+        }
+      ],
+      "note": "台南獨旅第一天清單之一。當天的店面照可見木子樑室台南總站招牌。冬瓜青35元便宜好喝，台南限定。品牌本店位於永康區大灣路518號。分店未定，地圖暫標於縣市中心。",
+      "aliases": [
+        "木子樑茶"
+      ],
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-84c699d5631807b8",
+      "name": "小騎士",
+      "county": "高雄市",
+      "township": "前鎮區",
+      "lat": 22.592521,
+      "lng": 120.313166,
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 352,
+      "lastMentionedAt": "2026-11-08T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfgrlqEIBzU",
+          "author": "@zeke_6973",
+          "summary": "2026-11-08 · 炸雞和薯條都不錯，三多商圈",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 352
+        }
+      ],
+      "note": "炸雞和薯條都不錯，三多商圈",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-43353d962c1ac1af",
+      "name": "西門金峰滷肉飯",
+      "county": "台北市",
+      "township": "萬華區",
+      "lat": 25.027698,
+      "lng": 121.495514,
+      "categories": [
+        "滷肉飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 298,
+      "lastMentionedAt": "2026-10-28T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DfCRmh8AShr",
+          "author": "@zeke_6973",
+          "summary": "2026-10-28 · 上次誤把金峰吃成西門店",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 298
+        }
+      ],
+      "note": "上次誤把金峰吃成西門店",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-e5869612b8be292f",
+      "name": "溫度",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.029656,
+      "lng": 121.544034,
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 132,
+      "lastMentionedAt": "2026-10-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/De6amiqIGIU",
+          "author": "@zeke_6973",
+          "summary": "2026-10-25 · 限定布丁不錯吃，店面迷你",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 132
+        }
+      ],
+      "note": "限定布丁不錯吃，店面迷你",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-40c8a27c6995ea28",
+      "name": "GLO",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.025151,
+      "lng": 121.544373,
+      "categories": [
+        "冰淇淋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 65,
+      "lastMentionedAt": "2026-10-06T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DeJj1kQAbrJ",
+          "author": "@zeke_6973",
+          "summary": "2026-10-06 · 自選8口味加小料，清爽不奶膩",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 65
+        }
+      ],
+      "note": "自選8口味加小料，清爽不奶膩",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-f86766a48cc8cda4",
+      "name": "小旺仔蛋餅",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.991952,
+      "lng": 121.573267,
+      "categories": [
+        "蛋餅"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 294,
+      "lastMentionedAt": "2026-10-01T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd8tQDZAVPs",
+          "author": "@zeke_6973",
+          "summary": "2026-10-01 · 餅皮脆，60元超好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 294
+        }
+      ],
+      "note": "餅皮脆，60元超好吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-eaff80a52e322ba8",
+      "name": "阿華熱炒",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.991586,
+      "lng": 121.573978,
+      "categories": [
+        "熱炒"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 112,
+      "lastMentionedAt": "2026-09-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd6guqqAcZs",
+          "author": "@zeke_6973",
+          "summary": "2026-09-30 · 濕炒好吃但店內太熱，建議外帶",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 112
+        }
+      ],
+      "note": "濕炒好吃但店內太熱，建議外帶",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-1ee49a822fe484f5",
+      "name": "楊記水餃",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.986005,
+      "lng": 121.574685,
+      "categories": [
+        "水餃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 112,
+      "lastMentionedAt": "2026-09-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd6guqqAcZs",
+          "author": "@zeke_6973",
+          "summary": "2026-09-30 · 皮軟韌餡鮮甜，純手工感",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 112
+        }
+      ],
+      "note": "皮軟韌餡鮮甜，純手工感",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-499f3e5d05489d1d",
+      "name": "小六越南",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.987173,
+      "lng": 121.572165,
+      "categories": [
+        "越南料理"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 112,
+      "lastMentionedAt": "2026-09-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/Dd6guqqAcZs",
+          "author": "@zeke_6973",
+          "summary": "2026-09-30 · 口味正宗，涼拌菜酸甜開胃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 112
+        }
+      ],
+      "note": "口味正宗，涼拌菜酸甜開胃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-2a70caf1c893d320",
+      "name": "劉山東牛肉麵",
+      "county": "台北市",
+      "township": "中正區",
+      "lat": 25.03013,
+      "lng": 121.521889,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 303,
+      "lastMentionedAt": "2026-09-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdvrLp5IJFn",
+          "author": "@zeke_6973",
+          "summary": "2026-09-26 · 牛肉入味軟爛，後改評一般",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 303
+        }
+      ],
+      "note": "牛肉入味軟爛，後改評一般",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-2345d0242167e232",
+      "name": "黑殿飯店",
+      "county": "新北市",
+      "township": "淡水區",
+      "lat": 25.186974,
+      "lng": 121.465591,
+      "categories": [
+        "排骨飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 137,
+      "lastMentionedAt": "2026-09-21T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdjMzRqgTPU",
+          "author": "@zeke_6973",
+          "summary": "2026-09-21 · 淡水打卡，讚台灣炸雞類都好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 137
+        }
+      ],
+      "note": "淡水打卡，讚台灣炸雞類都好吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-f2089be8fd639554",
+      "name": "派克雞排",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.088118,
+      "lng": 121.560763,
+      "categories": [
+        "雞排"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 74,
+      "lastMentionedAt": "2026-09-21T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdjcVfsgcs3",
+          "author": "@zeke_6973",
+          "summary": "2026-09-21 · 稱超好吃，宿舍有外送群。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 74
+        }
+      ],
+      "note": "稱超好吃，宿舍有外送群。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-756c950c719e7b0d",
+      "name": "張媽媽雞排",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.988371,
+      "lng": 121.574536,
+      "categories": [
+        "雞排"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1757,
+      "lastMentionedAt": "2026-09-18T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdbRLw1Ad4_",
+          "author": "@zeke_6973",
+          "summary": "2026-09-18 · 排隊吃到，稱完全驚艷",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1757
+        }
+      ],
+      "note": "排隊吃到，稱完全驚艷",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-653890a12b5a0362",
+      "name": "木柵制冰所",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.987928,
+      "lng": 121.574415,
+      "categories": [
+        "冰品"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3834,
+      "lastMentionedAt": "2026-09-17T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdYgp12oC-z",
+          "author": "@zeke_6973",
+          "summary": "2026-09-17 · 豪華冰90元免費加煉乳，第一口驚艷",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 3834
+        }
+      ],
+      "note": "豪華冰90元免費加煉乳，第一口驚艷",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-8ee937fd9d734419",
+      "name": "綠薄荷 Mint",
+      "county": "台北市",
+      "township": "文山區",
+      "lat": 24.989068,
+      "lng": 121.571991,
+      "categories": [
+        "義大利麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1169,
+      "lastMentionedAt": "2026-09-16T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdX5mFNoMXq",
+          "author": "@zeke_6973",
+          "summary": "2026-09-16 · 奶香味濃，送餐速度快",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1169
+        }
+      ],
+      "note": "奶香味濃，送餐速度快",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-91016ad80da9858d",
+      "name": "台一牛奶大王",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.027345,
+      "lng": 121.542852,
+      "categories": [
+        "冰品"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 635,
+      "lastMentionedAt": "2026-09-14T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdQ_koxm99Y",
+          "author": "@zeke_6973",
+          "summary": "2026-09-14 · 台大旁，世新第一天吃芒果冰",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 635
+        }
+      ],
+      "note": "台大旁，世新第一天吃芒果冰",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-f617f06bb88caf05",
+      "name": "鼎泰豐",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.088229,
+      "lng": 121.563074,
+      "categories": [
+        "小籠包"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 22787,
+      "lastMentionedAt": "2026-09-12T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdNs2StIK_R",
+          "author": "@zeke_6973",
+          "summary": "2026-09-12 · 大讚鼎泰豐太好吃。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 22787
+        }
+      ],
+      "note": "大讚鼎泰豐太好吃。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "id": "shop-3a7deea700ed2893",
+      "name": "Curry Lab. Tokyo 大安店",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024979,
+      "lng": 121.546456,
+      "categories": [
+        "咖哩"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 632,
+      "lastMentionedAt": "2026-11-27T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgRuNzjEwuC",
+          "author": "@zeke_6973",
+          "summary": "2026-11-27 · 他最喜歡的咖哩，老闆兄妹人很好",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 632
+        }
+      ],
+      "note": "他最喜歡的咖哩，老闆兄妹人很好",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-33b7350d03dfdc96",
+      "name": "竣師傅牛肉麵",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.024794,
+      "lng": 121.541381,
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 7983,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 他最喜歡的牛肉麵",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "他最喜歡的牛肉麵",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-df7655184e4ad05e",
+      "name": "鼎泰豐（A13店）",
+      "county": "台北市",
+      "township": "信義區",
+      "lat": 25.03336,
+      "lng": 121.570477,
+      "categories": [
+        "小籠包"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 7983,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 市政府A13店排隊較快，推小籠包",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "市政府A13店排隊較快，推小籠包",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-e2838428e664f94d",
+      "name": "九份芋圓",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.029574,
+      "lng": 121.543544,
+      "categories": [
+        "芋圓冰"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 7983,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 通化夜市，一定要點刀削冰",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "通化夜市，一定要點刀削冰",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-a89c76b6c98c222c",
+      "name": "御品元冰火湯圓",
+      "county": "台北市",
+      "township": "大安區",
+      "lat": 25.02799,
+      "lng": 121.543176,
+      "categories": [
+        "湯圓冰"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 7983,
+      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgXn5vsoESg",
+          "author": "@zeke_6973",
+          "summary": "2026-11-30 · 冰火湯圓特別好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 7983
+        }
+      ],
+      "note": "冰火湯圓特別好吃",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-5293a040a00979de",
+      "name": "川渝小吃坊",
+      "county": "台北市",
+      "township": "大同區",
+      "lat": 25.062748,
+      "lng": 121.514082,
+      "categories": [
+        "川菜小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 34,
+      "lastMentionedAt": "2026-11-27T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgP0JkCoE5L",
+          "author": "@zeke_6973",
+          "summary": "2026-11-27 · 他說好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 34
+        }
+      ],
+      "note": "他說好吃。台北市大同區南京西路18巷6弄8之1號。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-84c1aff6080050d0",
+      "name": "福大",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.070544232089723,
+      "lng": 121.53665359502556,
+      "categories": [
+        "蒸餃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 34,
+      "lastMentionedAt": "2026-11-27T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgP0JkCoE5L",
+          "author": "@zeke_6973",
+          "summary": "2026-11-27 · 他說好吃",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 34
+        }
+      ],
+      "note": "他說好吃。福大山東蒸餃大王（台北市中山區中山北路一段140巷11號）。",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-5fb39738fa14f7c8",
+      "name": "霸味三重總店",
+      "county": "新北市",
+      "township": "三重區",
+      "lat": 25.062217,
+      "lng": 121.487795,
+      "categories": [
+        "薑母鴨"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 181,
+      "lastMentionedAt": "2026-11-26T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgNOf97oGOi",
+          "author": "@zeke_6973",
+          "summary": "2026-11-26 · 他堅持要吃三重總店",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 181
+        }
+      ],
+      "note": "他堅持要吃三重總店",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-9e31ca5664789046",
+      "name": "阿輝伯蘿蔔絲餅",
+      "county": "台北市",
+      "township": "北投區",
+      "lat": 25.149016,
+      "lng": 121.519873,
+      "categories": [
+        "蘿蔔絲餅"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 880,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgLxeCoAbEf",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 早上六點開始排隊，加蛋加辣",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 880
+        }
+      ],
+      "note": "早上六點開始排隊，加蛋加辣",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-00e7a0fed4b7d95a",
+      "name": "北投高記茶莊",
+      "county": "台北市",
+      "township": "北投區",
+      "lat": 25.144715,
+      "lng": 121.518742,
+      "categories": [
+        "茶飲"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 880,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgLxeCoAbEf",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 在北投市場旁",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 880
+        }
+      ],
+      "note": "在北投市場旁",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-9d59601af7db1cf9",
+      "name": "傳統豆花堂",
+      "county": "台北市",
+      "township": "北投區",
+      "lat": 25.148993,
+      "lng": 121.516968,
+      "categories": [
+        "豆花"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 880,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgLxeCoAbEf",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 北投早餐名單，穩到不行",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 880
+        }
+      ],
+      "note": "北投早餐名單，穩到不行",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-bcdac3165faffd7b",
+      "name": "早安勇士",
+      "county": "台北市",
+      "township": "北投區",
+      "lat": 25.149854,
+      "lng": 121.519674,
+      "categories": [
+        "早餐"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 880,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgLxeCoAbEf",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 炸雞沙拉直接點",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 880
+        }
+      ],
+      "note": "炸雞沙拉直接點",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-05876467c22bb78b",
+      "name": "哈柔早餐",
+      "county": "台北市",
+      "township": "北投區",
+      "lat": 25.144841,
+      "lng": 121.517085,
+      "categories": [
+        "早餐"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 880,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgLxeCoAbEf",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 卡拉雞腿堡加蛋加辣",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 880
+        }
+      ],
+      "note": "卡拉雞腿堡加蛋加辣",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-f66093b94f2465e2",
+      "name": "金孫韓廚（中山店）",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.073087,
+      "lng": 121.538849,
+      "categories": [
+        "義大利麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 15,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgLICOmgZ97",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 還可以但CP值不高，適合拍照",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 15
+        }
+      ],
+      "note": "還可以但CP值不高，適合拍照",
+      "locationPrecision": "township"
+    },
+    {
+      "id": "shop-dc720557c3a9e2ca",
+      "name": "池音雞白湯拉麵",
+      "county": "台北市",
+      "township": "中山區",
+      "lat": 25.072378,
+      "lng": 121.534956,
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 69,
+      "lastMentionedAt": "2026-11-25T00:00:00+08:00",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DgLFxD4gd-R",
+          "author": "@zeke_6973",
+          "summary": "2026-11-25 · 他列入推薦名單",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 69
+        }
+      ],
+      "note": "他列入推薦名單",
+      "locationPrecision": "township"
+    }
+  ]
+}

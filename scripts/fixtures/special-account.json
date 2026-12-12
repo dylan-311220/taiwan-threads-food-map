@@ -1,0 +1,36 @@
+{
+  "shared": {
+    "id": "shared",
+    "username": "zeke_6973",
+    "permalink": "https://www.threads.com/@zeke_6973/post/shared",
+    "timestamp": "2026-12-11T12:00:00Z",
+    "text": "台南市善化區推薦「阿春牛肉麵」。",
+    "has_replies": true
+  },
+  "question": {
+    "id": "question",
+    "username": "zeke_6973",
+    "permalink": "https://www.threads.com/@zeke_6973/post/question",
+    "timestamp": "2026-12-11T11:00:00Z",
+    "text": "善化區的朋友午餐都去哪裡？"
+  },
+  "old": {
+    "id": "old",
+    "username": "zeke_6973",
+    "permalink": "https://www.threads.com/@zeke_6973/post/old",
+    "timestamp": "2024-02-01T09:00:00Z",
+    "text": "善化區「阿春牛肉麵」。",
+    "has_replies": true
+  },
+  "ordinary": {
+    "id": "ordinary",
+    "username": "food",
+    "permalink": "https://www.threads.com/@food/post/ordinary",
+    "timestamp": "2026-12-11T11:30:00Z",
+    "text": "台南市善化區推薦「阿春牛肉麵」。",
+    "has_replies": false
+  },
+  "sharedReply": { "id": "r1", "timestamp": "2026-12-11T12:00:00Z", "text": "阿春牛肉麵" },
+  "questionReply": { "id": "r2", "timestamp": "2026-12-11T11:40:00Z", "text": "我推「河畔食堂」。" },
+  "oldReply": { "id": "r3", "timestamp": "2024-02-02T09:00:00Z", "text": "阿春牛肉麵" }
+}

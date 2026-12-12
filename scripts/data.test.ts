@@ -1,0 +1,87 @@
+import { expect, test } from "bun:test";
+import seed from "../data/shops.json";
+import { countyOnly, mapsUrl, parseShopData, rankingStats, threadUrl, type ShopData } from "../src/model";
+import { migrateSeeds } from "./baselines";
+import { insideTownship, markerPosition } from "./geography";
+import { townships } from "../src/townships";
+import { mergePosts } from "./scan-threads";
+
+const dataset = () => parseShopData(structuredClone(seed));
+
+test("P2-15 真實資料逐店核對統計、來源與位置", () => {
+  const { shops } = dataset();
+  expect(shops.length).toBeGreaterThanOrEqual(203);
+  for (const s of shops) {
+    expect(s.sources.reduce((n, t) => n + (t.unverified ?? 0) + t.mentionIds!.length,
+      s.unallocatedMentions ?? 0)).toBe(s.mentions);
+    expect(s.sources.reduce((n, t) => n + (t.pendingLikes ? 0 : t.likes ?? 0),
+      s.unallocatedLikes ?? 0)).toBe(s.totalLikes);
+    for (const t of s.sources) {
+      expect(threadUrl(t.url)?.url).toBe(t.url);
+      if (t.author === "@zeke_6973") expect(t.kind).toBe("special-account");
+      if (t.summary.includes("來源待確認")) expect(t.provisional).toBe(true);
+      if (t.pendingLikes) expect(s.unallocatedLikes).toBeDefined();
+    }
+    if (countyOnly(s)) {
+      expect(s.locationPrecision).toBe("county");
+      expect(new URL(mapsUrl(s)).searchParams.get("query")).toBe(s.name + " " + s.county);
+    } else {
+      expect(s.locationPrecision).toBe("township");
+      expect(insideTownship(s), s.name).toBe(true);
+    }
+  }
+});
+
+test("P2-04 高雄暫列來源不參與排名及讚數更新，有新來源只計可信數字", () => {
+  const data = dataset();
+  const pending = data.shops.filter(s => !rankingStats(s));
+  expect(pending).toHaveLength(24);
+  const shop = pending[0];
+  const old = structuredClone(pending);
+  const source = shop.sources[0];
+  const post = { id: "old", url: source.url, author: source.author, text: "", likes: 1960, timestamp: data.updatedAt };
+  mergePosts(data, [post]);
+  expect(pending).toEqual(old);
+  mergePosts(data, [{ ...post, id: "new", url: source.url + "new", likes: 6,
+    text: shop.county + shop.township + "「" + shop.name + "」" }]);
+  expect(rankingStats(shop)).toMatchObject({ totalLikes: 6, mentions: 1 });
+});
+
+test("P2-06 所有行政區的極端偏移皆回到區界內，舊快照修正後可重播", () => {
+  for (const [county, towns] of Object.entries(townships)) for (const [township] of towns) {
+    const region = { county: county as keyof typeof townships, township };
+    for (const hash of [Buffer.alloc(32), Buffer.alloc(32, 255)])
+      expect(insideTownship({ ...region, ...markerPosition(region, hash) }), county + township).toBe(true);
+  }
+  const data = dataset();
+  for (const name of ["木麒麟", "麒麟", "富霸王", "福大"]) {
+    const shop = data.shops.find(s => s.name === name)!;
+    shop.lat = 25.071158;
+    shop.lng = 121.540637;
+    expect(insideTownship(shop)).toBe(false);
+  }
+  migrateSeeds(data);
+  expect(data).toEqual(seed as ShopData);
+  migrateSeeds(data);
+  expect(data).toEqual(seed as ShopData);
+});
+
+test("P2-07 無備註可搜尋，必要欄位或計數錯誤時指出店家及欄位", () => {
+  const first = { ...seed.shops[0], note: undefined };
+  const wrap = (s: unknown) => parseShopData({ updatedAt: seed.updatedAt, shops: [s] });
+  expect(wrap(first).shops[0].note).toBe("");
+  for (const [field, value] of Object.entries({ categories: null, sources: undefined, lat: NaN,
+    lng: Infinity, mentions: -1, totalLikes: 0.5, lastMentionedAt: 0, name: "… " })) {
+    expect(() => wrap({ ...first, [field]: value })).toThrow(new RegExp(first.id + ".*" + field));
+  }
+});
+
+test("P2-07 禁止同縣市別名衝突及缺少合計的待分配來源", () => {
+  const data = dataset();
+  data.shops[1].aliases = ["小陳・牛肉麵"];
+  expect(() => parseShopData(data)).toThrow("aliases");
+  delete data.shops[1].aliases;
+  const pending = data.shops.find(s => s.unallocatedLikes)!;
+  delete pending.unallocatedLikes;
+  expect(() => parseShopData(data)).toThrow("unallocatedLikes");
+});
