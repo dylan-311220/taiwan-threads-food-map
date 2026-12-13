@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T05:06:21.000Z",
+  "updatedAt": "2026-12-13T04:53:01.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -10429,6 +10429,2699 @@
           ],
           "lastMentionedAt": "2026-01-03T16:16:29.000Z",
           "likes": 1327
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "鳳林鎮",
+      "id": "shop-5c90013e769eda8d",
+      "name": "月廬食堂",
+      "lat": 23.741941044480047,
+      "lng": 121.46508396658274,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-13T04:40:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@darrenappletree/post/Dg4CslikgC9",
+          "author": "@darrenappletree",
+          "summary": "為了這隻烤雞，專程跑一趟也值得！\n\n藏在花蓮鳳林山林間的遺忘的故鄉月廬食堂，充滿古樸懷舊氛圍，招牌梅子烤雞外皮金黃、肉質鮮嫩多汁，帶著梅子酸甜香氣，越吃越涮嘴！還有不少特色料理，很適合帶家人朋友來聚餐\n\n📍遺忘的故鄉 月廬食堂\n地址：975花蓮縣鳳林鎮鳳鳴一路71號\n電話：03",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-13T04:40:22.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-2b664fb7eef827b9",
+      "name": "小花花咖啡",
+      "lat": 22.979566694132906,
+      "lng": 120.22685973601891,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-13T03:54:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@small_flower062081696/post/Dg39ccBkQ2c",
+          "author": "@small_flower062081696",
+          "summary": "小花花咖啡\n12/14（一）店休\n12/15（二）店休\n12/16（三）店休\n\n外帶餐盒飲料杯都已經到貨\n套餐三明治咖啡飲料可以外帶\n\n營業時間早上9:30-晚上9:00\n星期日到下午5:00\n🚫沒有用餐時間限制\n🚫沒有+服務費\n訂位電話06-2081696\n台南市東區前鋒路",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-13T03:54:27.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-fa4c49ec42b79502",
+      "name": "舒食男孩",
+      "lat": 23.095914159609368,
+      "lng": 121.21699133211261,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 730,
+      "lastMentionedAt": "2026-12-13T03:39:59.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@cailiwang0716/post/Dg37ydrEn-Y",
+          "author": "@cailiwang0716",
+          "summary": "小幫手的LINE名稱叫「rare」，有如他的人生，在我這個一般人眼中，「非常稀有」。 他做過飛機零件和外皮，開過水產養殖場，去過東南亞、大陸，甚至北韓協助養殖育苗，在國外打拚多年後，回南台灣煮麻油雞賺錢，吸引北台灣的業著聞香而來。 \n\n問他為何捨棄過往的豐功偉業？ rare說，他",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-13T03:39:59.000Z",
+          "likes": 1
+        },
+        {
+          "url": "https://www.threads.com/@czy_youdo/post/DWyOcn8E6Et",
+          "author": "@czy_youdo",
+          "summary": "不存一下會後悔的那種\n比池上人還了解池上的網友們的口袋名單\n不服來戰🤣 我看看你的口袋\n\n正餐\n・巧本味：蔬食人文料理，當季食材無固定菜單\n・舒食男孩：預約制無菜單蔬食，一餐吃20+種蔬果\n・大陸婆婆麵食館：山西老太太手擀麵，素食友善\n・如初丼：池上米丼飯，限量預約制\n・Les",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-04-06T09:13:38.000Z",
+          "likes": 729
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-8b2705f02a546a3d",
+      "name": "芭樂咖啡",
+      "lat": 24.83882500495918,
+      "lng": 120.99077235599299,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-13T03:05:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yagi_eateat/post/Dg33yooJc7y",
+          "author": "@yagi_eateat",
+          "summary": "#yagiの吃貨日常 \n\n📍新竹竹北｜日遲DIDcoffee\n\n高鐵附近漂亮的咖啡廳🫪\n\n✨3吋戚風-双梨 $254\n✨日遲特調•芭樂咖啡 $180\n✨日遲特調•檸檬阿法 $180\n✨冰橙美式 $160\n✨游移1+1 $200\n\n✔️僅假日接受線上預約訂位\n✔️每人低消飲品一",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-13T03:05:03.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-3c6475901964b09d",
+      "name": "中華鍋貼蒸餃",
+      "lat": 23.954761331349662,
+      "lng": 120.59282464866102,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單員林市（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-b2c23cfd1111cfdd",
+      "name": "寶斗肉圓",
+      "lat": 23.957997983520258,
+      "lng": 120.59127767376211,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單員林市（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-2acde40a9cba70ce",
+      "name": "百果山京城北方麵食館",
+      "lat": 23.954280351720456,
+      "lng": 120.595845538262,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單員林市（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-fb551bea879f9feb",
+      "name": "百果山炸蚵嗲",
+      "lat": 23.95998246509499,
+      "lng": 120.59037328679331,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單員林市（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-a19f4569a4e93dea",
+      "name": "不二坊",
+      "lat": 24.07635939421683,
+      "lng": 120.56779796292058,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-c34b6625b8b39009",
+      "name": "北門口肉丸",
+      "lat": 24.07728012359808,
+      "lng": 120.56869305714504,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-a00f0970f6aed549",
+      "name": "南北第七家木瓜牛奶",
+      "lat": 24.07631666895552,
+      "lng": 120.56615806057832,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-ebe53a33b8746054",
+      "name": "原山拉麵",
+      "lat": 24.078390339513238,
+      "lng": 120.56749140917067,
+      "locationPrecision": "township",
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-ee05436be8355164",
+      "name": "古月館糯米炸",
+      "lat": 24.07844844586862,
+      "lng": 120.5677434882124,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-c3e3560448c93898",
+      "name": "大元麻薯",
+      "lat": 24.077296359197376,
+      "lng": 120.56825202563516,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-319691922af44cc1",
+      "name": "寶珍香",
+      "lat": 24.073295886167696,
+      "lng": 120.56988049897002,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-0e11ef71221c36b4",
+      "name": "木瓜牛乳大王",
+      "lat": 24.07232463416495,
+      "lng": 120.57244732585642,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-0b12acf0cbe79ae6",
+      "name": "東方滷味",
+      "lat": 24.072242708476388,
+      "lng": 120.57062883192188,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-9dd96ae786e0f4f9",
+      "name": "泉爌肉",
+      "lat": 24.076256212710767,
+      "lng": 120.56882315556572,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-54598dd370323a29",
+      "name": "玉瓏坊",
+      "lat": 24.074246416418706,
+      "lng": 120.56977806515603,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-a681ce46abb50622",
+      "name": "玉華珍",
+      "lat": 24.076492910658427,
+      "lng": 120.57154037537194,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-189d24a3960a434f",
+      "name": "珍北平豬肉餡餅",
+      "lat": 24.0726130296788,
+      "lng": 120.56690180056458,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-d9675b5c37ee1c22",
+      "name": "米豐麵館",
+      "lat": 24.077884686045625,
+      "lng": 120.56839814602884,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-e4ccfb96ea89722f",
+      "name": "精誠夜市三入好棧",
+      "lat": 24.078196260013733,
+      "lng": 120.57277940794995,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-1c4691af3e24e205",
+      "name": "蓁古早味蛋糕",
+      "lat": 24.072713113603417,
+      "lng": 120.56988359655146,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-d860a71d67f2dc85",
+      "name": "阿本控肉飯",
+      "lat": 24.07785659418631,
+      "lng": 120.57046957351034,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-eb4ea752d8948a6b",
+      "name": "阿正爌肉",
+      "lat": 24.07837421072709,
+      "lng": 120.57047523460746,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-9cba04d2b6dd9182",
+      "name": "阿章爌肉",
+      "lat": 24.076225557335775,
+      "lng": 120.56603180743114,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-7360c315781cdb5f",
+      "name": "阿章肉圓",
+      "lat": 24.075094833295186,
+      "lng": 120.5712343556878,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-68e04f2973cdbd4e",
+      "name": "龍山麵線糊",
+      "lat": 24.074807719539177,
+      "lng": 120.56806456855115,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 136,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@bookmarktripnote/post/DVTpMZeElEs",
+          "author": "@bookmarktripnote",
+          "summary": "今日天氣陰微飄著雨 ☁️，但鹿港老街仍不減人潮的熱情 🔥，美食小吃當前，除了大眾熟知的名店，還有老街核心、第一市場與巷弄值得品嚐的美食，以下美食清單，你吃過幾家！！！😋\n\n📍 1. 阿振肉包\n📍 2. 老龍師肉包\n📍 3. 林明堂素食麵\n📍 4. 王罔麵線糊\n📍 5",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-02-28T15:39:30.000Z",
+          "likes": 136
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "秀水鄉",
+      "id": "shop-0914c1a149c4516c",
+      "name": "秀水湯包",
+      "lat": 24.029328233768215,
+      "lng": 120.50591462119478,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單秀水（彰化縣秀水鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-f9f925ee3b601ef6",
+      "name": "兔仔寮牛舌餅",
+      "lat": 24.087455294117646,
+      "lng": 120.42392715571832,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 136,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單鹿港鎮（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@bookmarktripnote/post/DVTpMZeElEs",
+          "author": "@bookmarktripnote",
+          "summary": "今日天氣陰微飄著雨 ☁️，但鹿港老街仍不減人潮的熱情 🔥，美食小吃當前，除了大眾熟知的名店，還有老街核心、第一市場與巷弄值得品嚐的美食，以下美食清單，你吃過幾家！！！😋\n\n📍 1. 阿振肉包\n📍 2. 老龍師肉包\n📍 3. 林明堂素食麵\n📍 4. 王罔麵線糊\n📍 5",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-02-28T15:39:30.000Z",
+          "likes": 136
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-a1831088027aa5ac",
+      "name": "巧味小吃",
+      "lat": 24.085036403448537,
+      "lng": 120.42334203326466,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單鹿港鎮（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-e809a038bb34c538",
+      "name": "新口味蛋黃酥",
+      "lat": 24.0869648081178,
+      "lng": 120.4272710482948,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單鹿港鎮（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-8fe41b295ae77808",
+      "name": "老龍師肉包",
+      "lat": 24.084554569314104,
+      "lng": 120.42363267185473,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 3,
+      "postCount": 3,
+      "totalLikes": 176,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單鹿港鎮（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@tzuyuchen0301/post/DeGZ2vzmsmp",
+          "author": "@tzuyuchen0301",
+          "summary": "鹿港美食這篇先收藏起來🤤 \n以下全部都是管家Zoe本人吃過才推薦！ \n不是業配，純屬個人口味🤣 \n先從最容易引戰的開始👇🏻 \n🔥【鹿港名店PK｜我站這一派】 \n🍜 麵線糊 蚯蚓龍山 ＞ 王罔麵線糊 \n🥣 肉羹 龍山魷魚肉羹 ＞ 鹿港肉羹泉 \n🥯 肉包 老龍師肉包 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-05T04:57:53.000Z",
+          "likes": 40
+        },
+        {
+          "url": "https://www.threads.com/@bookmarktripnote/post/DVTpMZeElEs",
+          "author": "@bookmarktripnote",
+          "summary": "今日天氣陰微飄著雨 ☁️，但鹿港老街仍不減人潮的熱情 🔥，美食小吃當前，除了大眾熟知的名店，還有老街核心、第一市場與巷弄值得品嚐的美食，以下美食清單，你吃過幾家！！！😋\n\n📍 1. 阿振肉包\n📍 2. 老龍師肉包\n📍 3. 林明堂素食麵\n📍 4. 王罔麵線糊\n📍 5",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-02-28T15:39:30.000Z",
+          "likes": 136
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-ad6fa7d80d6624df",
+      "name": "至香亭便當",
+      "lat": 24.085362397192338,
+      "lng": 120.42747954757,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單鹿港鎮（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-a713bd12923a2e79",
+      "name": "香霖當歸鴨",
+      "lat": 24.085188505378802,
+      "lng": 120.4280599702449,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 264,
+      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單鹿港鎮（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@ashhhmi/post/DehGPPHEvdG",
+          "author": "@ashhhmi",
+          "summary": "明天就是潮派鹿港了\n把鹿港美食清單再更新一波‼️\n大家請收🤗\n\n♡ᵎᵎᵎ 正餐類\n圓環頂\n香霖當歸鴨\n黑豬灶爌肉飯\n仁 筒仔米糕\n筒仔米糕&當歸鴨麵線（杉行街）\n林明堂素食麵\n老街麵食館\n阿南師民俗小吃\n凡凡滷味\n神樂亭\n自由拉麵屋\n九品幸福鍋物\n三形究藏鍋物\n天喜市場\n禾火食",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+          "likes": 264
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "卑南鄉",
+      "id": "shop-af2180d7a9c6b76d",
+      "name": "藍蜻蜓炸雞",
+      "lat": 22.766308754100862,
+      "lng": 121.00167301823453,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 92,
+      "lastMentionedAt": "2026-11-14T04:55:08.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@wangdake737/post/DftZVlylGF6",
+          "author": "@wangdake737",
+          "summary": "脆大大可以推薦給像我這種每次去台東都只知道吃阿鋐炸雞、藍蜻蜓炸雞、卑南豬血湯、林家臭豆腐的人一些很口袋的台東美食嗎？餐廳或小吃都可以\n我現在今天吃什麼就靠你們了（台東縣卑南鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-11-14T04:55:08.000Z",
+          "likes": 92
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-df2fa88d53495e09",
+      "name": "阿南師民俗小吃",
+      "lat": 24.086722769512473,
+      "lng": 120.42749888075075,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 264,
+      "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ashhhmi/post/DehGPPHEvdG",
+          "author": "@ashhhmi",
+          "summary": "明天就是潮派鹿港了\n把鹿港美食清單再更新一波‼️\n大家請收🤗\n\n♡ᵎᵎᵎ 正餐類\n圓環頂\n香霖當歸鴨\n黑豬灶爌肉飯\n仁 筒仔米糕\n筒仔米糕&當歸鴨麵線（杉行街）\n林明堂素食麵\n老街麵食館\n阿南師民俗小吃\n凡凡滷味\n神樂亭\n自由拉麵屋\n九品幸福鍋物\n三形究藏鍋物\n天喜市場\n禾火食",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+          "likes": 264
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-6f4e2e16c1527277",
+      "name": "來呷飯川食堂",
+      "lat": 24.08366353398947,
+      "lng": 120.42415018158236,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 264,
+      "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ashhhmi/post/DehGPPHEvdG",
+          "author": "@ashhhmi",
+          "summary": "明天就是潮派鹿港了\n把鹿港美食清單再更新一波‼️\n大家請收🤗\n\n♡ᵎᵎᵎ 正餐類\n圓環頂\n香霖當歸鴨\n黑豬灶爌肉飯\n仁 筒仔米糕\n筒仔米糕&當歸鴨麵線（杉行街）\n林明堂素食麵\n老街麵食館\n阿南師民俗小吃\n凡凡滷味\n神樂亭\n自由拉麵屋\n九品幸福鍋物\n三形究藏鍋物\n天喜市場\n禾火食",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+          "likes": 264
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-591e9427d5671559",
+      "name": "禾火食堂",
+      "lat": 24.083056835278857,
+      "lng": 120.42694110246433,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 264,
+      "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ashhhmi/post/DehGPPHEvdG",
+          "author": "@ashhhmi",
+          "summary": "明天就是潮派鹿港了\n把鹿港美食清單再更新一波‼️\n大家請收🤗\n\n♡ᵎᵎᵎ 正餐類\n圓環頂\n香霖當歸鴨\n黑豬灶爌肉飯\n仁 筒仔米糕\n筒仔米糕&當歸鴨麵線（杉行街）\n林明堂素食麵\n老街麵食館\n阿南師民俗小吃\n凡凡滷味\n神樂亭\n自由拉麵屋\n九品幸福鍋物\n三形究藏鍋物\n天喜市場\n禾火食",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+          "likes": 264
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-1bf4f844b37e4908",
+      "name": "清泉咖啡",
+      "lat": 24.081384354924847,
+      "lng": 120.42967861676966,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 264,
+      "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ashhhmi/post/DehGPPHEvdG",
+          "author": "@ashhhmi",
+          "summary": "明天就是潮派鹿港了\n把鹿港美食清單再更新一波‼️\n大家請收🤗\n\n♡ᵎᵎᵎ 正餐類\n圓環頂\n香霖當歸鴨\n黑豬灶爌肉飯\n仁 筒仔米糕\n筒仔米糕&當歸鴨麵線（杉行街）\n林明堂素食麵\n老街麵食館\n阿南師民俗小吃\n凡凡滷味\n神樂亭\n自由拉麵屋\n九品幸福鍋物\n三形究藏鍋物\n天喜市場\n禾火食",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+          "likes": 264
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-8809cb3189b3c5b2",
+      "name": "雅蜜甜點",
+      "lat": 24.084339768062865,
+      "lng": 120.428446099794,
+      "locationPrecision": "township",
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 264,
+      "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ashhhmi/post/DehGPPHEvdG",
+          "author": "@ashhhmi",
+          "summary": "明天就是潮派鹿港了\n把鹿港美食清單再更新一波‼️\n大家請收🤗\n\n♡ᵎᵎᵎ 正餐類\n圓環頂\n香霖當歸鴨\n黑豬灶爌肉飯\n仁 筒仔米糕\n筒仔米糕&當歸鴨麵線（杉行街）\n林明堂素食麵\n老街麵食館\n阿南師民俗小吃\n凡凡滷味\n神樂亭\n自由拉麵屋\n九品幸福鍋物\n三形究藏鍋物\n天喜市場\n禾火食",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+          "likes": 264
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-305ae9eeac299894",
+      "name": "華城牛肉麵",
+      "lat": 23.954432133211263,
+      "lng": 120.59600661249713,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1256,
+      "lastMentionedAt": "2026-10-04T05:30:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@together__0829/post/DeD4wrbAdm9",
+          "author": "@together__0829",
+          "summary": "每次回員林我一定會買\n1.府城魷魚羹麵\n2.華城牛肉麵\n3.阿霞拉仔麵 或 阿明拉仔麵\n4.員農九重粿\n5.好胃口胡椒餅\n6.羅記便當\n7.香便當\n8.阿安控肉飯\n9.華城炸雞\n10.二郎木瓜牛奶\n11.謝米糕\n各位還有沒有推薦的員林美食？（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-04T05:30:13.000Z",
+          "likes": 1256
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-73b432df0d6fb825",
+      "name": "華城炸雞",
+      "lat": 23.956273805600063,
+      "lng": 120.59100102769511,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1256,
+      "lastMentionedAt": "2026-10-04T05:30:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@together__0829/post/DeD4wrbAdm9",
+          "author": "@together__0829",
+          "summary": "每次回員林我一定會買\n1.府城魷魚羹麵\n2.華城牛肉麵\n3.阿霞拉仔麵 或 阿明拉仔麵\n4.員農九重粿\n5.好胃口胡椒餅\n6.羅記便當\n7.香便當\n8.阿安控肉飯\n9.華城炸雞\n10.二郎木瓜牛奶\n11.謝米糕\n各位還有沒有推薦的員林美食？（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-04T05:30:13.000Z",
+          "likes": 1256
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-6d40cdf31c5f3777",
+      "name": "BIKE DE KOFFIE",
+      "lat": 23.092057350270846,
+      "lng": 121.22060150988021,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-84e163ae71c116f0",
+      "name": "大池豆皮店",
+      "lat": 23.09270346303502,
+      "lng": 121.21769565804532,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 4,
+      "postCount": 4,
+      "totalLikes": 3122,
+      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@pinocchoked/post/DZ2MXVTIO4D",
+          "author": "@pinocchoked",
+          "summary": "這是我端午連假台東獨旅兩天一夜的花費\n第一天\n1.山木 SunMoon 270\n2.沐芓喫茶店 280\n3.葉氏海鮮 450\n4.阿咪米苔目 200\n5.小山村 300\n6.蔥薑蒜料理小廚 720\n7.蘭田手作日式豬排 400\n8.阿鋐炸雞 135\n9.咖啡小美 310\n10.寶",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+          "likes": 1905
+        },
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        },
+        {
+          "url": "https://www.threads.com/@czy_youdo/post/DWyOcn8E6Et",
+          "author": "@czy_youdo",
+          "summary": "不存一下會後悔的那種\n比池上人還了解池上的網友們的口袋名單\n不服來戰🤣 我看看你的口袋\n\n正餐\n・巧本味：蔬食人文料理，當季食材無固定菜單\n・舒食男孩：預約制無菜單蔬食，一餐吃20+種蔬果\n・大陸婆婆麵食館：山西老太太手擀麵，素食友善\n・如初丼：池上米丼飯，限量預約制\n・Les",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-04-06T09:13:38.000Z",
+          "likes": 729
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-2ee7c8383cbcc598",
+      "name": "大陸婆婆麵食館",
+      "lat": 23.090352505531396,
+      "lng": 121.22044481498436,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 3,
+      "postCount": 3,
+      "totalLikes": 1217,
+      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        },
+        {
+          "url": "https://www.threads.com/@czy_youdo/post/DWyOcn8E6Et",
+          "author": "@czy_youdo",
+          "summary": "不存一下會後悔的那種\n比池上人還了解池上的網友們的口袋名單\n不服來戰🤣 我看看你的口袋\n\n正餐\n・巧本味：蔬食人文料理，當季食材無固定菜單\n・舒食男孩：預約制無菜單蔬食，一餐吃20+種蔬果\n・大陸婆婆麵食館：山西老太太手擀麵，素食友善\n・如初丼：池上米丼飯，限量預約制\n・Les",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-04-06T09:13:38.000Z",
+          "likes": 729
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-dea19f87f4c713ce",
+      "name": "好煎炸",
+      "lat": 23.095157602044708,
+      "lng": 121.21933214236667,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 4,
+      "postCount": 4,
+      "totalLikes": 1399,
+      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@_moonarea_/post/DcxcLZgGIKF",
+          "author": "@_moonarea_",
+          "summary": "準備要去台東三天兩夜\n自己排了一些店 想請各位台東人幫我看看\n北町丼飯屋\n南王蔥油餅\n夢碗粥\n村長的家（評價好像蠻兩極的）\n榕樹下米苔目 × 小滿雨生\n貴族世家（有人說特別好吃）\n好煎炸\n豆之間\n\n台東人還有推薦的嗎～\n不然每次去都只知道吃阿鋐炸雞、林家臭豆腐\n景點美食都可以！！",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-02T05:02:44.000Z",
+          "likes": 182
+        },
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        },
+        {
+          "url": "https://www.threads.com/@czy_youdo/post/DWyOcn8E6Et",
+          "author": "@czy_youdo",
+          "summary": "不存一下會後悔的那種\n比池上人還了解池上的網友們的口袋名單\n不服來戰🤣 我看看你的口袋\n\n正餐\n・巧本味：蔬食人文料理，當季食材無固定菜單\n・舒食男孩：預約制無菜單蔬食，一餐吃20+種蔬果\n・大陸婆婆麵食館：山西老太太手擀麵，素食友善\n・如初丼：池上米丼飯，限量預約制\n・Les",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-04-06T09:13:38.000Z",
+          "likes": 729
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-b7cf6f711255c67a",
+      "name": "如初丼",
+      "lat": 23.09409609292744,
+      "lng": 121.21801727244983,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 729,
+      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@czy_youdo/post/DWyOcn8E6Et",
+          "author": "@czy_youdo",
+          "summary": "不存一下會後悔的那種\n比池上人還了解池上的網友們的口袋名單\n不服來戰🤣 我看看你的口袋\n\n正餐\n・巧本味：蔬食人文料理，當季食材無固定菜單\n・舒食男孩：預約制無菜單蔬食，一餐吃20+種蔬果\n・大陸婆婆麵食館：山西老太太手擀麵，素食友善\n・如初丼：池上米丼飯，限量預約制\n・Les",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-04-06T09:13:38.000Z",
+          "likes": 729
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-704a9d43fe040d2d",
+      "name": "田味家",
+      "lat": 23.092140450904097,
+      "lng": 121.21927019073777,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 729,
+      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@czy_youdo/post/DWyOcn8E6Et",
+          "author": "@czy_youdo",
+          "summary": "不存一下會後悔的那種\n比池上人還了解池上的網友們的口袋名單\n不服來戰🤣 我看看你的口袋\n\n正餐\n・巧本味：蔬食人文料理，當季食材無固定菜單\n・舒食男孩：預約制無菜單蔬食，一餐吃20+種蔬果\n・大陸婆婆麵食館：山西老太太手擀麵，素食友善\n・如初丼：池上米丼飯，限量預約制\n・Les",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-04-06T09:13:38.000Z",
+          "likes": 729
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-91342bf08d80712c",
+      "name": "福原豆腐店",
+      "lat": 23.093040458533608,
+      "lng": 121.21617143434806,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-6c62d43942951ebf",
+      "name": "育佳外省麵",
+      "lat": 23.09203363775082,
+      "lng": 121.22077305180437,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-b7b42f3074baa8b9",
+      "name": "老六麵館",
+      "lat": 24.076963208972305,
+      "lng": 120.56719030289159,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 102,
+      "lastMentionedAt": "2026-08-28T08:31:45.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@spring8900/post/Dck8HgSDNiS",
+          "author": "@spring8900",
+          "summary": "「老六麵館」\n 彰化市一間很有「巷弄在地小吃」味道的麵店，位置就在彰化基督教醫院附近，便宜美味又大碗、油蔥酥很香，必點招牌滷豆腐、麻醬麵、酸辣湯、雞肉飯、總之都滿好吃的。\n\n地址：彰化縣彰化市華北里中山路二段382巷21-1號\n\n#彰化美食 #彰化推薦餐廳 #老六麵館 #親子餐廳",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-08-28T08:31:45.000Z",
+          "likes": 102
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-12fb11f046c435ea",
+      "name": "橋頭臭豆腐",
+      "lat": 23.368709005111775,
+      "lng": 121.35777048599985,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-07-28T07:22:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shashi_lin/post/DbU_g6lD1v-",
+          "author": "@shashi_lin",
+          "summary": "玉里必吃三寶（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-07-28T07:22:09.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "關山鎮",
+      "id": "shop-37e74f82b4a8d0fa",
+      "name": "海邊的怪豆咖啡",
+      "lat": 23.035798603036543,
+      "lng": 121.1752140749218,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1905,
+      "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pinocchoked/post/DZ2MXVTIO4D",
+          "author": "@pinocchoked",
+          "summary": "這是我端午連假台東獨旅兩天一夜的花費\n第一天\n1.山木 SunMoon 270\n2.沐芓喫茶店 280\n3.葉氏海鮮 450\n4.阿咪米苔目 200\n5.小山村 300\n6.蔥薑蒜料理小廚 720\n7.蘭田手作日式豬排 400\n8.阿鋐炸雞 135\n9.咖啡小美 310\n10.寶",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+          "likes": 1905
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "關山鎮",
+      "id": "shop-fce37cadc520f3e3",
+      "name": "阿鋐炸雞",
+      "lat": 23.04118497672999,
+      "lng": 121.17644915541314,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1905,
+      "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pinocchoked/post/DZ2MXVTIO4D",
+          "author": "@pinocchoked",
+          "summary": "這是我端午連假台東獨旅兩天一夜的花費\n第一天\n1.山木 SunMoon 270\n2.沐芓喫茶店 280\n3.葉氏海鮮 450\n4.阿咪米苔目 200\n5.小山村 300\n6.蔥薑蒜料理小廚 720\n7.蘭田手作日式豬排 400\n8.阿鋐炸雞 135\n9.咖啡小美 310\n10.寶",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+          "likes": 1905
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "關山鎮",
+      "id": "shop-bba85da6b16db278",
+      "name": "黑人早餐店",
+      "lat": 23.03940130388342,
+      "lng": 121.17560073853666,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1905,
+      "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pinocchoked/post/DZ2MXVTIO4D",
+          "author": "@pinocchoked",
+          "summary": "這是我端午連假台東獨旅兩天一夜的花費\n第一天\n1.山木 SunMoon 270\n2.沐芓喫茶店 280\n3.葉氏海鮮 450\n4.阿咪米苔目 200\n5.小山村 300\n6.蔥薑蒜料理小廚 720\n7.蘭田手作日式豬排 400\n8.阿鋐炸雞 135\n9.咖啡小美 310\n10.寶",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+          "likes": 1905
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "關山鎮",
+      "id": "shop-45f0bf37967131af",
+      "name": "初桃咖啡",
+      "lat": 23.036182382696268,
+      "lng": 121.17826861066605,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1905,
+      "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pinocchoked/post/DZ2MXVTIO4D",
+          "author": "@pinocchoked",
+          "summary": "這是我端午連假台東獨旅兩天一夜的花費\n第一天\n1.山木 SunMoon 270\n2.沐芓喫茶店 280\n3.葉氏海鮮 450\n4.阿咪米苔目 200\n5.小山村 300\n6.蔥薑蒜料理小廚 720\n7.蘭田手作日式豬排 400\n8.阿鋐炸雞 135\n9.咖啡小美 310\n10.寶",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+          "likes": 1905
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "關山鎮",
+      "id": "shop-1bfe8a3d81da8639",
+      "name": "安所咖啡",
+      "lat": 23.03503542305638,
+      "lng": 121.17682001068131,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1905,
+      "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pinocchoked/post/DZ2MXVTIO4D",
+          "author": "@pinocchoked",
+          "summary": "這是我端午連假台東獨旅兩天一夜的花費\n第一天\n1.山木 SunMoon 270\n2.沐芓喫茶店 280\n3.葉氏海鮮 450\n4.阿咪米苔目 200\n5.小山村 300\n6.蔥薑蒜料理小廚 720\n7.蘭田手作日式豬排 400\n8.阿鋐炸雞 135\n9.咖啡小美 310\n10.寶",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+          "likes": 1905
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-d0644a11258ca4ad",
+      "name": "24鬆餅小舖",
+      "lat": 23.981238268101016,
+      "lng": 120.96109528419929,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-99b4f5ae2ad96663",
+      "name": "三元蛋餅",
+      "lat": 23.97974288395514,
+      "lng": 120.9657879064622,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-e177bee5606a541a",
+      "name": "來享鐵板燒",
+      "lat": 23.98170514839399,
+      "lng": 120.96428985198749,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-c4079c0ae2159b0d",
+      "name": "初煦咖哩",
+      "lat": 23.980900204470895,
+      "lng": 120.96333675822079,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-5f71a2172c3ec7f1",
+      "name": "好滋味餡餅",
+      "lat": 23.978149765774017,
+      "lng": 120.96350221179523,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-41507e2f8f896be3",
+      "name": "山上山下咖哩",
+      "lat": 23.97732591592279,
+      "lng": 120.9625203852903,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-4339d047e1f9e353",
+      "name": "找安妮",
+      "lat": 23.97737814755474,
+      "lng": 120.96476517051957,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-a5093a9833e99688",
+      "name": "昌豐湯包",
+      "lat": 23.980052748912797,
+      "lng": 120.96067219729915,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-085ebf6b38d28a24",
+      "name": "瓦罐",
+      "lat": 23.97576879377432,
+      "lng": 120.96430416495002,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-9f1ef2cd918ce082",
+      "name": "療傷",
+      "lat": 23.979890926985583,
+      "lng": 120.96570918516824,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-0c5e9753e2ddc736",
+      "name": "羅媽媽牛肉麵",
+      "lat": 23.975878170443277,
+      "lng": 120.9632078347448,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-7130b8c989290e57",
+      "name": "肆盒院",
+      "lat": 23.978635017929353,
+      "lng": 120.96412279621576,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-e01e7affa73e0b05",
+      "name": "菓菓烘焙",
+      "lat": 23.98166829785611,
+      "lng": 120.96243322575722,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-af5b464ab1ddbeaf",
+      "name": "阿雲火雞肉飯",
+      "lat": 23.980334949263753,
+      "lng": 120.96099199588006,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-11e3af03558cb820",
+      "name": "韓泰泰",
+      "lat": 23.976029097428857,
+      "lng": 120.96385554970627,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-05-20T03:16:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shrimp_food_/post/DYi4k6uiV1l",
+          "author": "@shrimp_food_",
+          "summary": "埔里美食清單30間（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-20T03:16:42.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-7bd5ed103adb536e",
+      "name": "越香越式小館",
+      "lat": 23.092456083772028,
+      "lng": 121.22145227664606,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-32c43eef5f12e2b1",
+      "name": "呆呆熊牛肉麵",
+      "lat": 23.090458143739983,
+      "lng": 121.21669086671244,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-44b19d389accc501",
+      "name": "老五牛肉麵",
+      "lat": 23.090948309300373,
+      "lng": 121.21926901579309,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-d6a638fa39e1931d",
+      "name": "九號咖啡館",
+      "lat": 23.094939382772562,
+      "lng": 121.2165279766537,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-d38ea053e16c2c0d",
+      "name": "5公里咖啡",
+      "lat": 23.094854786755167,
+      "lng": 121.21935393224994,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-467f9f9c151a1cd1",
+      "name": "瑞伊咖啡館",
+      "lat": 23.090997656977187,
+      "lng": 121.21933438544289,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-7fa688f104534407",
+      "name": "三兄弟小吃",
+      "lat": 23.09256044022278,
+      "lng": 121.21871454871443,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-2a053c94deb6e165",
+      "name": "山東小吃",
+      "lat": 23.0902189890898,
+      "lng": 121.21662645838101,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-a07535fa9344b8b6",
+      "name": "翠華小館",
+      "lat": 23.093457563897154,
+      "lng": 121.21644594415197,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-7facbf6633cc2338",
+      "name": "鄉親麵店",
+      "lat": 23.0925610811017,
+      "lng": 121.22020363088426,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 488,
+      "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting_425/post/DX_UzWbmSSs",
+          "author": "@ting_425",
+          "summary": "台東～各鄉鎮分區店家、景點\n\n池上區：\n\n景點：伯朗大道、大坡池、錦園洗衣亭、大觀亭、池上大車水、天堂路\n\n早餐：陳仔豆漿店、大池豆皮店、美而欣早點、大佛水煎包池上店\n\n中餐：池上豆之間、阿嬤的店，大陸婆婆麵食館、地雞町、甘味堂、育佳麵店、水也上居、福原豆腐店、越香越式小館、鄉親",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-05-06T07:50:41.000Z",
+          "likes": 488
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "草屯鎮",
+      "id": "shop-bbd879886448adb7",
+      "name": "美之美早餐店",
+      "lat": 23.98500643091478,
+      "lng": 120.73195317082475,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 988,
+      "lastMentionedAt": "2026-04-26T09:58:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@__red_____x/post/DXlzfAwESAF",
+          "author": "@__red_____x",
+          "summary": "38年在地南投草屯人不私藏推薦美食\n\n牛三寶麵-用料豐富一生懸命只做一道料理\n\n京壽司- 草屯第一日料\n\n金雀鐵板燒-在地老店\n\n弎食鐵板燒-有長輩就帶去吃這家\n\n星城新加坡美食- 草屯星馬料理代表\n\n三角麵攤- 以前的青雲街無名麵攤，麵條類似南投拉仔麵，淋上勾芡醬汁還有辣醬，糖",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-04-26T09:58:32.000Z",
+          "likes": 988
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-5ca987bf6f951523",
+      "name": "豐華餐廳",
+      "lat": 23.09160371480888,
+      "lng": 121.21868186388951,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 729,
+      "lastMentionedAt": "2026-04-06T09:13:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@czy_youdo/post/DWyOcn8E6Et",
+          "author": "@czy_youdo",
+          "summary": "不存一下會後悔的那種\n比池上人還了解池上的網友們的口袋名單\n不服來戰🤣 我看看你的口袋\n\n正餐\n・巧本味：蔬食人文料理，當季食材無固定菜單\n・舒食男孩：預約制無菜單蔬食，一餐吃20+種蔬果\n・大陸婆婆麵食館：山西老太太手擀麵，素食友善\n・如初丼：池上米丼飯，限量預約制\n・Les",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-04-06T09:13:38.000Z",
+          "likes": 729
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "南投市",
+      "id": "shop-d0eff9a148d6cbeb",
+      "name": "正典冰磚",
+      "lat": 23.92401311512932,
+      "lng": 120.68216589456016,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-03-15T12:42:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ninilo1982/post/DV586OHDxvK",
+          "author": "@ninilo1982",
+          "summary": "中興新村正典冰磚（南投縣南投市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-03-15T12:42:55.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "id": "shop-5685b80dbe88ebc8",
+      "name": "元味牛肉麵",
+      "lat": 23.995165804531933,
+      "lng": 121.61022271534294,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 162,
+      "lastMentionedAt": "2026-03-12T05:35:14.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@danny691112/post/DVxdlFnFTnn",
+          "author": "@danny691112",
+          "summary": "花蓮市和平路535巷裡，有一家低調卻讓人一試成主顧的小店——元味牛肉麵。沒有過度張揚的裝潢，卻用最實在的味道抓住人心。\n\n一碗紅燒牛肉麵端上桌，熱氣裊裊，濃郁的湯頭帶著微微醬香與牛骨熬煮的厚度，入口溫潤不死鹹。牛肉燉得軟嫩入味，輕輕一咬就化開，配上吸滿湯汁的麵條，簡單卻扎實。\n\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-03-12T05:35:14.000Z",
+          "likes": 162
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "關山鎮",
+      "id": "shop-8952bb8034e36543",
+      "name": "源昌",
+      "lat": 23.038024909590295,
+      "lng": 121.17816703135729,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-02-06T03:27:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@duvalccc/post/DUZr8kTifqd",
+          "author": "@duvalccc",
+          "summary": "關山便當源昌（台東縣關山鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-02-06T03:27:36.000Z"
         }
       ],
       "note": ""
