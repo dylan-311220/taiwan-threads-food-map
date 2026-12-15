@@ -216,6 +216,141 @@ test("只有 ID 的留言容器能跨檔配對，自訂時窗依貼文時間篩�
   expect(prepare(dumps, shops, Date.parse(now), 1).summary.droppedReasons).toEqual({ outsideWindow: 1 });
 });
 
+test("post_groups 留言形狀解析、post_id/media_id 歸屬、comment_id 去重、orphan 與重跑冪等", () => {
+  const commentTs = Math.floor(Date.parse("2026-12-12T03:00:00Z") / 1000);
+  const laterTs = Math.floor(Date.parse("2026-12-12T03:30:00Z") / 1000);
+  const postsDump = [
+    post("18117662240465409", "台北美食推薦"),
+    post("18117662240465410", "好喝咖啡"),
+  ];
+  const commentsDumpA = {
+    post_groups: [
+      {
+        media_id: "18117662240465409",
+        total_count: 2,
+        has_next_page: false,
+        end_cursor: null,
+        comments: [
+          {
+            comment_id: "c1",
+            comment_text: "大安區",
+            comment_url: "https://www.threads.net/t/Dg9IAJsGo2W",
+            author_username: "user_a",
+            created_at: "2026-12-11 19:00:00",
+            created_at_ts: commentTs,
+            parent_id: "18117662240465409",
+            post_id: "18117662240465409",
+            is_direct_reply: true,
+            like_count: 2,
+          },
+          {
+            comment_id: "c2",
+            comment_text: "推小陳牛肉麵",
+            comment_url: "https://www.threads.net/t/Dg9IAJsGo2X",
+            author_username: "user_b",
+            created_at: "2026-12-11 19:30:00",
+            created_at_ts: laterTs,
+            parent_id: "missing_parent_comment",
+            post_id: "18117662240465409",
+            is_direct_reply: false,
+            like_count: 1,
+          },
+        ],
+      },
+      {
+        // 只靠 group.media_id 歸屬（留言本身不含 post_id），同名行政區無縣市應進 review
+        media_id: "18117662240465410",
+        total_count: 1,
+        has_next_page: false,
+        end_cursor: null,
+        comments: [
+          {
+            comment_id: "c3",
+            comment_text: "這家在中山區",
+            comment_url: "https://www.threads.net/t/Dg9IAJsGo2Y",
+            author_username: "user_c",
+            created_at: "2026-12-11 19:00:00",
+            created_at_ts: commentTs,
+            is_direct_reply: true,
+            like_count: 0,
+          },
+        ],
+      },
+      {
+        // 找不到母貼文的留言計入 orphanComments
+        media_id: "99999999999999999",
+        total_count: 1,
+        has_next_page: false,
+        end_cursor: null,
+        comments: [
+          {
+            comment_id: "orphan1",
+            comment_text: "台南牛肉湯",
+            comment_url: "https://www.threads.net/t/Dg9IAJsGo2Z",
+            author_username: "user_d",
+            created_at: "2026-12-11 19:00:00",
+            created_at_ts: commentTs,
+            parent_id: "99999999999999999",
+            post_id: "99999999999999999",
+            is_direct_reply: true,
+            like_count: 0,
+          },
+        ],
+      },
+    ],
+  };
+  // 重複的 comment_id（含更長文字）與重複 orphan，測試去重與順序無關
+  const commentsDumpB = {
+    post_groups: [
+      {
+        media_id: "18117662240465409",
+        comments: [
+          {
+            comment_id: "c1",
+            comment_text: "在大安區超推",
+            comment_url: "https://www.threads.net/t/Dg9IAJsGo2W",
+            author_username: "user_a",
+            created_at: "2026-12-11 19:00:00",
+            created_at_ts: commentTs,
+            parent_id: "18117662240465409",
+            post_id: "18117662240465409",
+            is_direct_reply: true,
+            like_count: 2,
+          },
+        ],
+      },
+      {
+        media_id: "99999999999999999",
+        comments: [
+          {
+            comment_id: "orphan1",
+            comment_text: "台南牛肉湯",
+            created_at_ts: commentTs,
+            post_id: "99999999999999999",
+          },
+        ],
+      },
+    ],
+  };
+
+  const first = prep(postsDump, commentsDumpA, commentsDumpB);
+  const second = prep(commentsDumpB, commentsDumpA, postsDump);
+  expect(second).toEqual(first);
+
+  expect(first.summary.counts).toEqual({
+    inputPosts: 2, deduped: 2, inWindow: 2, candidates: 1, dropped: 0, review: 1, orphanComments: 1,
+  });
+  expect(first.raw).toHaveLength(1);
+  expect(first.raw[0].text).toBe("台北美食推薦（台北市大安區）");
+  expect(first.raw[0].comments).toEqual([
+    { id: "c1", text: "在大安區超推", timestamp: "2026-12-12T03:00:00.000Z", shopNames: undefined },
+    { id: "c2", text: "推小陳牛肉麵", timestamp: "2026-12-12T03:30:00.000Z", shopNames: ["小陳牛肉麵"] },
+  ]);
+  expect(first.summary.review.map(r => [r.id, r.reason])).toEqual([["18117662240465410", "multipleCounties"]]);
+  // 再用輸出重跑仍冪等
+  expect(prep(first.raw).raw).toEqual(first.raw);
+});
+
 test("CLI：在隔離目錄執行 prep、scan 及重掃，只更新店家副本", async () => {
   const root = resolve(import.meta.dir, "..");
   const tmp = mkdtempSync(join(tmpdir(), "prep-scan-"));

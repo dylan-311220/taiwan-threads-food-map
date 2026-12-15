@@ -26,13 +26,23 @@ function date(value: string) {
   }
 }
 
+function firstDate(row: Row, ...keys: string[]) {
+  for (const key of keys) {
+    const value = string(row[key]);
+    if (!value) continue;
+    const parsed = date(value);
+    if (parsed) return parsed;
+  }
+  return "";
+}
+
 function postFields(row: Row, mention: RawMention): RawPost {
   const user = row.user ?? row.author ?? row.owner;
   const handle = field(row, "username", "user_name", "handle", "author_username", "authorUsername")
     || (object(user) ? field(user, "username", "user_name", "handle", "name") : string(user));
   const author = handle ? "@" + accountName(handle) : "";
   const code = field(row, "shortcode", "short_code", "code");
-  const link = threadUrl(field(row, "url", "permalink", "permaLink", "link", "post_url", "postUrl", "thread_url", "threadUrl"))
+  const link = threadUrl(field(row, "url", "permalink", "permaLink", "link", "post_url", "postUrl", "thread_url", "threadUrl", "comment_url", "commentUrl"))
     ?? (code && author ? threadUrl(`https://www.threads.com/${author}/post/${code}`) : null);
   const rawLikes = field(row, "likes", "like_count", "likeCount", "likes_count", "likesCount")
     || (object(row.likes) ? field(row.likes, "count") : "");
@@ -66,15 +76,17 @@ function walk(value: unknown, posts: RawPost[], comments: Comment[], parent = ""
   const id = commentId || field(value, "id", "pk", "media_id", "mediaId") || postId;
   const caption = value.caption;
   const content = object(value.content) ? value.content.text : value.content;
-  const body = value.text ?? value.body ?? content ?? value.message ?? (object(caption) ? caption.text : caption);
+  const body = value.text ?? value.comment_text ?? value.commentText ?? value.body ?? content ?? value.message
+    ?? (object(caption) ? caption.text : caption);
   const record = id && typeof body === "string";
-  const linked = parentId(value) || (postId !== id ? postId : "");
-  const root = parent || (linked !== id ? linked : "");
+  const explicitPost = postId && postId !== id ? postId : "";
+  const linked = explicitPost || parentId(value);
+  const root = explicitPost || parent || (linked !== id ? linked : "");
   if (record) {
     const item = {
       id, text: stripImageLinks(body.trim()),
-      timestamp: date(field(value, "timestamp", "created_at", "createdAt", "taken_at", "takenAt",
-        "published_at", "publishedAt", "created_time", "createdTime", "time", "date")),
+      timestamp: firstDate(value, "timestamp", "created_at_ts", "createdAtTs", "created_at", "createdAt",
+        "taken_at", "takenAt", "published_at", "publishedAt", "created_time", "createdTime", "time", "date"),
     };
     if (root || isComment || commentId || value.type === "comment")
       comments.push({ ...item, parent: root });
@@ -85,7 +97,7 @@ function walk(value: unknown, posts: RawPost[], comments: Comment[], parent = ""
     if (["caption", "user", "author", "owner", "parent", "root_post", "rootPost", "replied_to", "repliedTo", "reply_to"].includes(key)) continue;
     const nested = /^(comments?|replies|reply|conversation|child_comments|childComments)$/i.test(key);
     // 帳號的 replies 若有自己的連結且沒有父貼文，仍可作為獨立貼文。
-    const context = root || (nested && (record || key === "comments") ? id : !record ? postId : "");
+    const context = root || (nested && (record || /^comments?$/i.test(key)) ? id : !record ? postId : "");
     const comment = isComment || /^comments?$/i.test(key) || (nested && !!context);
     walk(child, posts, comments, context, comment);
   }
