@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:53:01.000Z",
+  "updatedAt": "2026-12-14T03:49:32.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -13122,6 +13122,238 @@
             "post"
           ],
           "lastMentionedAt": "2026-02-06T03:27:36.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "中西區",
+      "id": "shop-c0824101f127e00b",
+      "name": "迷馬TEA BAR",
+      "lat": 22.99705396581979,
+      "lng": 120.19177747768369,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-14T03:49:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mimateabar_tw/post/Dg6hrXbj0xl",
+          "author": "@mimateabar_tw",
+          "summary": "Do you want to build a snowman⛄️\n\n【限定款】雪人造型蛋糕$70\n（需預訂🥵需預訂🥵需預訂）\n現場門市不一定有現貨唷🙏🏻🙏🏻🙏🏻\n\n聖誕節只要最可愛的😆😆😆\n蛋糕堅持不使用人工鮮奶油唷💕⛄️\n\n———————————————",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-14T03:49:32.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "前鎮區",
+      "id": "shop-2fea61f13d3b2e57",
+      "name": "雯序",
+      "lat": 22.590200170138097,
+      "lng": 120.31163812619211,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-14T03:47:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@twfoodgirl/post/Dg6hXmIiZxR",
+          "author": "@twfoodgirl",
+          "summary": "超推凹子底旁邊的地一職人牛肉麵!!!\n板前現煮的，麵條軟硬、湯頭濃淡都能客製，秘漬朝天椒加天香牛油下去，湯頭整個更濃~\n雯序也很推，藏在前鎮巷子裡沒有招牌，椒香川味湯底微麻微辣，老饕系列的和牛腱子心又Q又嫩\n高雄牛肉麵我有整理8間，搜尋「小食姬 高雄牛肉麵」就可以找到囉，可以參考",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-14T03:47:03.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "左營區",
+      "id": "shop-1e28e1ede565dfd2",
+      "name": "古家海鮮",
+      "lat": 22.6823445975433,
+      "lng": 120.29469775234607,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-14T03:45:54.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@twfoodgirl/post/Dg6hPLlicjc",
+          "author": "@twfoodgirl",
+          "summary": "古家海鮮我覺得不錯!!\n左營的老字號，連續四年入選米其林指南，墨魚汁炒飯我很推，松露油跟蒜酥的香氣很夠~\n家庭聚餐蠻適合的，我另外還有整理幾間高雄聚餐餐廳，搜尋「小食姬 高雄聚餐餐廳」就可以找到囉，可以參考看看🙌（高雄市左營區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-14T03:45:54.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-9b23487bfb987c1e",
+      "name": "飯飯堂大糰店",
+      "lat": 24.076182084382392,
+      "lng": 120.56788191805906,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-14T03:42:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@grouplarge/post/Dg6gz5ZD6Xd",
+          "author": "@grouplarge",
+          "summary": "我們還在彰化，只是小編停更太久了😅\n\n飯飯堂大糰店，沖繩飯糰現做現包。\n現在有兩種套餐：\nA套餐加49元，40元炸物＋35元飲品\nB套餐搭任一飲品折10元\n\n你們是炸物派，還是飲品派？\n\n📍彰化市南校街91號\n官方Line點餐自取／外送：https://lin.ee/ygjj",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-14T03:42:01.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "草屯鎮",
+      "id": "shop-08b36573d179eaab",
+      "name": "SMOK製甜所",
+      "lat": 23.980107872892347,
+      "lng": 120.73140404440375,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-14T03:37:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ruby.nien/post/Dg6gSBUjdN6",
+          "author": "@ruby.nien",
+          "summary": "ꔛ SMOK製甜所｜中興記憶餅乾\n@smokcafe \n\n跟大家分享南投草屯一款很有特色的在地伴手禮！\n\n這次發現 SMOK 製甜所推出的「中興記憶餅乾」🍪\n\n把中興新村的在地記憶，裝進精緻的鐵盒裡，不只是餅乾，更是一份很有故事的南投伴手禮。\n\nSMOK 從2009年開始，堅持",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-14T03:37:22.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "台東市",
+      "id": "shop-e451303c315a3376",
+      "name": "鹿港囡仔腳庫飯",
+      "lat": 22.75442312199588,
+      "lng": 121.10835892881666,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-13T11:53:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lukangkids_taitung/post/Dg6iHPblJu4",
+          "author": "@lukangkids_taitung",
+          "summary": "這週的第一天我們就從大口吃肉開始吧！\n我們準備好等你來呷飯啦～～～\n\n🗣️大豐地區（豐榮/豐盛/豐安）滿200元外送\n「雨天☔️一律滿500才有送喔！」\n 台東市區（八公里內）滿500元以上外送\n「外送如需Line pay、台灣pay支付，跟闆闆說一下」\n外送平台上線：「Ube",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-13T11:53:21.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-36bc86e6cca1ee8c",
+      "name": "時辣苑",
+      "lat": 24.978036665903716,
+      "lng": 121.21489868543526,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 21,
+      "lastMentionedAt": "2026-12-13T11:52:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@m__u1104/post/Dg6h-v-E7m8",
+          "author": "@m__u1104",
+          "summary": "中壢時辣苑吃到飽火鍋，時辣苑-中壢店 地址｜桃園市中壢區環北路210號（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-13T11:52:11.000Z",
+          "likes": 21
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "仁愛區",
+      "id": "shop-aa37cf4ca8d492ba",
+      "name": "黑媽酒吧",
+      "lat": 25.121154383154042,
+      "lng": 121.7455383604181,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-13T11:20:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@badmamakeelung/post/Dg6eVkYoJxQ",
+          "author": "@badmamakeelung",
+          "summary": "基隆黑媽 Badmama 酒吧，黑媽基隆 - 基隆市仁愛區孝一路34巷5號（基隆市仁愛區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-13T11:20:21.000Z",
+          "likes": 4
         }
       ],
       "note": ""
