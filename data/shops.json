@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T06:00:14.000Z",
+  "updatedAt": "2026-12-16T15:43:07.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -11574,10 +11574,10 @@
       "categories": [
         "食堂"
       ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 264,
-      "lastMentionedAt": "2026-10-15T13:45:58.000Z",
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 289,
+      "lastMentionedAt": "2026-12-16T15:10:12.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@ashhhmi/post/DehGPPHEvdG",
@@ -11588,6 +11588,16 @@
           ],
           "lastMentionedAt": "2026-10-15T13:45:58.000Z",
           "likes": 264
+        },
+        {
+          "url": "https://www.threads.com/@ljb20260702/post/DhA5Ka-koH2",
+          "author": "@ljb20260702",
+          "summary": "🎄【美食部落客合作邀約】🌶️\n\n您好！我們是 來呷飯川食堂員林店。\n\n目前希望尋找美食部落客合作，透過美食體驗、短影音拍攝及社群曝光，讓更多人認識我們的特色川菜與招牌料理！\n\n📍 合作地點\n彰化縣員林市\n\n💰 合作預算\n單次合作預算：NT$4,000～6,000\n\n🎬 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T15:10:12.000Z",
+          "likes": 25
         }
       ],
       "note": ""
@@ -13872,6 +13882,248 @@
           ],
           "lastMentionedAt": "2026-12-16T03:37:53.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "新興區",
+      "id": "shop-2c1d05f2b980f609",
+      "name": "老江紅茶牛奶",
+      "lat": 22.627666240939956,
+      "lng": 120.30337256961928,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T15:38:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hua.dudu8/post/DhA8avYIF_1",
+          "author": "@hua.dudu8",
+          "summary": "《老江紅茶牛奶》\n高雄市新興區明莊里南台路51號\n這家忘記拍照片了，走太多路就決定來嚐嚐～我到的時間也是要小小排隊一下～\n（高雄市新興區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T15:38:38.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "前金區",
+      "id": "shop-51c6f41cf302c627",
+      "name": "前金肉燥飯",
+      "lat": 22.625836026550697,
+      "lng": 120.29767496757458,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T15:38:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hua.dudu8/post/DhA8avYIF_1",
+          "author": "@hua.dudu8",
+          "summary": "一日遊高雄之三\n《前金肉燥飯》\n高雄市前金區民生里26號\n還好我去的時候只有要等一下下，然後大部分便當都賣完了，但剛好我只想吃肉燥飯，好久沒遇到喜歡的肉燥飯了，真的不錯～難怪人多～而且有開發票！也有冷氣～\n（高雄市前金區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T15:38:38.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "鹽埕區",
+      "id": "shop-0a4ef9828a7a07e5",
+      "name": "巴堂蜂蜜蛋糕",
+      "lat": 22.620731773098345,
+      "lng": 120.28776258335242,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T15:38:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hua.dudu8/post/DhA8avYIF_1",
+          "author": "@hua.dudu8",
+          "summary": "最後在去《巴堂蜂蜜蛋糕》買個伴手禮回家\n高雄市鹽埕區瀨南里大勇路127號\n經典的蜂蜜蛋糕肯定要買的，還買了幾顆鳳梨酥吃吃看～\n（高雄市鹽埕區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T15:38:38.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-1d768a6f075b2eb4",
+      "name": "RM餐酒館",
+      "lat": 24.835825584802013,
+      "lng": 120.99439535133898,
+      "locationPrecision": "township",
+      "categories": [
+        "餐酒館"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T15:15:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@rm_restaurant_bar_/post/DhA5ymGkUVG",
+          "author": "@rm_restaurant_bar_",
+          "summary": "小小自薦一下 🙋‍♂️\n我們是竹北的 RM餐酒館！\n主打宇宙科技風的餐酒館\n店內還有100吋大電視\n有快炒、套餐、燉湯、調酒、調飲\n我們門口有超大手工月球打卡牆、科技感深淵鏡打卡牆\n我們店內消費不限時間\n還有半開放式的沈浸式星空頂包廂可以選擇\n歡迎商務聚餐 慶生派對 團建包場 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T15:15:41.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@rm_restaurant_bar_/post/DhA5pJikaQC",
+          "author": "@rm_restaurant_bar_",
+          "summary": "小小自薦一下 🙋‍♂️\n我們是竹北的 RM餐酒館！\n主打宇宙科技風的餐酒館\n店內還有100吋大電視\n有快炒、套餐、燉湯、調酒、調飲\n我們門口有超大手工月球打卡牆、科技感深淵鏡打卡牆\n我們店內消費不限時間\n還有半開放式的沈浸式星空頂包廂可以選擇\n歡迎商務聚餐 慶生派對 團建包場 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T15:14:24.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "中和區",
+      "id": "shop-4a732c9bc09221f7",
+      "name": "酥香旅人碳烤爆漿麵包",
+      "lat": 24.989515751888305,
+      "lng": 121.49188969939726,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-16T14:38:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sopun.zhonghe/post/DhA1lUxkjeG",
+          "author": "@sopun.zhonghe",
+          "summary": "🎉新北中和的朋友們，我們正式開幕啦！🎉\n\n期待已久的這一天，終於來了！🥳\n\n炭火香氣正式飄進新北中和啦！外酥內軟，滿滿爆漿的幸福感，搭配炭火慢烤的迷人香氣，每一口都是滿滿的療癒！\n\n不管是下班後想來點小確幸，還是下午茶想犒賞自己，都歡迎來找我們！\n\n🔥 12/18（五）正",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T14:38:55.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-92f3fd79a427cc35",
+      "name": "民生小舖",
+      "lat": 24.08463820401312,
+      "lng": 120.42982099870298,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-16T14:20:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lukang_13_old_street/post/DhAzgapkyl0",
+          "author": "@lukang_13_old_street",
+          "summary": "🍓 幸福多一站，甜蜜不間斷！\n\nMama大福有新家囉！\n除了熟悉的老街本店，\n我們即將在民生路開設全新的「民生小舖」！\n\n小小的餐車，裝著大大的幸福。\n一樣的大草莓、一樣的手工堅持，\n多了一個與大家甜蜜相遇的地方。\n\n📍老街本店｜瑤林街13號（半邊井對面）\n📍民生小舖｜民生",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T14:20:46.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-0358134a45966a81",
+      "name": "嘟嘟冷熱冰",
+      "lat": 23.975631432059206,
+      "lng": 120.95959744335089,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-16T14:09:08.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zxcv810201/post/DhAyLO5nW-W",
+          "author": "@zxcv810201",
+          "summary": "天啊～～～埔里怎麼會有這麼用心的冰店！？😍\n\n今天中午吃完飯後來訪嘟嘟冷熱冰，姪子超愛他們家的雪花冰，香濃好吃、甜而不膩！聊天才知道，原來他們的冰都是自己製作的，不是直接進貨。在地經營三十多年，由年輕夫妻接手傳承，兩夫妻態度又好又親切，讓人感覺特別舒服！\n\n因為我們來得早，老闆",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T14:09:08.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "大甲區",
+      "id": "shop-87e9b3d6ef27b2b3",
+      "name": "一品香水煎包專賣店",
+      "lat": 24.411436350041964,
+      "lng": 120.62625746395057,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 9,
+      "lastMentionedAt": "2026-12-16T14:07:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@larry_lu_90019/post/DhAx9-JCacW",
+          "author": "@larry_lu_90019",
+          "summary": "台中大甲真的有很多超好吃的在地小吃～\n\n這次來吃超人氣的水煎包～\n我很喜歡在中午12點後提供的豬肉餡餅，金黃微脆的外皮裡面有鹹香多汁的內餡～\n\n水煎包本身有分夏天跟冬天的類別，這次吃的是高麗菜，脆口鹹香的滋味真的非常美味～\n\n🔪店名：一品香水煎包專賣店\n🔪地址：臺中市大甲區育",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T14:07:22.000Z",
+          "likes": 9
         }
       ],
       "note": ""
