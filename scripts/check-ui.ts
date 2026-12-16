@@ -281,7 +281,12 @@ try {
     await p.fill("#likes", "1900");
     await p.selectOption("#recency", "7");
     assert.equal(await p.locator(".mentions-tag", { hasText: "來源待確認" }).count(), 0);
-    assert.equal(await p.locator(".shop-card").count(), 3);
+    const expectedRecent = data.shops.filter(s => {
+      const stats = rankingStats(s);
+      return s.county === "高雄市" && stats && stats.totalLikes >= 1900 &&
+        Date.parse(stats.lastMentionedAt) >= Date.parse(data.updatedAt) - 7 * 86400000;
+    }).length;
+    assert.equal(await p.locator(".shop-card").count(), expectedRecent);
     await p.click("#reset");
     await p.selectOption("#county", "台南市");
     await p.click("#town-toggle");
