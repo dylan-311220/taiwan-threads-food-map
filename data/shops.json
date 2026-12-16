@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T15:43:07.000Z",
+  "updatedAt": "2026-12-16T17:32:38.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -14124,6 +14124,122 @@
           ],
           "lastMentionedAt": "2026-12-16T14:07:22.000Z",
           "likes": 9
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "八里區",
+      "id": "shop-25a7754fe7e030ba",
+      "name": "桃樂絲柚香農場",
+      "lat": 25.135759571984437,
+      "lng": 121.41257770580606,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T17:32:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@gillian_foodie/post/DhBJdr5E69X",
+          "author": "@gillian_foodie",
+          "summary": "桃樂絲柚香農場 新北市八里區荖阡坑路34之5號 景觀木屋餐廳，柚香烤全雞、柚香腿庫、酸菜白肉鍋 #八里美食（新北市八里區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T17:32:38.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "安平區",
+      "id": "shop-4a00232727ab45bc",
+      "name": "時實全酸種麵包店",
+      "lat": 22.988323468375675,
+      "lng": 120.16168121156633,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T17:05:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lalalapupu/post/DhBGYI0k3BD",
+          "author": "@lalalapupu",
+          "summary": "安平的時實全酸種麵包店 蘋果口味（台南市安平區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T17:05:40.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-1ab93fc9351e4cbe",
+      "name": "阿叔燒肉",
+      "lat": 24.835750708781568,
+      "lng": 120.99235415197987,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-16T16:25:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ashu.bbq.zhubei/post/DhBBvY_ExCa",
+          "author": "@ashu.bbq.zhubei",
+          "summary": "阿叔燒肉竹北店 冬季全新菜單 燒肉 火鍋（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T16:25:09.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-533b10103af085a3",
+      "name": "游記扣仔嗲",
+      "lat": 23.977815867856872,
+      "lng": 120.95950921568627,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-16T15:40:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@taiwan_jimyen/post/DhA8mCJk9NB",
+          "author": "@taiwan_jimyen",
+          "summary": "埔里美食「游記扣仔嗲」炸物，現點現炸\n#埔里美食（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T15:40:55.000Z",
+          "likes": 2
         }
       ],
       "note": ""
