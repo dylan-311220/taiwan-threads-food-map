@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T04:00:05.000Z",
+  "updatedAt": "2026-12-16T06:00:14.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -13727,6 +13727,151 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-15T03:02:35.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "永和區",
+      "id": "shop-af0abcdf5a4ff308",
+      "name": "柳狀元螺螄粉特色鍋物",
+      "lat": 25.00951629739834,
+      "lng": 121.5184145227741,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T03:53:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@harris989898/post/Dg_rqpXkoyv",
+          "author": "@harris989898",
+          "summary": "尋找最強特色火鍋\n螺獅粉火鍋滿特別的😆\n現在點兩鍋即可多送一小鍋\n中午商業午餐還多送一盤肉\n\n招牌螺獅粉口味也很不錯\n內用還有飲料冰淇淋喝到飽\n\n柳狀元螺螄粉特色鍋物 （永和民生店）\n新北市永和區民生里民生路15號\n1130-2200\n（一到五1500-1630休息）\n#火鍋 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T03:53:03.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "南屯區",
+      "id": "shop-a96bc4d2c4525551",
+      "name": "酉李輕食・手撕雞",
+      "lat": 24.142712593270772,
+      "lng": 120.619741887541,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T03:52:26.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yoli.taichung/post/Dg_rmVWmFzs",
+          "author": "@yoli.taichung",
+          "summary": "來了來了！🙋‍♀️\n我是台中南屯的「酉李 輕食・手撕雞」\n主打手作輕食餐盒，\n目前客人回購率最高是手撕雞🐔系列！\n\n嚴選台灣土雞手工細撕，保留鮮嫩多汁肉質與焦香金黃雞皮，讓溫潤雞油香氣拌進粒粒分明台灣香米，搭配季節時蔬，最純粹、最耐吃的日常好味道！\n\n不吃雞也沒關係，🐷豚肉",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T03:52:26.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "台東市",
+      "id": "shop-77f122109181c566",
+      "name": "過癮便當",
+      "lat": 22.75145969787137,
+      "lng": 121.10797141069658,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-16T03:50:12.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@goldyinvagetable/post/Dg_mw7aoyz3",
+          "author": "@goldyinvagetable",
+          "summary": "今天吃什麼？就吃過癮便當！現做美味、經典家常便當，取餐地址：台東市新生路443號（台東縣台東市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T03:50:12.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-991de5c313cb433b",
+      "name": "劉妹鍋燒意麵",
+      "lat": 25.00118675516899,
+      "lng": 121.3024426428626,
+      "locationPrecision": "township",
+      "categories": [
+        "意麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-16T03:43:10.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aupkq0204520/post/Dg_qigpE2Ip",
+          "author": "@aupkq0204520",
+          "summary": "桃園的朋友們～\n午餐跟晚餐不要再隨便打發自己了啦！\n\n最近天氣開始變涼了\n\n每天都在煩惱中午，要吃什麼？\n\n天氣不管如何變化，都想為你煮\n一碗熱騰騰的鍋燒意麵。\n\n湯頭每天新鮮現熬，暖心又暖胃\n美味吃得到！\n\n不是要說自己多厲害，但吃飽吃好這件事，\n我們可是很認真的\n\n在桃園國際",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T03:43:10.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "前金區",
+      "id": "shop-bc7e9ce44ada08af",
+      "name": "小南碗粿",
+      "lat": 22.62875416189822,
+      "lng": 120.29529004348821,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T03:37:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@heartfelt.realty/post/Dg_p0-Sjen4",
+          "author": "@heartfelt.realty",
+          "summary": "【高雄500碗企劃｜第 30 碗：前金區老饕激推的古早味「小南碗粿」🍜\n\n還沒到中午就排隊！前金區老饕激推的古早味「小南碗粿」🔥\n\n一坐下直接點滿整桌經典：\n✨ 碗粿｜米香濃郁、口感綿密滑嫩，包著紮實肉塊跟蛋黃，淋醬超對味\n✨ 肉粽｜軟糯糯米＋香菇肉塊，必加蒜泥跟辣椒醬，香氣",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T03:37:53.000Z",
+          "likes": 0
         }
       ],
       "note": ""
