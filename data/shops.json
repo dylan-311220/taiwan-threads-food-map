@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:32:38.000Z",
+  "updatedAt": "2026-12-16T19:29:56.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -14240,6 +14240,190 @@
           ],
           "lastMentionedAt": "2026-12-16T15:40:55.000Z",
           "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "北區",
+      "id": "shop-b6fad37ae7027ba3",
+      "name": "蝦拼食堂",
+      "lat": 23.011583341725792,
+      "lng": 120.2082226504921,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T19:29:56.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@xiapin.2026/post/DhBW4wtmIPb",
+          "author": "@xiapin.2026",
+          "summary": "嗨👋你好\n台南北區公園北路108號\n蝦拼食堂晚餐宵夜美食😊（台南市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T19:29:56.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@xiapin.2026/post/DhBW0gXGA06",
+          "author": "@xiapin.2026",
+          "summary": "嗨👋你好\n台南北區公園北路108號\n蝦拼食堂晚餐宵夜美食😊（台南市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T19:29:21.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "中山區",
+      "id": "shop-9264faa5691e72fd",
+      "name": "不二家拉麵",
+      "lat": 25.06922434195468,
+      "lng": 121.53795425879301,
+      "locationPrecision": "township",
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T19:23:02.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eatfoodgod/post/DhBWGTHjQbQ",
+          "author": "@eatfoodgod",
+          "summary": "79. 翔料亭 📍天祥路61巷10號1樓 \n80. 鮨嘉仁 📍吉林路28號 \n81. 月夜岩 📍雙城街25巷9號1樓\n82. うなぎ四代目菊かわ 台北中山店 📍南京東路二段63號1樓 \n83. 一郎日本料理 📍民族東路336號5樓 \n84. 天婦羅 杉村 📍樂群二路1",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T19:23:02.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "左營區",
+      "id": "shop-cdb0b16bffa23eb6",
+      "name": "紅運泰國蝦",
+      "lat": 22.68714435339895,
+      "lng": 120.29337134660868,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-16T19:01:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kzcurry/post/DhBTo0KD9H-",
+          "author": "@kzcurry",
+          "summary": "推薦高雄好吃的泰國蝦料理\n營業到深夜2點 還可以外送到家\n\n唯一全紅頭蝦專賣店 \n里港無毒環境新鮮運送\n\n胡椒蝦 檸檬蝦 金沙蝦 鹽烤吳郭魚 胡椒蒜味蟹腳 烤鮮珂 酒蒸蛤蜊\n松阪豬 蔥蒜鮮珂 胡椒鳳螺 烤中卷 雞翅 烤節瓜\n\n各式深夜美食應有盡有 \n一通電話外送到家\n更可以內用小",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T19:01:53.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-36b58d9a005d0ae6",
+      "name": "豆戀迷",
+      "lat": 24.836515918211642,
+      "lng": 120.9944819768063,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T18:51:20.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@liu._.1106_/post/DhBSeCeGHBO",
+          "author": "@liu._.1106_",
+          "summary": "豆戀迷 Do Re Mi 新竹縣竹北市福德里三民路461號 冬季限定甜湯 紅豆湯圓 豆花（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T18:51:20.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "太麻里鄉",
+      "id": "shop-238acc8e92c70ada",
+      "name": "溫心咖啡",
+      "lat": 22.588891786068512,
+      "lng": 120.9820433775845,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-16T18:32:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chiayen.w/post/DhBQQzPn97i",
+          "author": "@chiayen.w",
+          "summary": "溫心咖啡 台東金崙 洛神花炒飯 牛肉麵 好吃（台東縣太麻里鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T18:32:03.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-9a360f06e8aaefbf",
+      "name": "戶賀茶屋",
+      "lat": 25.012426769665066,
+      "lng": 121.45461080338751,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-16T17:57:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@wter_wter/post/DhBMQ7GkRmo",
+          "author": "@wter_wter",
+          "summary": "誰說手搖飲只能用傳統杯裝？✨\n\n在戶賀茶屋，我們不只講究茶的風味，更在乎每一杯飲品帶給你的感受。\n\n從現泡茶香、濃郁奶韻，到層次分明的視覺享受，搭配獨具特色的透明易開罐包裝，讓好喝也能成為一種時尚。\n\n拉開瓶蓋的那一刻，開啟屬於自己的療癒時光。\n\n🧋 好茶現泡，風味十足\n✨ 高",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T17:57:09.000Z",
+          "likes": 0
         }
       ],
       "note": ""
