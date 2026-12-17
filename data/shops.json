@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T19:29:56.000Z",
+  "updatedAt": "2026-12-17T09:56:36.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -2174,10 +2174,10 @@
       "categories": [
         "麵食"
       ],
-      "mentions": 53,
-      "postCount": 1,
+      "mentions": 54,
+      "postCount": 2,
       "totalLikes": 12405,
-      "lastMentionedAt": "2026-04-13T00:00:00Z",
+      "lastMentionedAt": "2026-12-16T23:45:02.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@li.sijing13491/post/DXD-nPPkxH6",
@@ -2187,6 +2187,16 @@
           "estimatedThrough": "2026-12-11T22:52:08Z",
           "unverified": 53,
           "likes": 12405
+        },
+        {
+          "url": "https://www.threads.com/@wenyuhhu/post/DhB0FQHBVBV",
+          "author": "@wenyuhhu",
+          "summary": "板橋北門街旁的老曹餛飩，從小吃到大，有媽媽的味道。（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T23:45:02.000Z",
+          "likes": 0
         }
       ],
       "note": "座標為板橋區中心附近，整合時建議再校準；留言讚數 270（板橋神級美食徵集串）",
@@ -4090,10 +4100,10 @@
       "categories": [
         "米糕"
       ],
-      "mentions": 2,
-      "postCount": 1,
-      "totalLikes": 1937,
-      "lastMentionedAt": "2026-11-11T00:00:00+08:00",
+      "mentions": 3,
+      "postCount": 2,
+      "totalLikes": 1961,
+      "lastMentionedAt": "2026-12-17T03:27:50.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@zeke_6973/post/DfmO8l9E_Bx",
@@ -4104,6 +4114,16 @@
           "estimatedThrough": "2026-12-11T22:52:08Z",
           "unverified": 2,
           "likes": 1937
+        },
+        {
+          "url": "https://www.threads.com/@green_houseee7777/post/DhCLeJAE_52",
+          "author": "@green_houseee7777",
+          "summary": "無名米糕 老曾羊肉也不錯",
+          "mentionIds": [
+            "reply:17945254455400392"
+          ],
+          "lastMentionedAt": "2026-12-17T03:27:50.000Z",
+          "likes": 24
         }
       ],
       "note": "台南獨旅第二天吃的在地小吃。炮店米糕（台南市中西區中山路8巷5號）。",
@@ -13984,10 +14004,10 @@
       "categories": [
         "餐酒館"
       ],
-      "mentions": 2,
-      "postCount": 2,
+      "mentions": 3,
+      "postCount": 3,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-16T15:15:41.000Z",
+      "lastMentionedAt": "2026-12-16T17:50:01.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@rm_restaurant_bar_/post/DhA5ymGkUVG",
@@ -14007,6 +14027,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-16T15:14:24.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@rm_restaurant_bar_/post/DhBLc_REns9",
+          "author": "@rm_restaurant_bar_",
+          "summary": "小小自薦一下 🙋‍♂️\n我們是竹北的 RM餐酒館！\n主打宇宙科技風的餐酒館\n店內還有100吋大電視\n有快炒、套餐、燉湯、調酒、調飲\n我們門口有超大手工月球打卡牆、科技感深淵鏡打卡牆\n我們店內消費不限時間\n還有半開放式的沈浸式星空頂包廂可以選擇\n歡迎商務聚餐 慶生派對 團建包場 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T17:50:01.000Z",
           "likes": 0
         }
       ],
@@ -14424,6 +14454,472 @@
           ],
           "lastMentionedAt": "2026-12-16T17:57:09.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "大社區",
+      "id": "shop-3c4ab2c8064bead2",
+      "name": "萊吉多炸雞",
+      "lat": 22.738058554207672,
+      "lng": 120.37217862439917,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-17T09:36:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@wuhomelin/post/DhC3y8Ujjwc",
+          "author": "@wuhomelin",
+          "summary": "🎉 萊吉多炸雞－大社店 盛大開幕 🎉\n\n大社的朋友們準備好了嗎？\n金黃酥脆、香氣四溢的炸雞來啦！🔥\n\n📣 12/18－12/28 試營運優惠\n消費滿100元，即送雞翅或熱狗一支！\n\n📣 12/29 開幕限定優惠\n雞翅買一送一！\n（每人限購三組）\n\n好康不藏私，美味一起分",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T09:36:46.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "新豐鄉",
+      "id": "shop-cdfe1eb929ffc051",
+      "name": "曾鄉炒飯",
+      "lat": 24.909602684824904,
+      "lng": 120.99208008545051,
+      "locationPrecision": "township",
+      "categories": [
+        "炒飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T09:30:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@asoere821221/post/DhC3DmNksd9",
+          "author": "@asoere821221",
+          "summary": "🍽️【新豐美食推薦｜曾鄉炒飯・家常好味，餐餐都滿足！】\n\n簡單又美味的台式家常料理，讓午餐、晚餐更加豐盛。\n\n🥬 炒時蔬｜清脆爽口\n翠綠時蔬搭配蒜香拌炒，口感清脆鮮甜，搭配炒飯享用更對味！\n\n🥢 各式滷味｜經典台式好滋味\n豆干、豆皮、海帶、米血等多樣滷味，搭配蔥花及醬料，每",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T09:30:16.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "豐原區",
+      "id": "shop-58f9dc36158a00ed",
+      "name": "神攻沙威瑪",
+      "lat": 24.249012883192187,
+      "lng": 120.74007148470282,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-17T07:28:26.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yu.shan0326/post/DhCpFJLk6QA",
+          "author": "@yu.shan0326",
+          "summary": "來豐原廟東不可能沒吃過這間神攻沙威瑪吧？\n老闆真的太會～每個客人吃過都說回不去了😋\n活動說明：只要按讚此影片和粉絲專頁+分享\n即可享有\n任買一種口味，直接給你免費升級培煎胡麻醬🥰\n活動只到2026/12/31日止\n#神攻沙威瑪台中廟東店 \n地址:台中市豐原區復興路51號\n訂購",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T07:28:26.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "溪湖鎮",
+      "id": "shop-3e2fbac74eae9589",
+      "name": "双十八木",
+      "lat": 23.949990358587012,
+      "lng": 120.48478727092393,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T07:04:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@double18tea.xihu/post/DhCmUXOo3mD",
+          "author": "@double18tea.xihu",
+          "summary": "📢【飲料外送＋買一送一🔥】\n\n上班想喝飲料，下雨天不想出門，不用跑出去買！\n双十八木溪湖門市幫你送到！🛵\n\n🍂 歲末狂歡第二波・限時買一送一！\n📅 活動期間：12/11～12/20\n🥤 珍珠復刻紅茶 $40  買一送一\n🥤 珍珠復刻紅茶拿鐵 $70 買一送一\n\n手炒",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T07:04:01.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-59530f57d1254b02",
+      "name": "in雞G",
+      "lat": 24.08306249637598,
+      "lng": 120.42330945525292,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-17T05:51:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ingg0829/post/DhCd_3gnzln",
+          "author": "@ingg0829",
+          "summary": "🎅🎄 in雞G～in雞G～經過我的胃～～～ 🤣🎶\n\n叮叮噹～叮叮噹～聖誕優惠來啦！！！🎉🎉🎉\n\n聖誕節不只要有禮物，還要有炸物陪伴才完整呀！🍗❤️\n\n🎁 in雞G 聖誕限定優惠！\n\n🛍️ 消費滿 $250\n🎉 即贈「蛋餅皮 or 薯條」2 選 1！\n\n想吃酥",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T05:51:21.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-fdd06df2100f7e59",
+      "name": "彭師傅甜點店",
+      "lat": 24.841960291447318,
+      "lng": 120.99361636301214,
+      "locationPrecision": "township",
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T05:27:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@thexuanclub/post/DhCbTvxn3yw",
+          "author": "@thexuanclub",
+          "summary": "#豪手藝刈包爌肉飯 #彭師傅手工蛋糕 #胖町炭燒吐司 #仁義市場 #竹北市仁義公有零售市場 #竹北美食 #市場美食 #隱藏版美食 #大豬獸肉攤 #彭師傅甜點店（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T05:27:48.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "南港區",
+      "id": "shop-424ceb7fd0a3823a",
+      "name": "森寓咖啡",
+      "lat": 25.034372832837413,
+      "lng": 121.61267944457161,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-17T03:32:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@foodiefoodiego/post/DhCOJOZAYmU",
+          "author": "@foodiefoodiego",
+          "summary": "南港展覽館旁邊\n居然有一間超抹的咖啡廳！！！！🍵\n\n裝潢也是水嘎 沒有在合理\n還有貓咪窩在椅子上睡覺🥹\n而且未滿客就不限時！想待多久待多久\n\n抹茶巴斯克上面是一層生巧克力\n搭配起來非常濃郁好吃😭\n\n但是我更推抹茶咖啡髒髒\n濃縮咖啡混抹茶鮮奶油\n抹茶味居然完全沒有被蓋掉\n喝起",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T03:32:48.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北屯區",
+      "id": "shop-e983df7b542b047d",
+      "name": "双口食堂",
+      "lat": 24.18699518348974,
+      "lng": 120.73875088731214,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T03:31:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mrlu561222/post/DhCN_aejqY6",
+          "author": "@mrlu561222",
+          "summary": "🎄歡慶聖誕・迎接新年🎉\n双口食堂來店消費滿300元，打八折！\n魯肉飯、套餐、小吃飲料通通算，揪同事朋友一起吃最划算。\n（不與其他優惠合併使用）\n營業時間：週一至週五 11:00–13:00、16:00–20:00，週六日休息\n台中市北屯區東山路一段143之5號，0930-08",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T03:31:27.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@mrlu561222/post/DhCN4SRk9yh",
+          "author": "@mrlu561222",
+          "summary": "🎄歡慶聖誕・迎接新年🎉\n双口食堂來店消費滿300元，打八折！\n魯肉飯、套餐、小吃飲料通通算，揪同事朋友一起吃最划算。\n（不與其他優惠合併使用）\n營業時間：週一至週五 11:00–13:00、16:00–20:00，週六日休息\n台中市北屯區東山路一段143之5號，0930-08",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T03:30:43.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-585823423ac9292e",
+      "name": "小食姬 竹北餐廳",
+      "lat": 24.83743568627451,
+      "lng": 120.99157409552149,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T03:26:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@twfoodgirl/post/DhCNakeDCUE",
+          "author": "@twfoodgirl",
+          "summary": "竹北推Firoo!!推推千層馬鈴薯~~\n竹北餐廳我有整理3間，完整食記搜尋「小食姬 竹北餐廳」就可以找到囉🙌\n想看更多竹北美食歡迎追蹤我唷～（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T03:26:38.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-21b84b385e98e0de",
+      "name": "阿尼基美式餐廳",
+      "lat": 24.977462011139085,
+      "lng": 121.2132667940795,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-17T03:05:30.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@msdj.tw/post/DhCLA3sk56e",
+          "author": "@msdj.tw",
+          "summary": "最近美食抵家新收錄了哪些中壢店家？\n\n1. 叉奔 炒飯 元智美食 內壢餐廳 中壢餐廳\n2. 香知有素\n3. Aniki 阿尼基美式餐廳 中壢店\n4. 沁月義大利麵\n5. 呂家豆花 東海龍門凍圓 龍岡店\n6. 小村莊\n7. 一品煲\n8. NONPOKE夏威夷生魚飯海華店\n9. 往往",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T03:05:30.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-cccdad257fdb6abd",
+      "name": "往往法式甜點店",
+      "lat": 24.98214010681315,
+      "lng": 121.215944493019,
+      "locationPrecision": "township",
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-17T03:05:30.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@msdj.tw/post/DhCLA3sk56e",
+          "author": "@msdj.tw",
+          "summary": "最近美食抵家新收錄了哪些中壢店家？\n\n1. 叉奔 炒飯 元智美食 內壢餐廳 中壢餐廳\n2. 香知有素\n3. Aniki 阿尼基美式餐廳 中壢店\n4. 沁月義大利麵\n5. 呂家豆花 東海龍門凍圓 龍岡店\n6. 小村莊\n7. 一品煲\n8. NONPOKE夏威夷生魚飯海華店\n9. 往往",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T03:05:30.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "五股區",
+      "id": "shop-3810b13c57d002a7",
+      "name": "流浪炒飯",
+      "lat": 25.09429298237583,
+      "lng": 121.43455632639048,
+      "locationPrecision": "township",
+      "categories": [
+        "炒飯"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-16T23:39:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@serufuemily/post/DhBzbIQjfuR",
+          "author": "@serufuemily",
+          "summary": "🔥 12/17（四）五股洲子洋美食市集開逛啦！ 🔥\n週四小週末前夕，用滿滿美食犒賞辛苦一天的自己吧！今天陣容超豐富，從香噴噴的炭火串燒、日式大阪燒，到暖心古早味通通集結在全聯旁，一路從晚餐吃到宵夜都沒問題🤤\n✨ 今日出攤美食清單 ✨\n🥢 主食小吃：嗜粄米苔目＆滷菜、彭爸ㄟ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T23:39:18.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@serufuemily/post/DhBy88QEl0M",
+          "author": "@serufuemily",
+          "summary": "🔥 12/17（四）五股洲子洋美食市集開逛啦！ 🔥\n週四小週末前夕，用滿滿美食犒賞辛苦一天的自己吧！今天陣容超豐富，從香噴噴的炭火串燒、日式大阪燒，到暖心古早味通通集結在全聯旁，一路從晚餐吃到宵夜都沒問題🤤\n✨ 今日出攤美食清單 ✨\n🥢 主食小吃：嗜粄米苔目＆滷菜、彭爸ㄟ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T23:35:10.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "五股區",
+      "id": "shop-5c5e95d163f97e28",
+      "name": "老男孩鮮奶麻糬",
+      "lat": 25.095285703822388,
+      "lng": 121.43380660486763,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-16T23:39:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@serufuemily/post/DhBzbIQjfuR",
+          "author": "@serufuemily",
+          "summary": "🔥 12/17（四）五股洲子洋美食市集開逛啦！ 🔥\n週四小週末前夕，用滿滿美食犒賞辛苦一天的自己吧！今天陣容超豐富，從香噴噴的炭火串燒、日式大阪燒，到暖心古早味通通集結在全聯旁，一路從晚餐吃到宵夜都沒問題🤤\n✨ 今日出攤美食清單 ✨\n🥢 主食小吃：嗜粄米苔目＆滷菜、彭爸ㄟ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T23:39:18.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@serufuemily/post/DhBy88QEl0M",
+          "author": "@serufuemily",
+          "summary": "🔥 12/17（四）五股洲子洋美食市集開逛啦！ 🔥\n週四小週末前夕，用滿滿美食犒賞辛苦一天的自己吧！今天陣容超豐富，從香噴噴的炭火串燒、日式大阪燒，到暖心古早味通通集結在全聯旁，一路從晚餐吃到宵夜都沒問題🤤\n✨ 今日出攤美食清單 ✨\n🥢 主食小吃：嗜粄米苔目＆滷菜、彭爸ㄟ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T23:35:10.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北屯區",
+      "id": "shop-7b56faf3ac8b0565",
+      "name": "頂好牛肉麵",
+      "lat": 24.183982518501566,
+      "lng": 120.73950199740597,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-16T23:29:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@migubah/post/DhByQPyAdZy",
+          "author": "@migubah",
+          "summary": "🍜【#台中美食】#頂好牛肉麵\n\n🗣️ 老饕朋友們～早安！Good Morning！😎\n\n👉 台中在地經營 30年老店\n❤️ 頂好牛肉麵 ❤️\n\n我們沒有華麗的裝潢，\n只有一份堅持30年的好味道！\n\n🌟 招牌必點！\n#頂頂級半筋半肉紅燒牛肉麵\n\n🐂 精選美味、用料實在！",
+          "mentionIds": [
+            "post",
+            "reply:17998340541062573"
+          ],
+          "lastMentionedAt": "2026-12-16T23:29:04.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "內湖區",
+      "id": "shop-0a00a7e08847fa53",
+      "name": "高雄五福扁食",
+      "lat": 25.08055344167239,
+      "lng": 121.59349040207522,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-16T23:01:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@khwufu/post/DhBvHnNE1L9",
+          "author": "@khwufu",
+          "summary": "您好，我們是位在台北市內湖：捷運港墘站附近的小吃麵店：\n\n高雄五福扁食 K.H.Wufu 內湖港墘店\n\n地址：台北市內湖區內湖路一段591巷11弄6號\n（捷運港墘站步行5分鐘）\n\n如果有來台北內湖，誠摯的邀請您來品嚐看看！☺️☺️☺️（台北市內湖區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-16T23:01:40.000Z",
+          "likes": 2
         }
       ],
       "note": ""
