@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T15:35:32.000Z",
+  "updatedAt": "2026-12-17T17:28:16.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -15430,7 +15430,7 @@
       ],
       "mentions": 1,
       "postCount": 1,
-      "totalLikes": 2,
+      "totalLikes": 19,
       "lastMentionedAt": "2026-12-17T14:44:29.000Z",
       "sources": [
         {
@@ -15441,7 +15441,7 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-17T14:44:29.000Z",
-          "likes": 2
+          "likes": 19
         }
       ],
       "note": ""
@@ -15500,6 +15500,179 @@
           ],
           "lastMentionedAt": "2026-12-17T14:07:39.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-64f9686a0bb10787",
+      "name": "鳴の真饌",
+      "lat": 24.999761013199052,
+      "lng": 121.2990151155871,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T17:28:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@life_13.20/post/DhDtwkYo9SN",
+          "author": "@life_13.20",
+          "summary": "冬天就是要吃熱炒！🔥🍻\n冷冷的天氣，最幸福的事情，就是找三五好友、家人一起圍在桌邊，點上一桌熱騰騰的美味熱炒，再配上冰涼啤酒，這才是冬天最棒的享受！\n不管是香氣十足的熱炒、鮮甜肥美的海鮮，還是新鮮現切的鮭魚生魚片，每一道都是滿滿誠意，讓你吃得滿足、吃得過癮！\n來到鳴の真饌，就",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T17:28:16.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-2114912d8abb0c54",
+      "name": "Garden 313",
+      "lat": 24.97744449378195,
+      "lng": 121.21517971084153,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T17:25:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bingohing/post/DhDtftrE8xG",
+          "author": "@bingohing",
+          "summary": "天冷了，今晚想喝熱湯還是吃炸雞？🔥\nGarden 313 冬季必點 TOP 4，從濃郁拉麵、酥脆炸雞到暖胃藥膳，一次滿足全家人的胃！\n🍗 人氣招牌｜韓式酥脆炸雞\n金黃外皮咬下去咔滋作響，裹滿甜辣濃郁的特調韓醬，鹹甜交織超涮嘴，追劇聚餐絕對秒殺。\n🌶️ 暖心首選｜大蒜辣雞湯\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T17:25:58.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹東鎮",
+      "id": "shop-bca8809300983718",
+      "name": "劉阿嬌菜包",
+      "lat": 24.732578648050662,
+      "lng": 121.07532575494011,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T17:15:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@riceballs_fam/post/DhDsRRDmWCM",
+          "author": "@riceballs_fam",
+          "summary": "竹東美食小旅行 🤎\n\n沒想到竟然找到比鄒記更便宜、份量還更大的菜包！\n這次吃的是劉阿嬌菜包，兩種口味都很有特色，喜歡傳統客家美食的可以收藏起來～\n\n另外還有同場加碼！\n竹東超人氣排隊早餐 阿胖豆漿，來到附近也別錯過啦！\n\n📍 劉阿嬌菜包\n新竹縣竹東鎮東寧路二段227號\n\n📍",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T17:15:18.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹東鎮",
+      "id": "shop-ceb3b072ed818568",
+      "name": "阿胖豆漿",
+      "lat": 24.733072018005647,
+      "lng": 121.07663475013352,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T17:15:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@riceballs_fam/post/DhDsRRDmWCM",
+          "author": "@riceballs_fam",
+          "summary": "竹東美食小旅行 🤎\n\n沒想到竟然找到比鄒記更便宜、份量還更大的菜包！\n這次吃的是劉阿嬌菜包，兩種口味都很有特色，喜歡傳統客家美食的可以收藏起來～\n\n另外還有同場加碼！\n竹東超人氣排隊早餐 阿胖豆漿，來到附近也別錯過啦！\n\n📍 劉阿嬌菜包\n新竹縣竹東鎮東寧路二段227號\n\n📍",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T17:15:18.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "成功鎮",
+      "id": "shop-6c79bfdccd893c82",
+      "name": "浩羊天下羊肉爐",
+      "lat": 23.125886094453346,
+      "lng": 121.35584623483635,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-17T17:10:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@gao9985/post/DhDrqznE2eT",
+          "author": "@gao9985",
+          "summary": "第一次吃牛五花、豬五花，吃到想叫媽媽！🤣\n\n整條牛五花、整條豬五花，肉質漂亮到不行！\n韓式泡菜更是好吃到停不下來🤤\n\n韓式烤肉＋火鍋吃到飽\n八種湯頭任選！\n啤酒一人80元暢飲！\n\n怎麼會有這種神仙店家啦！🍻\n\n我還突然羨慕起牛來了……\n四個胃真的太幸福！🐮🤣\n\n和坤哥兩",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T17:10:27.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-2e573d10d9d591ef",
+      "name": "雞白關東煮",
+      "lat": 24.081887124437323,
+      "lng": 120.42455970321203,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-17T16:39:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ruru5.2.0/post/DhDoMRTkp7u",
+          "author": "@ruru5.2.0",
+          "summary": "🌿 新品上市！香菜控集合啦！ 🌿\n\n喜歡香菜的朋友，這次真的不能錯過！\n\n🔥 維力「香菜牛肉風味麵」正式登場！\n\n💚 香菜實物添加\n🍜 濃郁牛肉風味\n🌿 香菜香氣十足\n😋 香菜控必嚐的新滋味！\n\n不管你是香菜鐵粉，還是想嚐鮮的朋友，都來試試看！\n\n📍 雞白關東煮 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T16:39:37.000Z",
+          "likes": 1
         }
       ],
       "note": ""
