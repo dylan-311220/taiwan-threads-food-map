@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T13:37:01.000Z",
+  "updatedAt": "2026-12-17T15:35:32.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -15326,6 +15326,180 @@
           ],
           "lastMentionedAt": "2026-12-17T13:22:05.000Z",
           "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "大安區",
+      "id": "shop-402473aaa9675d53",
+      "name": "湯神頂級和牛牛肉麵",
+      "lat": 25.025133871976806,
+      "lng": 121.54309273746853,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T15:35:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@taipeithompson/post/DhDg25zGDeV",
+          "author": "@taipeithompson",
+          "summary": "🌏 如果這面牆會說話，它一定會說好多國語言。\n\n🇭🇰 香港的朋友，說要推薦給更多朋友。\n🇨🇦 多倫多的朋友，留下了一個可愛的笑臉。\n🇨🇦 溫哥華的朋友，說回國後會想念我們的湯頭。\n\n旅客帶走了台灣的美味，\n卻把滿滿的感動留在了湯神的牆上。❤️\n\n一碗牛肉麵，讓我們遇",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T15:35:32.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-9c619d68a4077d4f",
+      "name": "饗點鍋",
+      "lat": 25.00127605096513,
+      "lng": 121.30046414282445,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T15:21:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@joyhotpot_ty/post/DhDfPsGoMY6",
+          "author": "@joyhotpot_ty",
+          "summary": "🥘 \n平日商業午餐只要 $298，就能吃火鍋！\n\n 饗點鍋-桃園莊敬店\n平日商業午餐含一份肉只要 298 元\n其他時段 388 元起\n\n自助吧吃到飽，還有麵類、滷肉飯、燒賣、包子、甜點、布丁、蛋糕、水果、冰淇淋、冰棒、飲料，通通吃到飽 😋\n\n‼️冬季限定‼️\n麻油雞酒 🐔 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T15:21:27.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "瑞芳區",
+      "id": "shop-d877357234f90717",
+      "name": "山頂豆花",
+      "lat": 25.10092905088884,
+      "lng": 121.82155141756313,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T14:53:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tw_khh.ooxx/post/DhDb_2HGFb3",
+          "author": "@tw_khh.ooxx",
+          "summary": "【攝影】：FUJIFILM XT30III + XC13-33mm 【餐廳】：新北市｜瑞芳區｜山頂豆花｜ 【餐點】：招牌山頂豆花A（白珍珠＋仙草凍＋芋圓＋地瓜圓） 【說說】：金瓜石熱門冰品飲料店，是許多爬茶壺山或是逛黃金博物館的人都會來的店，炎炎夏日來一碗真的透心涼。 ．旅遊 t",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T14:53:04.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-3f96c6ee93628001",
+      "name": "王記蚵仔煎",
+      "lat": 23.977278704509043,
+      "lng": 120.96450956664378,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-17T14:44:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@taiwan_jimyen/post/DhDa6gvk9rI",
+          "author": "@taiwan_jimyen",
+          "summary": "南投埔里美食「王記蚵仔煎」\n#埔里美食 #蚵仔煎（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T14:44:29.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-0cfaa58750799785",
+      "name": "印度蘭異國料理",
+      "lat": 25.008564833295186,
+      "lng": 121.4587262073701,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-17T14:09:56.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@94.foodie/post/DhDXDeNDqj_",
+          "author": "@94.foodie",
+          "summary": "江子翠站旁的印度蘭異國料理，果然是附近上班族的愛店🍛\n\n這次點商業午餐印度牛肉 $350，選不辣，搭配原味烤餅和印度原味優酪乳。\n不辣的咖哩醬濃郁超下飯，牛肉軟嫩，約六七顆；烤餅沾咖哩醬真的超級好吃，五片完全不夠配，應該再加一碗飯才滿足。\n\n印度優酪乳跟平常喝的不太一樣，濃稠又",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T14:09:56.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "新興區",
+      "id": "shop-1cd46ea379be810b",
+      "name": "滿味香土魠魚焿",
+      "lat": 22.627248281071182,
+      "lng": 120.30623526894026,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T14:07:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mws.foof/post/DhDWx3nk2bg",
+          "author": "@mws.foof",
+          "summary": "滿味香豪華三拼便當 45 現炸香酥排骨、每日現烤燒肉、古早味滷肉。滿味香土魠魚焿（六合分店）高雄市新興區六合一路39號。#高雄美食 #土魠魚焿 #六合夜市美食 #高雄小吃（高雄市新興區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T14:07:39.000Z",
+          "likes": 0
         }
       ],
       "note": ""
