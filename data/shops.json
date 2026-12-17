@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T19:39:41.000Z",
+  "updatedAt": "2026-12-17T21:36:57.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -15877,6 +15877,64 @@
           ],
           "lastMentionedAt": "2026-12-17T17:53:37.000Z",
           "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-975a7aa7be3be64c",
+      "name": "隱覓鐵板燒",
+      "lat": 24.980678582436866,
+      "lng": 121.21456382619974,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T21:34:49.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sara_sara46/post/DhEJ-UBE8U2",
+          "author": "@sara_sara46",
+          "summary": "A little dinner date 🤎\n\n最近的小確幸就是吃好吃的 🤍\n\n這次來吃隱覓鐵板燒，\n每一道料理都很有驚喜，\n擺盤也精緻得讓人忍不住一直拍照📷\n\n一頓飯的時間，\n好好享受料理，也好好享受生活。\n\n喜歡這種簡單又美好的日常，\n偶爾放慢腳步，好好吃頓飯，就是生活",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T21:34:49.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-27086014a0af9b66",
+      "name": "呷尚寶旺來店",
+      "lat": 24.073007277027543,
+      "lng": 120.568527176318,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T21:00:28.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@p10705/post/DhEGCv5Ci26",
+          "author": "@p10705",
+          "summary": "早安呀～終於來到星期五啦！☀️\n\n一早的鐵板上，煎餃滋滋作響，\n一顆顆慢慢煎至金黃酥脆，\n光是聞到香氣，就讓人忍不住想吃上一口。😋\n\n忙碌了一整個禮拜，\n今天也別忘了好好犒賞自己。\n\n來份熱騰騰的煎餃，再搭配一杯喜歡的飲品，為今天補充滿滿的元氣！\n\n再努力一天，就能迎接週末囉！",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T21:00:28.000Z",
+          "likes": 0
         }
       ],
       "note": ""
