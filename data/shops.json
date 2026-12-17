@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T09:56:36.000Z",
+  "updatedAt": "2026-12-17T11:42:30.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -14920,6 +14920,209 @@
           ],
           "lastMentionedAt": "2026-12-16T23:01:40.000Z",
           "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "中正區",
+      "id": "shop-6b946b0e4f11d085",
+      "name": "龍門客棧餃子館",
+      "lat": 25.031911634241244,
+      "lng": 121.5192673212787,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T11:36:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@whisky4pro/post/DhDFiGQmA_U",
+          "author": "@whisky4pro",
+          "summary": "台北 中正 龍門客棧餃子館\n\n可以說從我爸在台北讀大學時就在吃，\n一路到我現在每回台灣必光顧的寶地。\n但老店可不是光靠情懷，\n食物更是扎扎實實的美味。\n\n四個人，在龍門怎麼點菜？\n先一起排隊，快排到時其他人會先被叫進去佔位子，\n留一個人在點菜口看著被飛速狂剁的滷味冒冷汗。\n\n不要",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T11:36:46.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-5e3ebcdba01add69",
+      "name": "姚穆豆漿大王",
+      "lat": 25.010786974135957,
+      "lng": 121.45936409552148,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T11:33:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shan_800615/post/DhC7WQvk649",
+          "author": "@shan_800615",
+          "summary": "開幕半年多了，謝謝互助街的大家～\n不管你是常來的街坊，還是第一次走進來，\n都很高興見到你 😊\n\n我們是全新的老闆、全新的團隊。\n燒餅是早上由早餐師傅現場打、現場做，\n晚上呢？晚上當然也是現打現做～！\n\n蛋餅現點現煎，飯糰現點現包，\n有時要請你稍等一下，\n剛起鍋那一口，熱熱的，值",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T11:33:38.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-094b3750b26ad582",
+      "name": "大閘蟹碳烤活海鮮樓",
+      "lat": 24.976794108491646,
+      "lng": 121.2127224742504,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T11:30:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@dazhaxie1995_/post/DhDExWyAvi-",
+          "author": "@dazhaxie1995_",
+          "summary": "中壢的朋友們～尾牙聚餐訂起來啦！❤️\n\n辛苦了一整年，當然要好好犒賞自己！\n\n熱炒、海鮮鍋、活海鮮、豐盛合菜通通有🤤\n\n🦀 今年大閘蟹已完售，目前有沙公、沙母、麵包蟹、波士頓龍蝦供應！\n\n秋冬限定 現宰羊肉爐、薑母鴨、麻油雞🔥\n\n公司尾牙、朋友聚餐、家庭聚餐，店內備有包廂！",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T11:30:07.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-a73ef16dd8b34e63",
+      "name": "金蓉越南美食",
+      "lat": 23.980113098344397,
+      "lng": 120.96567158693827,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T11:26:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aidu_lo/post/DhDEZ_AkydV",
+          "author": "@aidu_lo",
+          "summary": "有機會到埔里可以吃「金蓉越南美食」，不管台灣人越南人，還是印尼菲律賓人我都遇過（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T11:26:55.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-200a8c2aa0f7bfe3",
+      "name": "永川牛肉麵",
+      "lat": 24.977416081483177,
+      "lng": 121.21504266956588,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T11:22:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ken14913399/post/DhDD2hqETzZ",
+          "author": "@ken14913399",
+          "summary": "特地來吃牛肉麵，結果被牛肉乾吸引了！🤣 今天來到中壢的「永川牛肉麵」，出餐速度真的快得驚人，整個廚房就像一條高效率的生產線！  牛肉麵吃起來還不錯，份量也很有誠意，內用還提供免費加湯、加麵一次。  不過光是原本那碗就吃飽了，完全沒有再加麵的戰鬥力！😂 吃完總覺得少了一味，想了",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T11:22:05.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-9403f7f175645d1b",
+      "name": "大碗公當歸羊肉",
+      "lat": 25.012257257190814,
+      "lng": 121.46097975127795,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-17T11:11:15.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@oak_llrr/post/DhDCnI_EQMy",
+          "author": "@oak_llrr",
+          "summary": "板橋美食🤤-大碗公當歸羊肉-\n\n🧸推薦一家有入選米其林必比登的美食,店家有劃分外帶/內用單傍晚7點多過去的時侯已經小排隊外帶和內用單2邊都已經2百多號\n\n當天本來要點^帶皮羊肉湯^結果賣完了🥺 \n但改點的羊小排也很好吃餒！！（肉質軟爛入口即化\n滷肉飯的部分也很入味是我喜歡的",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T11:11:15.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-eedc676902ef36d7",
+      "name": "蔬一十五",
+      "lat": 25.014741410696576,
+      "lng": 121.4570276646067,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T11:02:02.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@su15vege/post/DhDBjpVGMXK",
+          "author": "@su15vege",
+          "summary": "蔬一十五 蔬食烤串、炸物與主食，也供應日本啤酒、Highball。營業時間週三至週日 17:30–21:30。新北市板橋區長江路二段217巷2弄2號（溪頭公園旁）#蔬一十五 #板橋美食 #板橋蔬食（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T11:02:02.000Z",
+          "likes": 0
         }
       ],
       "note": ""
