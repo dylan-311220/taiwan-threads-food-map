@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T21:36:57.000Z",
+  "updatedAt": "2026-12-18T11:39:43.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -6554,10 +6554,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-12T03:33:16.000Z",
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T09:24:20.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@shi_binghong/post/Dg1WOd0D1zk",
@@ -6568,6 +6568,16 @@
           ],
           "lastMentionedAt": "2026-12-12T03:33:16.000Z",
           "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@shi_binghong/post/DhFbLA9mF10",
+          "author": "@shi_binghong",
+          "summary": "鮨跡日本料理 （新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T09:24:20.000Z",
+          "likes": 1
         }
       ],
       "note": ""
@@ -15254,10 +15264,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 2,
-      "lastMentionedAt": "2026-12-17T13:19:28.000Z",
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-18T07:38:37.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@grain.home/post/DhDRSNQIzfd",
@@ -15268,6 +15278,16 @@
           ],
           "lastMentionedAt": "2026-12-17T13:19:28.000Z",
           "likes": 2
+        },
+        {
+          "url": "https://www.threads.com/@grain.home/post/DhFPEufpERS",
+          "author": "@grain.home",
+          "summary": "禾境 （彰化縣溪湖鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T07:38:37.000Z",
+          "likes": 1
         }
       ],
       "note": ""
@@ -15935,6 +15955,434 @@
           ],
           "lastMentionedAt": "2026-12-17T21:00:28.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "豐原區",
+      "id": "shop-bfa33b142b0aac0b",
+      "name": "永芳亭",
+      "lat": 24.25182014648661,
+      "lng": 120.73566544213016,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-18T09:00:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chonni0092/post/DhFYaTrD9fJ",
+          "author": "@chonni0092",
+          "summary": "永芳亭 （台中市豐原區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T09:00:13.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "暖暖區",
+      "id": "shop-945c263a0051eaeb",
+      "name": "山越冰室",
+      "lat": 25.081566763561455,
+      "lng": 121.74229527351797,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T07:38:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yueyi20260228/post/DhFPGzpDODy",
+          "author": "@yueyi20260228",
+          "summary": "山越冰室 （基隆市暖暖區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T07:38:55.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-f2c0f00e01678e7e",
+      "name": "鉑金炸雞",
+      "lat": 24.983177796597236,
+      "lng": 121.21777409552148,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T07:11:43.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yi_suan/post/DhFL_pGEwJQ",
+          "author": "@yi_suan",
+          "summary": "鉑金炸雞 （桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T07:11:43.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-a3f16b6cc9a8197b",
+      "name": "特好喝",
+      "lat": 23.95759284122988,
+      "lng": 120.5925473617151,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 20,
+      "lastMentionedAt": "2026-12-18T06:35:17.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ucc_motogp/post/DhFH0UVmeSU",
+          "author": "@ucc_motogp",
+          "summary": "特好喝 （彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T06:35:17.000Z",
+          "likes": 20
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "三重區",
+      "id": "shop-37e5299997bd7670",
+      "name": "茶騷有味香港茶餐廳",
+      "lat": 25.061128389410236,
+      "lng": 121.48479745326925,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T04:52:50.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chuanxi_owen/post/DhE8GNagV_Y",
+          "author": "@chuanxi_owen",
+          "summary": "#大叔的美食地圖 #港式飲茶❤️ #新北三重美食 #茶騷有味 \n\n三重人激推的港式茶餐廳，一秒穿越到香港街頭！🇭🇰✨\n這次來踩點位於三重重新路四段的「茶騷有味香港茶餐廳」，聽說前身是 1995 年就在地的泡沫紅茶老店，轉型後變成超有氛圍的港式茶餐廳，一走進來真的有種置身香港冰",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T04:52:50.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "南區",
+      "id": "shop-0a00678c8aeb6ab4",
+      "name": "木木彡食舖",
+      "lat": 22.952523441672387,
+      "lng": 120.18926140306706,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T03:34:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hui.mei118/post/DhEzK38E26l",
+          "author": "@hui.mei118",
+          "summary": "木木彡食舖 （台南市南區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T03:34:48.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-1af64e4ed5860cf1",
+      "name": "麵享享",
+      "lat": 24.977277224383915,
+      "lng": 121.21335117647058,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-18T03:29:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@smallmomoco/post/DhEyh1TGST_",
+          "author": "@smallmomoco",
+          "summary": "麵享享 （桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T03:29:11.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-32aab52033f2fe81",
+      "name": "第一香",
+      "lat": 24.836405366598,
+      "lng": 120.99556271229115,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-18T03:04:56.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@j990122/post/DhEvwNPE_BZ",
+          "author": "@j990122",
+          "summary": "第一香 （新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T03:04:56.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-50ca27f29ba1f35f",
+      "name": "栄次郎",
+      "lat": 25.01041910963607,
+      "lng": 121.45529227130541,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T03:00:51.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@rongjiro/post/DhEvSSTEjL1",
+          "author": "@rongjiro",
+          "summary": "栄次郎 （新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T03:00:51.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "前鎮區",
+      "id": "shop-74a312b6872bd3f1",
+      "name": "前鎮鴨頭",
+      "lat": 22.592079333943698,
+      "lng": 120.3094716350042,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T01:32:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@s.yun320/post/DhElL0RGAiO",
+          "author": "@s.yun320",
+          "summary": "前鎮鴨頭 （高雄市前鎮區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T01:32:35.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-5ebe752bf057b67e",
+      "name": "饗吃好吃雞肉",
+      "lat": 24.999590646219577,
+      "lng": 121.29936386053254,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-17T23:39:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@andypsps/post/DhEYSSykjFu",
+          "author": "@andypsps",
+          "summary": "饗吃好吃雞肉 （桃園市桃園區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T23:39:53.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "安平區",
+      "id": "shop-bb3028d8335a81ba",
+      "name": "牛園火鍋",
+      "lat": 22.991418486305026,
+      "lng": 120.16183683833066,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T23:17:47.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@celia.ku.57/post/DhEVwdbk0C8",
+          "author": "@celia.ku.57",
+          "summary": "牛園火鍋 （台南市安平區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T23:17:47.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "id": "shop-7a9a60741f798d87",
+      "name": "拉古飯糰",
+      "lat": 23.955382437628746,
+      "lng": 121.56395743038071,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T23:15:12.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yuyan_qing/post/DhEVdnwk-Q8",
+          "author": "@yuyan_qing",
+          "summary": "【✅50元飯糰】今天週五有營業喔😋歡迎大家～\n🎉學生買飯糰送紅茶（高中國中國小）～（100瓶送完為止喔）❤️歡迎帶孩子來買飯糰🙇‍♂️🙇‍♀️\n\n—\n🛑【總匯飯糰，一顆銅板價50 元】\n裡面有【菜脯、肉鬆、滷蛋、培根、火腿、鮪魚、玉米和油條】，\n🛑【豬排飯糰，一顆銅板",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T23:15:12.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北屯區",
+      "id": "shop-a4d114127dc78314",
+      "name": "伴小食",
+      "lat": 24.18511676737621,
+      "lng": 120.73318880598154,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-17T23:02:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tomotokotoki/post/DhEUAJek4ZK",
+          "author": "@tomotokotoki",
+          "summary": "伴小食 （台中市北屯區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T23:02:27.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "中西區",
+      "id": "shop-048a8b73f4bf485c",
+      "name": "一品肉圓",
+      "lat": 22.991914116884107,
+      "lng": 120.19381312275883,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-17T22:36:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@min_87224/post/DhERBsckvwO",
+          "author": "@min_87224",
+          "summary": "一品肉圓 （台南市中西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-17T22:36:27.000Z",
+          "likes": 1
         }
       ],
       "note": ""
