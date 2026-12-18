@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:21:51.000Z",
+  "updatedAt": "2026-12-18T20:56:06.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -15971,10 +15971,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 2,
-      "postCount": 2,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-18T11:34:54.000Z",
+      "mentions": 3,
+      "postCount": 3,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-18T20:56:06.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@p10705/post/DhEGCv5Ci26",
@@ -15995,6 +15995,16 @@
           ],
           "lastMentionedAt": "2026-12-18T11:34:54.000Z",
           "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@p10705/post/DhGqTkgD-mN",
+          "author": "@p10705",
+          "summary": "早安呀～週六愉快！☀️\n\n天還沒亮，我們就開始為大家準備早餐啦！\n\n滿滿的手作三明治、漢堡，\n還有季節限定的草莓三明治🍓\n每一份都是今天用心準備的美味。\n\n難得的週末，不用急著趕時間，\n睡飽了再來，好好吃一頓早餐吧！❤️\n\n今天想吃哪一款呢？\n\n✨ 三明治系列搭配飲品現折5元\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T20:56:06.000Z",
+          "likes": 3
         }
       ],
       "note": ""
@@ -17256,6 +17266,35 @@
           ],
           "lastMentionedAt": "2026-12-18T17:58:48.000Z",
           "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "萬華區",
+      "id": "shop-d3679cc813244931",
+      "name": "金好吃純正花枝羹",
+      "lat": 25.031640621042193,
+      "lng": 121.49811705271992,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 11,
+      "lastMentionedAt": "2026-12-18T20:26:59.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aming_patty/post/DhGnACnk_mT",
+          "author": "@aming_patty",
+          "summary": "又帶佩蒂來回訪這家花枝丸羹了，本來還在森氣氣，結果一咬下去馬上笑到合不攏嘴，真的是金好滋～\n\n店家名稱：金好吃純正花枝羹\n地址：台北市萬華區廣州街116號（近捷運龍\n山寺站）\n\n#金好吃純正花枝羹 #萬華美食 #龍山寺美食 #台北美食  #pattyaming（台北市萬華區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T20:26:59.000Z",
+          "likes": 11
         }
       ],
       "note": ""
