@@ -1,3 +1,4 @@
+import { setupRoutes } from "./route-panel";
 import { icon, renderIcons } from "./icons";
 import { setupLocationControl } from "./location-control";
 import { createFoodMap } from "./map";
@@ -149,6 +150,7 @@ county.onchange = changeCounty;
 function shopCard(shop: Shop) {
   const stats = rankingStats(shop);
   return `<article class="shop-card">
+    <button class="add-route" data-shop="${esc(shop.id)}">＋加入路線</button>
     <h3>${esc(shop.name)}</h3>
     <div class="shop-details">
       <button class="locate-card shop-meta" data-id="${esc(shop.id)}" aria-label="在地圖查看${esc(shop.name)}" title="在地圖查看${esc(shop.name)}">${icon("map-pin")}${esc(shop.county)}<span>·</span>${countyOnly(shop) ? "位置待確認" : esc(shop.township)}</button>
@@ -314,6 +316,7 @@ async function loadData() {
     chips("category-chips", [...new Set(shops.flatMap((s) => s.categories))], categoryChoices, render);
     loaded = true;
     render();
+    setupRoutes(shops, map);
   } catch {
     loaded = false;
     shops = [];

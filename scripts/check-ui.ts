@@ -1,3 +1,4 @@
+import { checkRoutes, checkRouteStorage } from "./check-routes";
 import assert from "node:assert/strict";
 import { chromium, type Page } from "playwright-core";
 import { serve } from "../serve";
@@ -69,7 +70,9 @@ async function checkDesktopPanel(page: Page, name: string) {
 }
 
 try {
+  await check("路線儲存復原、失效店家與上限提示", checkRouteStorage);
   for (const [width, height] of [[1366, 800], [390, 844]]) {
+    await check("我的美食路線 " + width, checkRoutes, width, height);
     await check("縣市順序、鄉鎮市區、空結果與全台概覽 " + width, async p => {
       assert.equal(await p.textContent("#county-total"), "13");
       assert.equal(await p.textContent("#open-counties"), openCounties.join("、"));

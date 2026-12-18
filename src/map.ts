@@ -1,6 +1,6 @@
 import L from "leaflet";
 import { icon } from "./icons";
-import { countyOnly, escapeHtml as esc, mapsUrl, rankingStats, sourceUrl, type Shop } from "./model";
+import { countyOnly, escapeHtml as esc, mapsUrl, rankingStats, type Shop } from "./model";
 import { nearbyRadiusMeters, type Coordinates } from "./nearby";
 import type { County } from "./townships";
 
@@ -52,13 +52,11 @@ const labels: [number, number, string, string?, string?][] = [
 ];
 
 function popup(shop: Shop) {
-  const refs = shop.sources.map(s => {
-    const url = sourceUrl(s.url);
-    return `<li>${esc(s.summary)}${url ? ` <a href="${esc(url)}" target="_blank" rel="noopener">${esc(s.author)} ↗</a>` : ""}</li>`;
-  }).join("");
+  const refs = shop.sources.map(s =>
+    `<li>${esc(s.summary)} ${esc(s.author)}</li>`).join("");
   const stats = rankingStats(shop);
   const location = countyOnly(shop) ? "位置待確認" : shop.township + "（概略位置）";
-  return `<div class="popup"><div class="popup-details"><small>${esc(shop.county)} · ${esc(location)}</small><h3>${esc(shop.name)}</h3><p class="heat">${stats ? icon("flame") + " " + stats.mentions + " 次提及" : "來源待確認"}</p><ul>${refs}</ul></div><a class="map-link" href="${esc(mapsUrl(shop))}" target="_blank" rel="noopener">${icon("navigation")} Google 地圖搜尋</a></div>`;
+  return `<div class="popup"><div class="popup-details"><small>${esc(shop.county)} · ${esc(location)}</small><h3>${esc(shop.name)}</h3><p class="heat">${stats ? icon("flame") + " " + stats.mentions + " 次提及" : "來源待確認"}</p><ul>${refs}</ul></div><div class="popup-actions"><button class="add-route" data-shop="${esc(shop.id)}">＋加入路線</button><a class="map-link" href="${esc(mapsUrl(shop))}" target="_blank" rel="noopener">${icon("navigation")} Google 地圖搜尋</a></div></div>`;
 }
 
 export function createFoodMap(onSelection: (id: string | null, restoreFocus: boolean) => void) {
@@ -88,6 +86,8 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
   const shell = document.querySelector<HTMLElement>(".map-shell")!;
   const area = document.getElementById("area")!;
   const markers = new Map<string, L.Marker>();
+  const routeLayers = L.layerGroup().addTo(map);
+  const stops = new Map<string, L.Marker>();
   const locationLayers = L.layerGroup().addTo(map);
   let visible: Shop[] = [];
   let areaName = "全台概覽";
@@ -127,7 +127,7 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
     const pane = map.getPane("popupPane")!;
     const parent = short ? map.getContainer() : map.getPane("mapPane")!;
     if (pane.parentElement !== parent) parent.append(pane);
-    for (const marker of markers.values()) {
+    for (const marker of [...markers.values(), ...stops.values()]) {
       const detail = marker.getPopup();
       if (detail) Object.assign(detail.options, popupOptions());
       if (detail?.isOpen()) detail.update();
@@ -135,9 +135,10 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
     repaint();
   }
 
-  function single(shop: Shop, tier: string, size: number) {
-    const marker = L.marker([shop.lat,shop.lng], { title: shop.name, alt: shop.name, icon: L.divIcon({
-      className: "food-marker " + tier, html: icon("utensils"), iconSize: [size,size], iconAnchor: [size/2,size/2]
+  function single(shop: Shop, tier: string, size: number, order?: number) {
+    const marker = L.marker([shop.lat,shop.lng], { title: order ? order + ". " + shop.name : shop.name, alt: shop.name,
+      zIndexOffset: order ? 2000 : 0, icon: L.divIcon({
+      className: order ? "route-stop" : "food-marker " + tier, html: order ? String(order) : icon("utensils"), iconSize: [size,size], iconAnchor: [size/2,size/2]
     }) }).bindPopup(() => popup(shop), popupOptions());
     marker.on("popupopen", () => {
       selected = shop;
@@ -295,7 +296,7 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
     expand.innerHTML = icon(active ? "x" : "maximize");
     expand.setAttribute("aria-label", expand.title = active ? "收合地圖" : "展開地圖");
     expand.setAttribute("aria-expanded", String(active));
-    for (const node of document.querySelectorAll<HTMLElement>(".skip, .topbar, .intro, .toolbar, #list-panel, footer"))
+    for (const node of document.querySelectorAll<HTMLElement>(".skip, .topbar, .intro, .toolbar, #list-panel, #routes-panel, footer"))
       node.inert = active;
     resize();
   }
@@ -303,6 +304,24 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
   document.addEventListener("keydown", e => { if (e.key === "Escape" && shell.classList.contains("expanded")) { setExpanded(false); expand.focus(); } });
   resize();
   return {
+    showRoute(shops: Shop[]) {
+      clearSelection();
+      map.stop();
+      routeLayers.clearLayers();
+      stops.clear();
+      if (!shops.length) return;
+      resize();
+      const points = shops.map((s): L.LatLngTuple => [s.lat, s.lng]);
+      if (points.length > 1) L.polyline(points, {
+        className: "route-line", color: "#4731ac", weight: 5, interactive: false
+      }).addTo(routeLayers);
+      shops.forEach((shop, i) => stops.set(shop.id, single(shop, "", 44, i + 1).addTo(routeLayers)));
+      const short = map.getSize().y < 240;
+      map.flyToBounds(L.latLngBounds(points), {
+        maxZoom: 17, paddingTopLeft: short ? [120, 26] : [42, 92],
+        paddingBottomRight: short ? [170, 26] : [82, 68], ...flight()
+      });
+    },
     render(shops: Shop[], fitResults = true) {
       if (shops.length === visible.length && shops.every((s,i) => visible[i] === s)) return;
       visible = shops;
@@ -356,7 +375,7 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
       const open = () => {
         if (pending !== shop) return;
         pending = null;
-        markers.get(shop.id)?.openPopup();
+        (stops.get(shop.id) ?? markers.get(shop.id))?.openPopup();
       };
       if (map.getZoom() === 17 && map.getCenter().distanceTo([shop.lat,shop.lng]) < 1) open();
       else {

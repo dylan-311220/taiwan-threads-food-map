@@ -54,11 +54,19 @@
       <div class="map-key"><div class="compass" aria-hidden="true">N<span></span></div><div class="legend"><strong>討論熱度</strong><span><b class="low"></b>低</span><span><b class="medium"></b>中</span><span><b class="high"></b>高</span></div></div>
     </section>
     <aside id="list-panel" aria-label="店家列表">
-      <div class="list-heading"><div class="list-title"><h2><i data-icon="list"></i>店家列表 <span id="result-count" aria-live="polite" aria-atomic="true">0</span></h2><button id="drawer-handle" aria-controls="shops" aria-expanded="false" aria-label="展開店家列表"><i data-icon="chevron-down"></i></button></div><div class="sort"><i data-icon="arrow-down-wide-narrow"></i><label class="sr" for="sort">排序</label><select id="sort"><option value="mentions">討論度最高</option><option value="recent">最新提及</option><option value="likes">讚數最高</option></select><i data-icon="chevron-down"></i></div></div>
+      <div class="list-heading"><div class="list-title"><h2><i data-icon="list"></i>店家列表 <span id="result-count" aria-live="polite" aria-atomic="true">0</span></h2><button id="drawer-handle" aria-controls="shops" aria-expanded="false" aria-label="展開店家列表"><i data-icon="chevron-down"></i></button></div><button id="routes-open" aria-label="我的美食路線" aria-controls="routes-panel" disabled>路線</button><div class="sort"><i data-icon="arrow-down-wide-narrow"></i><label class="sr" for="sort">排序</label><select id="sort"><option value="mentions">討論度最高</option><option value="recent">最新提及</option><option value="likes">讚數最高</option></select><i data-icon="chevron-down"></i></div></div>
       <div id="shops" class="shops" aria-label="篩選後店家"><div class="empty">正在載入店家…</div></div>
+    </aside>
+    <aside id="routes-panel" aria-label="我的美食路線" hidden>
+      <div class="list-heading"><h2>我的美食路線</h2><button id="route-new">＋新增路線</button><button id="routes-close" aria-label="關閉路線面板"><i data-icon="x"></i></button></div>
+      <div id="routes"></div>
     </aside>
   </div>
   <footer><span><i data-icon="messages-square"></i>資料來源：Threads 公開討論串</span><span>地圖標示為店家概略位置</span></footer>
 </main>
+<dialog id="route-picker" aria-labelledby="picker-title">
+  <div class="dialog-header"><h2 id="picker-title">加入路線</h2><button aria-label="取消"><i data-icon="x"></i></button></div>
+  <div id="route-options"></div>
+</dialog>
 <dialog id="about" aria-labelledby="about-heading"><div class="dialog-header"><h2 id="about-heading">使用說明</h2><button id="about-close" aria-label="關閉使用說明"><i data-icon="x"></i></button></div><p>點選地圖上的數字可放大查看店家。點選店家卡片可定位並閱讀推薦來源。店名為純文字，只有彈窗內的「Google 地圖搜尋」按鈕會開啟 Google 地圖。</p><h3>討論度怎麼看？</h3><p>討論度是貼文與留言提及店家的總次數。地圖以黃色（1 次）、橘色（2–3 次）、紅色（4 次以上）標示單店熱度。群組中的數字代表店家數量。</p><h3>資料範圍</h3><p>目前開放<span id="open-counties"></span>。種子資料取自 2026 年 12 月 11 日整理的討論串，提及次數為估計值，未提供的讚數以 0 計。待確認來源不列入統計與排名。位置依行政區估算，位置待確認的店家不列入附近搜尋。</p><a class="credits-link" href="./credits.html" target="_blank" rel="noopener">資料來源與授權 <i data-icon="external-link"></i></a></dialog>
 </body></html>

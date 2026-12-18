@@ -183,7 +183,6 @@ button.area-label { min-height:44px; pointer-events:auto }
 .leaflet-container a.leaflet-popup-close-button { display:grid; place-items:center; width:44px; height:44px; border-radius:8px; font-size:20px }
 .leaflet-container a.leaflet-popup-close-button { color:var(--soft) }
 .leaflet-container a.leaflet-popup-close-button:hover { color:var(--ink); background:var(--field) }
-.leaflet-container .popup li a { color:var(--green); font-weight:600 }
 .leaflet-container .popup .map-link { background:var(--action); color:var(--on-action); text-decoration:none }
 .leaflet-container .popup .map-link:hover { text-decoration:underline }
 .popup { padding:16px }
@@ -280,7 +279,7 @@ dialog p { font-size:14px; color:var(--soft); line-height:1.7 }
   #drawer-handle:focus-visible { outline-offset:-2px }
   #list-panel:not(.open):not(.has-message) .shops { display:none }
   #list-panel.open { position:absolute; bottom:0; width:100%; height:min(57%,480px); box-shadow:0 -5px 18px #33413324 }
-  .workspace:has(#list-panel.open) { padding-bottom:calc(64px + env(safe-area-inset-bottom)) }
+  .workspace:has(#list-panel.open:not([hidden])) { padding-bottom:calc(64px + env(safe-area-inset-bottom)) }
   #list-panel.has-message:not(.open) .empty { min-height:0; padding:10px var(--inset); gap:4px }
   #list-panel.has-message:not(.open) .empty>svg { display:none }
   footer { display:none }
@@ -334,4 +333,40 @@ body:has(.credits) { height:auto; overflow:auto }
   #list-panel.has-message:not(.open) .shops { display:none }
   #list-panel.open .empty { height:auto; min-height:0; padding-block:8px; gap:4px }
   #list-panel.open .empty>svg { display:none }
+}
+
+.add-route,#routes-open,#routes-close,#route-new,#routes button,#route-options button {
+  min-height:44px; min-width:44px; border-radius:6px; font-size:14px; font-weight:600
+}
+#routes-open,#route-new { border:1px solid var(--list-divider) }
+.add-route,#routes button,#route-options button { color:var(--green) }
+.shop-card .add-route { float:right; position:relative; z-index:2; margin-left:6px }
+.shop-card { display:flow-root }
+.add-route:hover,#routes button:enabled:not([aria-pressed=true]):hover,#route-options button:hover { background:var(--selection) }
+.popup-actions { display:flex; flex:none; gap:4px; align-items:center; white-space:nowrap }
+.popup-actions .map-link { flex:1; padding-inline:5px; font-size:13px; gap:3px }
+.popup-actions .add-route { padding:0; font-size:13px }
+#routes-panel { min-height:0; min-width:0; display:flex; flex-direction:column; background:var(--card) }
+#routes { overflow:auto; overscroll-behavior:contain; padding:12px; color:var(--soft); font-size:14px }
+#routes section { padding-bottom:12px; margin-bottom:12px; border-bottom:1px solid var(--line) }
+#routes section>div { display:flex; align-items:center; gap:2px }
+#routes section>div:first-child { margin-bottom:6px }
+#routes button:first-child { flex:1; text-align:left; overflow-wrap:anywhere }
+#routes button[aria-pressed] { font-size:16px; background:var(--field) }
+#routes button[aria-pressed=true] { background:#4731ac; color:white }
+#routes button:disabled { opacity:.35 }
+#route-options { display:grid; gap:6px; margin-top:12px }
+#route-options button { background:var(--field); overflow-wrap:anywhere }
+.route-stop { display:grid; place-items:center; color:white; font:bold 15px var(--sans); background:radial-gradient(circle,#4731ac 49%,white 51% 57%,transparent 59%) }
+@media (max-width:899px) {
+  #routes-panel { height:min(40%,360px); padding-bottom:env(safe-area-inset-bottom) }
+  #routes-panel .list-heading::before { display:none }
+}
+@media (max-width:390px), (min-width:900px) and (max-width:1200px) {
+  .list-heading { padding-inline:8px; gap:4px }
+  #list-panel .list-heading { padding-inline:8px }
+  .list-heading h2 { gap:4px; font-size:15px }
+  .list-title h2>svg { display:none }
+  #drawer-handle { padding-right:0 }
+  .sort { width:112px }
 }
