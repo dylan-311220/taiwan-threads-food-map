@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T15:37:54.000Z",
+  "updatedAt": "2026-12-18T17:38:37.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -6146,10 +6146,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 1,
-      "postCount": 1,
+      "mentions": 2,
+      "postCount": 2,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-12T00:36:43.000Z",
+      "lastMentionedAt": "2026-12-18T16:06:01.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@insj168/post/Dg1CBUYklO8",
@@ -6159,6 +6159,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-12T00:36:43.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@insj168/post/DhGJI8pFWWc",
+          "author": "@insj168",
+          "summary": "各位帥哥美女～\n\n12/19(週六）店休一日，請勿白跑一趟喔✨\n\n———————————————————-\n\n台南小吃 #台南北區#銀絲作對#台南（台南市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T16:06:01.000Z",
           "likes": 0
         }
       ],
@@ -12151,10 +12161,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-07-28T07:22:09.000Z",
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T17:38:37.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@shashi_lin/post/DbU_g6lD1v-",
@@ -12164,6 +12174,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-07-28T07:22:09.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@c_.04_/post/DhGQZNHk-cS",
+          "author": "@c_.04_",
+          "summary": "玉里橋頭臭豆腐 必吃！！！！",
+          "mentionIds": [
+            "reply:17998758783061133"
+          ],
+          "lastMentionedAt": "2026-12-18T17:38:37.000Z",
+          "likes": 1
         }
       ],
       "note": ""
@@ -16806,10 +16826,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 1,
-      "postCount": 1,
+      "mentions": 2,
+      "postCount": 2,
       "totalLikes": 4,
-      "lastMentionedAt": "2026-12-18T15:16:32.000Z",
+      "lastMentionedAt": "2026-12-18T16:38:53.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@gs_cafecake/post/DhGDejqkp3W",
@@ -16820,6 +16840,16 @@
           ],
           "lastMentionedAt": "2026-12-18T15:16:32.000Z",
           "likes": 4
+        },
+        {
+          "url": "https://www.threads.com/@gs_cafecake/post/DhGM5vuEl5F",
+          "author": "@gs_cafecake",
+          "summary": "感謝 品冠 來到桂香喫茶✨\n歡迎常常來花蓮唱歌吃美食還有找我們喔～\n一起來享用昭和布丁、肉桂捲、乳酪蛋糕\n也謝謝品冠用溫暖的歌聲療癒大家🎤（花蓮縣花蓮市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T16:38:53.000Z",
+          "likes": 0
         }
       ],
       "note": ""
@@ -16965,6 +16995,93 @@
           ],
           "lastMentionedAt": "2026-12-18T14:13:54.000Z",
           "likes": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-059207d81369a118",
+      "name": "鹿港梁記燒烤",
+      "lat": 24.080772315556572,
+      "lng": 120.42310448081177,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 5,
+      "lastMentionedAt": "2026-12-18T17:14:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ker888kkk/post/DhGQ70DnzzN",
+          "author": "@ker888kkk",
+          "summary": "鹿港排隊美食 \n我跟 鹿港梁記燒烤鄰居的好處\n有人棄單 我就有免費的燒烤吃\n棄單的人真的要不得\n我愛吃 豆腐 雞翅 米血 米腸 玉米\n😄😄😄😄😄😄（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T17:14:07.000Z",
+          "likes": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-1c481b1903266c60",
+      "name": "玉里橋頭臭豆腐",
+      "lat": 23.368963327229725,
+      "lng": 121.3580209628443,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T17:09:24.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@c_.04_/post/DhGQZNHk-cS",
+          "author": "@c_.04_",
+          "summary": "因為男朋友生日想去花蓮走走玩玩\n想問看看大家有沒有推薦的好玩的地方&美食！\n歡迎大家推薦🥺🩷（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T17:09:24.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-cb1d904ec9b647bb",
+      "name": "米貝果",
+      "lat": 23.094623963530935,
+      "lng": 121.21891589150835,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 8,
+      "lastMentionedAt": "2026-12-18T15:29:59.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@111111111jyh0911/post/DhGE-6PEzTR",
+          "author": "@111111111jyh0911",
+          "summary": "台東池上 米貝果老闆阿洋，心心念念想吃這家米貝果，一大早就去買。（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:29:59.000Z",
+          "likes": 8
         }
       ],
       "note": ""
