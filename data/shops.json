@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T11:39:43.000Z",
+  "updatedAt": "2026-12-18T13:42:00.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -16605,6 +16605,123 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-18T11:32:46.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-a144d9002999955a",
+      "name": "パパ漢堡",
+      "lat": 24.980949674219882,
+      "lng": 121.21714368429083,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-18T13:42:00.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@nnnipapa/post/DhF4RPcEmEC",
+          "author": "@nnnipapa",
+          "summary": "中壢超大份量的漢堡 吃完飽到要死⋯😍（桃園市中壢區）",
+          "mentionIds": [
+            "post",
+            "reply:17981472875936115"
+          ],
+          "lastMentionedAt": "2026-12-18T13:42:00.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-9fc26bbe1a48fda5",
+      "name": "串燒小棧",
+      "lat": 24.980908444342717,
+      "lng": 121.21415612039368,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T13:36:24.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yakitori20151017/post/DhF3_wvAC-Z",
+          "author": "@yakitori20151017",
+          "summary": "❤️❤️ 串燒小棧❤️❤️\n\nhttps://share.google/65wudip7j8iABO0vV\n\n#中壢美食（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T13:36:24.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-6a33487e80d95c82",
+      "name": "鹿港圓環頂員林店",
+      "lat": 23.95601392919814,
+      "lng": 120.5915922384985,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 6,
+      "lastMentionedAt": "2026-12-18T13:22:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yanyan.yumi/post/DhF2X3Sny2P",
+          "author": "@yanyan.yumi",
+          "summary": "終於在員林吃到好吃的意麵 不是爛的 只有湯不推很像在喝熱水 #鹿港圓環頂員林店（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T13:22:01.000Z",
+          "likes": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "新店區",
+      "id": "shop-5eebdd5a6e5166ba",
+      "name": "酷克義大利麵",
+      "lat": 24.929575452811473,
+      "lng": 121.53420267414359,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T13:11:52.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@cooker.pasta/post/DhF1NdgGNPU",
+          "author": "@cooker.pasta",
+          "summary": "新北新店區 酷克義大利麵平價美味108元起 醬汁，食材都是自己製作的（新北市新店區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T13:11:52.000Z",
           "likes": 1
         }
       ],
