@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T17:38:37.000Z",
+  "updatedAt": "2026-12-18T19:21:51.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -17082,6 +17082,180 @@
           ],
           "lastMentionedAt": "2026-12-18T15:29:59.000Z",
           "likes": 8
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-8c1aab8788f31c76",
+      "name": "涅初晝夜所",
+      "lat": 24.144280960555427,
+      "lng": 120.66586027237354,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T19:21:51.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@nechu.daynight/post/DhGfjWPmFLx",
+          "author": "@nechu.daynight",
+          "summary": "聖誕老人還沒來，小編先帶著照片來自薦了🎅🏻🎄\n\n我們是台中西區的涅初晝夜所！\n有聖誕樹、有美食、有可愛公仔，還有24小時不打烊的陪伴♡\n\n✨ 不限時｜有插座｜寵物友善\n📍台中市西區西屯路一段170號\n\n歡迎來吃飯，順便收集一點聖誕幸福感🎁（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T19:21:51.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "中西區",
+      "id": "shop-c312c2fc1aab2918",
+      "name": "炭金食品",
+      "lat": 22.99712403524834,
+      "lng": 120.19533168535897,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T18:55:51.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tainan_tanjin/post/DhGckb1D92-",
+          "author": "@tainan_tanjin",
+          "summary": "那就開來吧，金華路等你：\n炭金食品，中西區金華路三段72號。\n沒太多的裝潢、也不是網紅店，是從水仙宮小攤走到店面，炭火生肉直烤還是同一味。\n高粱香腸、雞串、打拋豬飯必點，好吃的都要等，但絕對不隨便。\n17:30-01:30，週日休\n\n台南美食（台南市中西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T18:55:51.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "前鎮區",
+      "id": "shop-3b20586ebf24e4dc",
+      "name": "舒伈現烤手作甜甜圈",
+      "lat": 22.590506723888,
+      "lng": 120.31137803616389,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T18:42:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lin0914.chen/post/DhGbAmDo5B_",
+          "author": "@lin0914.chen",
+          "summary": "羊年吉祥🧧春節初一.初二.營業中\n✅️ uber Eats或foodomo  外送平台同步為您服務）\n營業中 #奮起湖 來店自取買10限送原味1顆\n舒伈現烤手作甜甜圈 @shuxin_donut 🍩#非油炸 #奶素 \n一盒10顆，口味任選\n取貨時間可配合，提早預約告知\n歡迎來",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T18:42:09.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "魚池鄉",
+      "id": "shop-bfb0ef82e39c56c0",
+      "name": "袁記南瓜刈包",
+      "lat": 23.877831535057606,
+      "lng": 120.92876914168002,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T18:36:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jenny112142/post/DhGaZE-I3IY",
+          "author": "@jenny112142",
+          "summary": "🎃 袁記南瓜刈包\n\n來日月潭，就是要吃點不一樣的！\n\n我們家的刈包，特別加入南瓜製作，搭配三種不同風味的內餡，每一口都讓人滿足！🤤\n\n🐗 山豬肉刈包｜在地特色，香氣十足\n\n🥩 里肌肉刈包｜肉香四溢，口感滿足\n\n🐟 酥炸鬼頭刀刈包｜外酥內嫩，鮮香好滋味\n\n不管你是第一次來",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T18:36:46.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-06fbc9f0c1a20fbc",
+      "name": "東坡老店",
+      "lat": 24.976730875104906,
+      "lng": 121.2167318127718,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T18:36:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tp_tea/post/DhGaYczn14K",
+          "author": "@tp_tea",
+          "summary": "🎆讓璀璨煙火點亮夜空🎇🎇\n煙火暈染暮色，璀璨點亮新年🎉🎉🎉\n以煙火為序，嶄新迎接 2027年金喜羊🐏\n\n誇年倒數準備好了嗎？我們煙火下見\n東坡老店\n訂位專線：03-4264066\n地址：中壢區復興路36號 \n #東坡老店 \n#中壢美食 \n#24小時營業\n #包廂不限",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T18:36:40.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-f83b48e2ddd22fc6",
+      "name": "鶴料日式居酒屋",
+      "lat": 25.014997655451285,
+      "lng": 121.45619291981384,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-18T17:58:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@cindy.eattoday_0621/post/DhGWDDqmGKA",
+          "author": "@cindy.eattoday_0621",
+          "summary": "沒人告訴我串燒店居然熱炒料理這麼⋯\n.\n.\n .\n .\n好吃！！\n月見泡菜炒烏龍沒想到入口這麼滑順😍\n鮭魚刺身非常嫩～！👍\n山藥細麵部分是展現刀功技術\n還有很多的特色以及串燒餐點非常值得推薦\n整體吃下來我覺得非常滿意❤️\n-\n鶴料日式居酒屋\n📍 新北市板橋區西安里中山路二段",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T17:58:48.000Z",
+          "likes": 2
         }
       ],
       "note": ""
