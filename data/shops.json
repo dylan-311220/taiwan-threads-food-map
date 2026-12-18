@@ -15941,10 +15941,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 1,
-      "postCount": 1,
+      "mentions": 2,
+      "postCount": 2,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-17T21:00:28.000Z",
+      "lastMentionedAt": "2026-12-18T11:34:54.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@p10705/post/DhEGCv5Ci26",
@@ -15954,6 +15954,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-17T21:00:28.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@p10705/post/DhFqHQEI37Z",
+          "author": "@p10705",
+          "summary": "星期五的晚上，大家辛苦啦！❤️\n\n忙碌了一整個禮拜，\n今晚就好好休息，把鬧鐘關掉，\n明天睡飽再來吃份喜歡的早餐吧！\n\n熱騰騰的蛋餅、香噴噴的鐵板麵，\n再配上一杯喜歡的飲料，\n簡簡單單，就是週末的小幸福。🥰\n\n你們明天早餐想吃什麼呢？\n\n晚安，彰化！\n明天早上，旺來店等你們唷！\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:34:54.000Z",
           "likes": 0
         }
       ],
@@ -16113,10 +16123,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 1,
-      "postCount": 1,
+      "mentions": 2,
+      "postCount": 2,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-18T03:34:48.000Z",
+      "lastMentionedAt": "2026-12-18T11:36:30.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@hui.mei118/post/DhEzK38E26l",
@@ -16126,6 +16136,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-18T03:34:48.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@hui.mei118/post/DhFqTAKk0C4",
+          "author": "@hui.mei118",
+          "summary": "木木彡食舖，台南南區小吃，台南市新建路3巷12號，鍋燒意麵（台南市南區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:36:30.000Z",
+          "likes": 0
         }
       ],
       "note": ""
@@ -16382,6 +16402,209 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-17T22:36:27.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "小港區",
+      "id": "shop-23de620c4d5aef00",
+      "name": "騰之雞排",
+      "lat": 22.54569075837339,
+      "lng": 120.35176101014726,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T11:38:15.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shihan_2.3/post/DhFqf2Ekioa",
+          "author": "@shihan_2.3",
+          "summary": "謝謝版主～大家生意興隆\n\n週末還在想吃什麼的你～～\n吃雞排～還能集免費雞排 🍗✨\n\n登入 LINE 線上點餐，消費滿 150 元就集 1 點\n集滿 10 點，直接換招牌騰之雞排（90 元）一份！\n點數一年內有效，兌換時同一張單需另外購買商品喔。\n\n宵夜優惠21:00過後\n任選兩",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:38:15.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "信義區",
+      "id": "shop-d513ccc6d56e414e",
+      "name": "423茶咖",
+      "lat": 25.033076337071794,
+      "lng": 121.57374935912108,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T11:36:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@a0912867333/post/DhFqUP5kn6v",
+          "author": "@a0912867333",
+          "summary": "423茶咖，現萃茶手搖飲，台北市信義區忠孝東路五段423巷3弄2號，捷運永春美食（台北市信義區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:36:40.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "壽豐鄉",
+      "id": "shop-94d46c6628af3ac4",
+      "name": "豐春甘蔗冰",
+      "lat": 23.84546958113985,
+      "lng": 121.53400406500344,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T11:25:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@nonojames0952/post/DhFpF0VoyPF",
+          "author": "@nonojames0952",
+          "summary": "花蓮美食：壽豐豐春甘蔗冰（花蓮縣壽豐鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:25:58.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "大甲區",
+      "id": "shop-9a9af442fc36aa50",
+      "name": "日南來心肉共生廚房",
+      "lat": 24.411947450980392,
+      "lng": 120.6280190264744,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T11:22:31.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shuwei0318/post/DhFosl1nzrq",
+          "author": "@shuwei0318",
+          "summary": "誰說減脂期\n只能吃水煮蛋水煮雞胸肉🤔\n\n在大甲-日南 🚂\n也吃得到好吃不膩的健康餐食😋\n份量也能隨著食量不同都有得選擇\n\n🧑‍⚕️專業營養師設計-健康滿分🌟\n🧑‍🍳專業廚師調味-好吃不膩🌟\n\n除了健康餐盒🍱外\n還有賣黑豬肉香腸跟水餃\n肥而不膩花椒香腸超好吃😋\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:22:31.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-a6a66a6f253ee3ff",
+      "name": "泓泉漁業鹿港店",
+      "lat": 24.085176862745097,
+      "lng": 120.42580033798733,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T11:21:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@missting0321/post/DhFoi1Lo4o8",
+          "author": "@missting0321",
+          "summary": "週五晚上想吃點好的嗎？😋\n生魚片、龍蝦、紅蟳，還有各式熟食海鮮通通有！\n🍣 追劇宵夜、朋友聚會、演唱會前後的下酒菜，都可以來泓泉挑選！\n喜歡哪一款，直接留言告訴我們編號＋數量，幫你預留❤️\n📍 泓泉漁業鹿港店\n鹿港鎮民生路102號（文開國小後門對面）\n📞 0987-208",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:21:11.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "苓雅區",
+      "id": "shop-8f734279f1d9ec22",
+      "name": "心中麵線",
+      "lat": 22.62379249942779,
+      "lng": 120.31845763942931,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T11:05:20.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@xingzhong_misuago/post/DhFmuv6ku-g",
+          "author": "@xingzhong_misuago",
+          "summary": "聽說寒流要來了 金捏阿喜ㄍㄟˋ欸😆\n🌶️🍜 不管天氣如何還是要吃心中麵線全品項\n外帶全品項整套打包回家吃最幸福 🏠💛\n\n👇👇👇\n❤️ 【心中麵線｜星期六全品項供應】 ✨\n\n⸻\n\n🌶️ 【心中麵線】＆【Kimbogii 辣炒年糕】 🌶️\n在家滑滑手機，就能吃到熱",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:05:20.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "松山區",
+      "id": "shop-fc56e7fe7b9d843c",
+      "name": "今屋漢堡",
+      "lat": 25.06320991607538,
+      "lng": 121.56057363317312,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T11:32:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@imayahamburger.tw/post/DhFp3jeDQDu",
+          "author": "@imayahamburger.tw",
+          "summary": "今屋漢堡，日式漢堡，松山美食（台北市松山區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T11:32:46.000Z",
           "likes": 1
         }
       ],
