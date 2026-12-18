@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:42:00.000Z",
+  "updatedAt": "2026-12-18T15:37:54.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -14014,10 +14014,10 @@
       "categories": [
         "餐酒館"
       ],
-      "mentions": 3,
-      "postCount": 3,
+      "mentions": 4,
+      "postCount": 4,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-16T17:50:01.000Z",
+      "lastMentionedAt": "2026-12-18T15:37:54.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@rm_restaurant_bar_/post/DhA5ymGkUVG",
@@ -14047,6 +14047,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-16T17:50:01.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@rm_restaurant_bar_/post/DhGF7IckRHk",
+          "author": "@rm_restaurant_bar_",
+          "summary": "小小自薦一下 🙋‍♂️\n我們是竹北的 RM餐酒館！\n主打宇宙科技風的餐酒館\n店內還有100吋大電視\n有快炒、套餐、燉湯、調酒、調飲\n我們門口有超大手工月球打卡牆、科技感深淵鏡打卡牆\n我們店內消費不限時間\n還有半開放式的沈浸式星空頂包廂可以選擇\n歡迎商務聚餐 慶生派對 團建包場 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:37:54.000Z",
           "likes": 0
         }
       ],
@@ -16723,6 +16733,238 @@
           ],
           "lastMentionedAt": "2026-12-18T13:11:52.000Z",
           "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "南區",
+      "id": "shop-1af6904024f6ea3d",
+      "name": "橋山鵲邸",
+      "lat": 22.952987224383914,
+      "lng": 120.19037439612421,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T15:37:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jakutei6069/post/DhGF1Bgli8B",
+          "author": "@jakutei6069",
+          "summary": "歡聚聖誕・暖意相伴\n\n今年聖誕，相約橋山.鵲邸\n收藏屬於彼此的金色記憶球\n\n歲末最浪漫的時刻，與摯愛共享和牛饗宴，讓熱紅酒的馥郁香氣，為相聚時光增添暖意\n\n橋山.鵲邸於 12/24、12/25獻上聖誕期間限定心意\n\n🦀凡預點選松葉蟹套餐即贈聖誕熱紅酒一杯🍷\n\n以溫潤酒香交織香",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:37:05.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-439b231f8c1aed1f",
+      "name": "出神燒肉咖哩",
+      "lat": 24.978388615243762,
+      "lng": 121.21217035706111,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T15:17:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sean_studio1/post/DhGDnKQE5mt",
+          "author": "@sean_studio1",
+          "summary": "《出神 雞肉咖哩》\n\n週一晚上，朋友突然傳訊息問要不要吃宵夜，我二話不說立刻答應——畢竟吃這塊，他最擅長。\n到了現場，發現裝潢有點像高級場所，黑牆配上發光宋體招牌，整體很有沉穩感。一走進屋內又是另一種風景，櫃子擺滿大大小小的酒瓶、原木桌與木梁，還能邊看足球比賽，根本是居酒屋＋酒吧",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:17:42.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "id": "shop-4cbf7dd5689cbf89",
+      "name": "桂香喫茶",
+      "lat": 23.99489855802243,
+      "lng": 121.60863077210651,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-18T15:16:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@gs_cafecake/post/DhGDejqkp3W",
+          "author": "@gs_cafecake",
+          "summary": "感謝 品冠 @victorwong0226 來到桂香喫茶✨\n歡迎常常來花蓮唱歌吃美食還有找我們喔～\n一起來享用昭和布丁、肉桂捲、乳酪蛋糕\n也謝謝品冠用溫暖的歌聲療癒大家🎤\n\n⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯⎯\n地址：花蓮縣花蓮市成功街182號\n電話：03-8331-182\n營業：1",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:16:32.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-bee3417533555341",
+      "name": "有煮麵",
+      "lat": 23.98075963836118,
+      "lng": 120.96085986800946,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-18T15:15:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@leisurely1216/post/DhGDUKVEQxY",
+          "author": "@leisurely1216",
+          "summary": "❤️🤍 一口紅白湯圓，吃進滿滿幸福感！\n\n純手工製作的紅白湯圓，\n每一顆都圓潤飽滿，軟Q有嚼勁。\n\n紅色代表喜氣，白色代表平安，\n不論搭配香甜花生湯、紅豆湯，\n還是單純來上一碗熱呼呼的甜湯，\n都是冬日裡最簡單的幸福。\n\n天氣冷了，記得讓自己暖一暖！❤️\n\n🥣 手工紅白湯圓，熱",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:15:07.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "大安區",
+      "id": "shop-452db402027144f3",
+      "name": "炭夕炭火小料理",
+      "lat": 25.02527155413138,
+      "lng": 121.5448521637293,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-18T15:12:34.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chung_chef_tw/post/DhGDBUVgGr3",
+          "author": "@chung_chef_tw",
+          "summary": "忠孝敦化美食 日式炭火料理 居酒屋 炭夕海陸釜炊飯 店家資訊 炭夕 炭火小料理 臺北市大安區忠孝東路四段223巷75號1樓（台北市大安區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:12:34.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "安平區",
+      "id": "shop-fa3395db0266d599",
+      "name": "安平蝦餅達人",
+      "lat": 22.993141489280536,
+      "lng": 120.16481767299916,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-18T15:11:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@wqqq0209/post/DhGC6ibkeho",
+          "author": "@wqqq0209",
+          "summary": "今天來吃這個🍤\n安平古堡鮮蝦餅！\n\n一口咬下去超酥脆，蝦味很濃，\n重點是——真的不貴😍\n一邊吃一邊就想一直吃下去，根本停不了\n\n📍 安平老街｜安平蝦餅達人\n👉 收藏起來，下次去安平就知道要買哪一家\n\n#安平蝦餅 #安平古堡 #台南美食 #台南伴手禮 #安平老街 蝦餅 台南",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:11:39.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-84f92d5c8cd0f9f7",
+      "name": "望月樓",
+      "lat": 25.0118460265507,
+      "lng": 121.45544031433586,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-18T15:03:06.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mega50_new.taipei.city/post/DhGB7EGBU6v",
+          "author": "@mega50_new.taipei.city",
+          "summary": "🎄 新北歡樂耶誕城， 先逛還是先吃飯？\n\n今年，換個高度欣賞。\n到48樓享用新派粵菜，俯瞰耶誕城燈海。\n\n📍望月樓 Moon Pavilion｜板橋 48樓\n🍽 菜單與訂位資訊 → 簡介連結\n耶誕城夜景座位有限，記得提早訂位喔！\n\n2026 新北歡樂耶誕城只到 12/27\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T15:03:06.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-89022a77a9517944",
+      "name": "圓樓仔滷肉飯",
+      "lat": 23.956856364538034,
+      "lng": 120.59077116578926,
+      "locationPrecision": "township",
+      "categories": [
+        "滷肉飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 7,
+      "lastMentionedAt": "2026-12-18T14:13:54.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jang_food2024/post/DhF8STaDgNV",
+          "author": "@jang_food2024",
+          "summary": "明天先來吃，禮拜日我們休息。\n\n這禮拜日 12/20 臨時店休，禮拜一也公休。\n想吃圓樓仔的，明天禮拜六來。\n\n明天 11:00 到晚上 7:30，下午沒休息。\n睡晚一點沒關係，下午來也吃得到。\n\n限量皮蛋滷肉飯，皮蛋配滷肉，香氣更濃，賣完就沒了。\n還有皮蛋滷肉麵，皮蛋滷肉拌麵，",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T14:13:54.000Z",
+          "likes": 7
         }
       ],
       "note": ""
