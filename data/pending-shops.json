@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T13:36:09.000Z",
+  "updatedAt": "2026-12-19T15:37:10.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -14285,6 +14285,209 @@
           ],
           "lastMentionedAt": "2026-12-19T13:09:33.000Z",
           "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "大安區",
+      "id": "shop-4cfe572d4618fedd",
+      "name": "二本松涮涮屋",
+      "lat": 25.025485287251087,
+      "lng": 121.54231374914168,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T15:34:34.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lilli.ankuo/post/DhIqVfvIBxJ",
+          "author": "@lilli.ankuo",
+          "summary": "你知道要傳給誰對吧 傳吧🤩\n\n二本松 限定極上北海道帝王蟹宴2.0\n雙人套餐（需提前預約）\n\n二本松涮涮屋\n\n🏠 台北市大安區瑞安街118號\n\n☎️ 02-2708-6835\n\n⏰12:00–14:30／17:30–22:30（建議提前訂位）\n\n🚇捷運大安站5分鐘\n\n#台北",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T15:34:34.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-efe774d8088222d6",
+      "name": "小島廚房",
+      "lat": 24.8415799298085,
+      "lng": 120.99380499504082,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-19T15:30:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@__mitsukaru/post/DhIp4rYmCN0",
+          "author": "@__mitsukaru",
+          "summary": "新竹不是美食沙漠之料超豐富的義大利麵！\n第一次吃覺得價格偏高，結果在竹北待久了，才發現小島廚房竟然算是很划算的義大利麵了⋯\n不過每次中午來吃都覺得特別好吃（不知道是不是午晚班廚師不同哈哈哈）\n\n後來意外發現，把墨魚麵跟龍蝦麵拌在一起吃，竟然超級搭！！（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T15:30:38.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-9e58976f61ff8297",
+      "name": "沫茗",
+      "lat": 24.08494977798123,
+      "lng": 120.42703082551309,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T15:25:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mometeashop305/post/DhIpQz9I3AK",
+          "author": "@mometeashop305",
+          "summary": "沫茗飲料店，活動地址：彰化縣鹿港鎮中山路305號，鹿港美食飲料（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T15:25:11.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-4b8c863c743b2891",
+      "name": "流星",
+      "lat": 25.010275766384375,
+      "lng": 121.4578705271992,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T15:00:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@official_ryusei/post/DhImZoBAWTd",
+          "author": "@official_ryusei",
+          "summary": "板橋大腸麵線、蚵仔麵線、油飯，來流星找我，地址：新北市板橋區莒光路15巷7-1號，營業時間週一至週六11:00-20:00（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T15:00:13.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-e86a542529c8bb32",
+      "name": "TGI FRIDAYS 星期五美式餐廳",
+      "lat": 24.841375168993668,
+      "lng": 120.99291086213475,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-19T14:45:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bettyzcchen/post/DhIktCjElr9",
+          "author": "@bettyzcchen",
+          "summary": "📍 TGI FRIDAYS 星期五美式餐廳 竹北餐廳\n每年12月必來的餐廳 聖誕氛圍開好開滿✨\n餐點好吃 門口可停車 服務人員態度親切\n最重要的是環境空間舒適 ♪ヽ(･ˇ∀ˇ･ゞ)\n推薦👉🏻凱撒雞肉沙拉/馬芝拉條/香辣泰國雞肉麵\n星期五海鮮總匯（先生說勒眼牛排也很棒）\n\n今",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T14:45:21.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-4fe8fcd24f75cc82",
+      "name": "佶億熟食所",
+      "lat": 23.09125496986343,
+      "lng": 121.22188316090639,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 14,
+      "lastMentionedAt": "2026-12-19T14:30:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@nickchen191919/post/DhIjDJ3o7tH",
+          "author": "@nickchen191919",
+          "summary": "池上湯圓店家推薦：佶億熟食所，地址臺東縣池上鄉福原村忠孝路292號，鹹湯圓好吃（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T14:30:53.000Z",
+          "likes": 14
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-127047b53d067621",
+      "name": "小熊菓子",
+      "lat": 23.953614158083468,
+      "lng": 120.5915707690547,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 9,
+      "lastMentionedAt": "2026-12-19T13:48:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@_yurou719/post/DhIeNDjGmLN",
+          "author": "@_yurou719",
+          "summary": "近期美食特輯🍽️\n（圖一）下班直奔高鐵陪另一半去打陀螺\n路上怕我等太久去大里街上意外買了超好吃的香蕉煎餅 外酥內軟不誇張的好吃!!!▓\n（圖二） 原來要去員林買心念已久的黑糖大餅 結果發現小熊菓子在員林有分店 於是繞去買了近期熱銷商品鬆獅小圓餅 但我覺得他們家的鹹蛋糕（圖三）比",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T13:48:33.000Z",
+          "likes": 9
         }
       ],
       "note": ""

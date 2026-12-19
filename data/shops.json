@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:38:31.000Z",
+  "updatedAt": "2026-12-19T15:37:10.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -4026,10 +4026,10 @@
       "categories": [
         "食堂"
       ],
-      "mentions": 2,
-      "postCount": 2,
+      "mentions": 3,
+      "postCount": 3,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-16T19:29:56.000Z",
+      "lastMentionedAt": "2026-12-19T15:37:10.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@xiapin.2026/post/DhBW4wtmIPb",
@@ -4049,6 +4049,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-16T19:29:21.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@restart___me/post/DhIqomVk4J9",
+          "author": "@restart___me",
+          "summary": "你好👋\n蝦拼食堂晚餐宵夜美食多元化餐廳\n台南北區公園北路108號\n歡迎各位來品嚐看看☺️（台南市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T15:37:10.000Z",
           "likes": 0
         }
       ],
@@ -4300,10 +4310,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 4,
-      "postCount": 4,
+      "mentions": 5,
+      "postCount": 5,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-19T07:41:43.000Z",
+      "lastMentionedAt": "2026-12-19T14:56:35.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@hui.mei118/post/DhEzK38E26l",
@@ -4342,6 +4352,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-19T07:35:08.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@hui.mei118/post/DhIl_YLk2Zy",
+          "author": "@hui.mei118",
+          "summary": "在台南南區的一個小巷子，有家寵物友善的小店叫木木彡食舖，鍋燒意麵好吃，地址台南市南區新建路3巷12號（台南市南區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T14:56:35.000Z",
           "likes": 0
         }
       ],
