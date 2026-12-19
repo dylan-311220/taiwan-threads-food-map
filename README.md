@@ -6,7 +6,7 @@
 
 原始種子快照收錄 203 家、228 筆來源關聯、577 次估計提及。高雄有 24 家的來源待確認，保留原始資料供核對，暫不採計相關的 25 次提及、讚數與日期。這份快照計入 552 次提及，僅有待查來源的店家列在排名之後。[高雄種子店家清單](KAOHSIUNG-SEED.md)
 
-店家列表以文字顯示店名、地區、類別與提及次數。點選任一列可定位並開啟彈窗，查看推薦摘要和來源。只有彈窗內的「Google 地圖搜尋」會開啟 Google 地圖。位置依行政區估算。11 家分店未定、榮興水果店及高雄 12 家尚待確認行政區的店家，僅供縣市與關鍵字查詢，不計入行政區和附近 5 公里篩選，地圖搜尋也會略過不確定的區名。
+店家列表以文字顯示店名、地區、類別與提及次數。點選任一列可定位並開啟彈窗，查看推薦摘要和來源。只有彈窗內的「Google 地圖搜尋」會開啟 Google 地圖。位置依行政區估算。分店或行政區待確認的店家，僅供縣市與關鍵字查詢，不計入行政區和附近 5 公里篩選，地圖搜尋也會略過不確定的區名。
 
 ## 本機執行
 
@@ -23,6 +23,8 @@ bun run start
 若要在背景提供服務，可執行 `nohup bun run start > server.log 2>&1 < /dev/null &`。
 
 ## 靜態網站與掃描資料
+
+貼文和留言每則對同一家店各計一次。店家被提及至少 2 次才會上圖。只有 1 次的店家完整保存在版控中的 `data/pending-shops.json`。prep 會比對兩份資料的店名與別名。scan 合併去重後，將達標店家連同原始 ID、來源、讚數和待確認標記一起移入 `data/shops.json`。候補資料不會打包進網站。
 
 `data/shops.json` 是網站唯一的店家資料來源。`bun run build` 驗證內容後在暫存目錄完成建置，再替換 `dist/`。發布內容為 HTML、前端靜態資產及唯一的資料檔 `dist/data/shops.json`。前端與 `serve.ts` 均不需要 SQLite。原始貼文、掃描進度、`.sqlite`、`.db` 檔都不會發布。
 
@@ -80,16 +82,10 @@ bun run start
 bun run scan -- --backfill-account zeke_6973
 ```
 
-回補使用同一個權杖，逐頁讀取 API 提供的完整貼文歷史與各篇留言。遇到限流會依 `Retry-After` 與指數退避重試。只在整頁成功時將該頁與下一頁游標一起暫存在掃描狀態。整批結束時跨頁比對店名、合併至 `data/shops.json`，再清理暫存頁。若遇到讀取失敗，仍會合併已讀取的貼文，保留續掃進度。中斷後在同一工作目錄重跑指令即可續掃。完成後會清除該帳號的游標，再次回補可讀取舊貼文的新留言，已匯入的提及只計一次。
+回補使用同一個權杖，逐頁讀取 API 提供的完整貼文歷史與各篇留言。遇到限流會依 `Retry-After` 與指數退避重試。只在整頁成功時將該頁與下一頁游標一起暫存在掃描狀態。整批結束時跨頁比對店名、更新地圖與候補資料，再清理暫存頁。若遇到讀取失敗，仍會合併已讀取的貼文，保留續掃進度。中斷後在同一工作目錄重跑指令即可續掃。完成後會清除該帳號的游標，再次回補可讀取舊貼文的新留言，已匯入的提及只計一次。
 
-## GitHub Pages 與每小時掃描
+## GitHub Pages 與每日發布
 
 推送至 `main` 時，[部署流程](.github/workflows/deploy.yml) 會執行 `bun install --frozen-lockfile`、`bun test` 與 `bun run build`。全部通過後，GitHub Pages 只會發布 `dist/`。在 Settings → Pages 將 Source 設為 GitHub Actions。
 
-[掃描流程](.github/workflows/scan.yml) 排定於每小時整點（UTC，`0 * * * *`）執行。尚未設定權杖時，流程會顯示通知並成功結束。啟用方式如下。
-
-1. 前往 [Settings → Secrets and variables → Actions](https://github.com/dylan-311220/taiwan-threads-food-map/settings/secrets/actions)，選擇 **New repository secret**。
-2. 名稱填入 `THREADS_ACCESS_TOKEN`，值填入具備上述查詢權限的 Threads API 存取權杖。只填權杖本身，省略 `Bearer` 前綴。
-3. 等待下次排程，或在 [Actions → Scan Threads](https://github.com/dylan-311220/taiwan-threads-food-map/actions/workflows/scan.yml) 選擇 **Run workflow**，指定 `main`。
-
-掃描與手動觸發會依序執行。只有 `data/shops.json` 變更時，流程才會提交這個檔案並觸發部署。若部分來源失敗，流程會先保存成功匯入的資料，再回報失敗。排程使用 Actions 快取記錄各來源的掃描時段與待重試時段。快取失效時會從最近一小時重新開始。公開儲存庫的快取可被分支讀取，歷史回補請使用本機的私有掃描目錄，避免暫存貼文進入快取。
+每日掃描由 Muse 在本機執行，詳細步驟見 [AGENTS.md](AGENTS.md)。`bun run publish` 檢查地圖與候補兩份資料，任一檔案有變更就會在測試通過後提交並推送。摘要的 `before`、`after`、`added`、`updated` 指地圖資料，`pending` 是目前候補家數。`bun run publish -- --dry-run` 可預覽變更。發布指令不會重新掃描貼文。

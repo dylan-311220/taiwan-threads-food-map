@@ -74,6 +74,8 @@ try {
   for (const [width, height] of [[1366, 800], [390, 844]]) {
     await check("我的美食路線 " + width, checkRoutes, width, height);
     await check("縣市順序、鄉鎮市區、空結果與全台概覽 " + width, async p => {
+      assert.equal(await p.textContent("#shop-total"), data.shops.length.toLocaleString("zh-TW"));
+      assert.ok((await p.textContent("#about"))?.includes("至少 2 次才會上圖"));
       assert.equal(await p.textContent("#county-total"), "13");
       assert.equal(await p.textContent("#open-counties"), openCounties.join("、"));
       if (width < 900) await p.click("#filter-toggle");
@@ -135,7 +137,7 @@ try {
       await p.click("#category-toggle");
       await checkDesktopPanel(p, "category");
       assert.ok(await p.isHidden("#town-panel"));
-      await p.getByRole("button", { name: "牛肉麵", exact: true }).click();
+      await p.getByRole("button", { name: "拉麵", exact: true }).click();
       await checkDesktopPanel(p, "category");
       const category = await resultCount(p);
       assert.ok(category > 0 && category < town);
@@ -146,6 +148,9 @@ try {
       await p.keyboard.press("3");
       await checkDesktopPanel(p, "advanced");
       const advanced = await resultCount(p);
+      const expected = data.shops.filter(s => s.county === "台北市" && s.township === "信義區" &&
+        s.categories.includes("拉麵") && (rankingStats(s)?.mentions ?? 0) >= 3);
+      assert.equal(advanced, expected.length);
       assert.ok(advanced > 0 && advanced < category);
       await p.click("#reset");
       assert.equal(await resultCount(p), total);
@@ -222,7 +227,8 @@ try {
     assert.equal(await p.locator(".popup h3").innerText(), first);
     assert.equal(await p.locator(".selected h3").innerText(), first);
     assert.ok(await p.locator(".food-marker[tabindex='0']").count() < 20);
-    await p.fill("#keyword", "善化");
+    await p.fill("#keyword", "福順牛肉湯");
+    assert.equal(await p.locator(".shop-card h3").innerText(), "福順牛肉湯");
     await p.waitForSelector(".popup", { state: "detached" });
     assert.equal(await p.locator(".selected").count(), 0);
     assert.doesNotMatch(await p.innerText("#area"), /板橋/);
@@ -277,9 +283,10 @@ try {
     assert.equal(await p.textContent("#mentions-total"), total.toLocaleString("zh-TW"));
     await p.clock.setFixedTime(new Date(data.updatedAt));
     await p.selectOption("#county", "高雄市");
-    assert.equal(await p.locator(".mentions-tag", { hasText: "來源待確認" }).count(), 24);
+    const provisional = data.shops.filter(s => s.county === "高雄市" && !rankingStats(s)).length;
+    assert.equal(await p.locator(".mentions-tag", { hasText: "來源待確認" }).count(), provisional);
     await p.selectOption("#sort", "likes");
-    assert.equal(await p.locator(".mentions-tag").last().innerText(), "來源待確認");
+    if (provisional) assert.equal(await p.locator(".mentions-tag").last().innerText(), "來源待確認");
     await p.click("#advanced-toggle");
     await p.fill("#likes", "1900");
     await p.selectOption("#recency", "7");

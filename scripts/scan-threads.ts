@@ -6,12 +6,12 @@
  * 貼文及留言均可提供 shopNames（字串陣列）以指定店名。留言可沿用貼文地區。
  * 一篇貼文或一則留言對同店計一次。留言 ID 必須穩定，支援局部重掃。
  */
-import { Database } from "bun:sqlite";
-import { mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import type { Database } from "bun:sqlite";
+import { openStoreLock, readStoreUnderLock, saveStore } from "./shop-store";
 import { resolve } from "node:path";
 import { createHash } from "node:crypto";
 import { parseArgs } from "node:util";
-import { nameKey, parseShopData, threadUrl, timestamp, type Shop, type ShopData, type Source } from "../src/model";
+import { nameKey, threadUrl, timestamp, type Shop, type ShopData, type Source } from "../src/model";
 import { openCounties } from "../src/townships";
 import { initializeBaselines, setLikes } from "./baselines";
 import { markerPosition, type Region } from "./geography";
@@ -100,10 +100,7 @@ export function mergePosts(data: ShopData, input: RawPost[]) {
 }
 
 function openState(dir: string) {
-  const stateDir = resolve(dir, ".scan-state");
-  mkdirSync(stateDir, { recursive: true });
-  const db = new Database(resolve(stateDir, "scan.sqlite"));
-  db.exec("PRAGMA busy_timeout = 5000");
+  const db = openStoreLock(dir);
   db.exec("CREATE TABLE IF NOT EXISTS backfill (account TEXT PRIMARY KEY, cursor TEXT NOT NULL)");
   db.exec("CREATE TABLE IF NOT EXISTS staged (account TEXT NOT NULL, posts TEXT NOT NULL)");
   db.exec("CREATE TABLE IF NOT EXISTS schedule (source TEXT PRIMARY KEY, until INTEGER NOT NULL)");
@@ -128,29 +125,11 @@ function saveBatch(db: Database, dir: string, posts: RawPost[], checkpoint?: Che
     if (checkpoint && savedCursor(db, checkpoint.account) !== checkpoint.current)
       throw new Error("另一個回補程序已更新此帳號的進度，請重新執行。");
 
-    const output = resolve(dir, "shops.json");
-    const raw = JSON.parse(readFileSync(output, "utf8"));
-    const stored = JSON.stringify(raw);
-    const data = parseShopData(raw);
-    const before = JSON.stringify(data);
-    const matched = mergePosts(data, posts);
-    const changed = matched > 0 && JSON.stringify(data) !== before;
-    if (changed) {
-      const latest = posts.flatMap(p => [p, ...(p.comments ?? [])])
-        .reduce((time, item) => Math.max(time, timestamp(item.timestamp)), timestamp(data.updatedAt));
-      data.updatedAt = new Date(latest).toISOString();
-    }
-    // 單純移除舊欄位時保留原有的資料更新時間。
-    if (changed || before !== stored) {
-      parseShopData(data);
-      const temp = output + "." + process.pid + ".tmp";
-      try {
-        writeFileSync(temp, JSON.stringify(data, null, 2) + "\n");
-        renameSync(temp, output);
-      } finally {
-        rmSync(temp, { force: true });
-      }
-    }
+    const store = readStoreUnderLock(dir);
+    const matched = mergePosts(store.data, posts);
+    const latest = matched ? posts.flatMap(p => [p, ...(p.comments ?? [])])
+      .reduce((time, item) => Math.max(time, timestamp(item.timestamp)), 0) : 0;
+    saveStore(store, latest);
 
     if (checkpoint?.complete) {
       db.run("DELETE FROM staged WHERE account = ?", [checkpoint.account]);

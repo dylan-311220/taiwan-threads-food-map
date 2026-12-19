@@ -1,7 +1,8 @@
 import { mkdirSync, renameSync, rmSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { parseArgs } from "node:util";
-import { parseShopData, timestamp, type Shop } from "../src/model";
+import { readStore } from "./shop-store";
+import { timestamp, type Shop } from "../src/model";
 import type { County } from "../src/townships";
 import { regionSignals } from "./regions";
 import { parsePost, type RawMention, type RawPost } from "./posts";
@@ -142,10 +143,10 @@ if (import.meta.main) {
     if (!values.input) throw new Error("用法：bun run prep -- --input <dir> [--hours 24] [--now <ISO>] [--out <file>] [--summary <file>]");
     const out = resolve(values.out);
     const summaryPath = resolve(values.summary);
-    const data = resolve(import.meta.dir, "../data/shops.json");
-    if (new Set([out, summaryPath, data]).size !== 3) throw new Error("輸出檔及 shops.json 不能同名。");
-    const dumps = readDumps(resolve(values.input), [out, summaryPath, data]);
-    const shops = parseShopData(await Bun.file(data).json()).shops;
+    const { files, data: { shops } } = readStore(resolve(import.meta.dir, "../data"));
+    const excluded = [out, summaryPath, ...files.map(file => file.path)];
+    if (new Set(excluded).size !== excluded.length) throw new Error("輸出檔及店家資料檔不能同名。");
+    const dumps = readDumps(resolve(values.input), excluded);
     const now = values.now === undefined ? Date.now() : timestamp(values.now, "--now");
     const { raw, summary } = prepare(dumps, shops, now, Number(values.hours));
     for (const [path, value] of [[out, raw], [summaryPath, summary]] as const) {

@@ -1,11 +1,13 @@
 import { cp, lstat, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { existsSync, renameSync } from "node:fs";
 import { join } from "node:path";
+import { mapEligible } from "./shop-store";
 import { parseShopData } from "../src/model";
 
 export async function build(root = join(import.meta.dir, "..")) {
   const json = await readFile(join(root, "data/shops.json"), "utf8");
   const data = parseShopData(JSON.parse(json));
+  if (!data.shops.every(mapEligible)) throw new Error("地圖只收錄提及至少 2 次的店家。");
   const staging = await mkdtemp(join(root, ".build-"));
   const outdir = join(staging, "next");
   const dist = join(root, "dist");

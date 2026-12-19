@@ -12,10 +12,16 @@ const queries = ["台南美食"];
 const account = "zeke_6973";
 let dir: string;
 const shopsFile = () => Bun.file(join(dir, "shops.json"));
-const readData = (): Promise<ShopData> => shopsFile().json();
+const pendingFile = () => Bun.file(join(dir, "pending-shops.json"));
+const readData = async (): Promise<ShopData> => {
+  const data = await shopsFile().json();
+  data.shops.push(...(await pendingFile().json()).shops);
+  return data;
+};
 
 beforeEach(async () => {
   dir = await mkdtemp(join(tmpdir(), "threads-scan-"));
+  await Bun.write(pendingFile(), JSON.stringify({ updatedAt: feed.old.timestamp, shops: [] }));
   await Bun.write(shopsFile(), JSON.stringify({ updatedAt: feed.old.timestamp, shops: [] }));
 });
 afterEach(() => rm(dir, { recursive: true, force: true }));
@@ -261,17 +267,19 @@ test("手動匯入重播、反向及全新目錄寫出相同 JSON，錯誤輸入
   const initial = await shopsFile().text();
   await Bun.write(input, JSON.stringify(posts));
   await scan({ dir, queries });
-  const first = await shopsFile().text();
+  const snapshot = () => Promise.all([shopsFile().text(), pendingFile().text()]);
+  const first = await snapshot();
   expect((await readData()).shops.map(s => s.mentions)).toEqual([2,1]);
   await Bun.write(input, JSON.stringify(posts.reverse()));
   await scan({ dir, queries });
-  expect(await shopsFile().text()).toBe(first);
+  expect(await snapshot()).toEqual(first);
   await Bun.write(shopsFile(), initial);
+  await Bun.write(pendingFile(), initial);
   await scan({ dir, queries });
-  expect(await shopsFile().text()).toBe(first);
+  expect(await snapshot()).toEqual(first);
   await Bun.write(input, JSON.stringify([{ ...posts[0], author: "@zeke_6973" }]));
   await expect(scan({ dir, queries })).rejects.toThrow("作者");
-  expect(await shopsFile().text()).toBe(first);
+  expect(await snapshot()).toEqual(first);
 });
 
 test("P3-03 API 拒絕數字時間戳且其餘貼文照常寫入", async () => {
@@ -281,4 +289,31 @@ test("P3-03 API 拒絕數字時間戳且其餘貼文照常寫入", async () => {
   });
   await expect(scan({ dir, client, queries, now })).rejects.toThrow(/question.*timestamp/);
   expect((await readData()).shops[0].mentions).toBe(2);
+});
+
+test("候補升級寫檔中斷後，重掃會完成搬移且不重複計數", async () => {
+  const input = Bun.file(join(dir, "raw-posts.json"));
+  const post = { ...feed.shared, url: feed.shared.permalink, author: feed.shared.username, likes: 7 };
+  await Bun.write(input, JSON.stringify([post]));
+  await scan({ dir, queries });
+  const before = { map: await shopsFile().text(), pending: await pendingFile().text() };
+  expect(JSON.parse(before.pending).shops[0].mentions).toBe(1);
+  await Bun.write(input, JSON.stringify([{ ...post, comments: [feed.sharedReply] }]));
+  await scan({ dir, queries });
+  const after = { map: await shopsFile().text(), pending: await pendingFile().text() };
+  expect(JSON.parse(after.map).shops[0]).toMatchObject({ mentions: 2, totalLikes: 7 });
+  expect(JSON.parse(after.pending).shops).toEqual([]);
+
+  for (const mapAlreadyReplaced of [false, true]) {
+    await Bun.write(pendingFile(), before.pending);
+    await Bun.write(join(dir, ".scan-state/pending.ready"), after.pending);
+    if (!mapAlreadyReplaced) {
+      await Bun.write(shopsFile(), before.map);
+      await Bun.write(join(dir, ".scan-state/shops.next"), after.map);
+    }
+    await scan({ dir, queries });
+    expect(await shopsFile().text()).toBe(after.map);
+    expect(await pendingFile().text()).toBe(after.pending);
+    expect(await Bun.file(join(dir, ".scan-state/pending.ready")).exists()).toBe(false);
+  }
 });

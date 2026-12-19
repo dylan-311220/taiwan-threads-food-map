@@ -1,5 +1,6 @@
 import { expect, test } from "bun:test";
-import seed from "../data/shops.json";
+import published from "../data/shops.json";
+import pending from "../data/pending-shops.json";
 import snapshot from "./fixtures/seed-shops.json";
 import { countyOnly, mapsUrl, parseShopData, rankingStats, threadUrl, type ShopData } from "../src/model";
 import { migrateSeeds } from "./baselines";
@@ -7,6 +8,7 @@ import { insideTownship, markerPosition } from "./geography";
 import { openCounties, otherCounties, townships } from "../src/townships";
 import { mergePosts } from "./scan-threads";
 
+const seed = { ...published, shops: [...published.shops, ...pending.shops] };
 const dataset = () => parseShopData(structuredClone(seed));
 
 test("13 個開放縣市依地理順序排列，249 個行政區中心均通過區界及店家驗證", () => {
@@ -31,7 +33,13 @@ test("13 個開放縣市依地理順序排列，249 個行政區中心均通過�
   for (const county of otherCounties) expect(() => validate(county, "東區")).toThrow("county");
 });
 
-test("shops.json 的店家和來源都沒有圖片欄位或圖片網址", () => {
+test("地圖只含至少兩次提及的店家，候補與地圖沒有重複 ID、店名或別名", () => {
+  expect(published.shops.every(shop => shop.mentions >= 2)).toBe(true);
+  expect(pending.shops.every(shop => shop.mentions === 1)).toBe(true);
+  expect(dataset().shops).toHaveLength(published.shops.length + pending.shops.length);
+});
+
+test("地圖及候補的店家和來源都沒有圖片欄位或圖片網址", () => {
   for (const shop of seed.shops) {
     for (const row of [shop, ...shop.sources]) {
       expect(Object.keys(row).join(" ")).not.toMatch(/image|photo|picture|thumbnail|media|img/i);
@@ -51,8 +59,7 @@ test("舊快照可載入，捨棄店家及來源中的媒體欄位", () => {
 
 test("P2-15 真實資料逐店核對統計、來源與位置", () => {
   const { shops } = dataset();
-  expect(shops.length).toBeGreaterThanOrEqual(203);
-  expect(shops.filter(s => s.sources.some(t => t.provisional))).toHaveLength(24);
+  expect(shops.length).toBeGreaterThanOrEqual(snapshot.shops.length);
   for (const s of shops) {
     expect(s.sources.reduce((n, t) => n + (t.unverified ?? 0) + t.mentionIds!.length,
       s.unallocatedMentions ?? 0)).toBe(s.mentions);

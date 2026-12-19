@@ -1,3 +1,4 @@
+import { readStore } from "./shop-store";
 import { spawn } from "node:child_process";
 import { readFileSync, realpathSync } from "node:fs";
 import { basename, resolve } from "node:path";
@@ -6,6 +7,7 @@ import { parseShopData, type Shop, type ShopData } from "../src/model";
 
 const root = resolve(import.meta.dir, "..");
 const file = "data/shops.json";
+const targets = [file, "data/pending-shops.json"];
 const pages = "https://dylan-311220.github.io/taiwan-threads-food-map/data/shops.json";
 
 function command(args: string[], capture = false) {
@@ -95,7 +97,7 @@ export async function restartServer(project = root, port = 8090) {
 
 async function publish() {
   // 測試沒通過時尚未讀取資料，不把未檢查誤報成「沒有變更」。
-  let diff: ({ changed: boolean } & ReturnType<typeof changes>) | undefined;
+  let diff: ({ changed: boolean; pending: number } & ReturnType<typeof changes>) | undefined;
   let deployed = false;
   let localServer = false;
   try {
@@ -105,20 +107,20 @@ async function publish() {
       options: { "dry-run": { type: "boolean" } },
     });
     command([process.execPath, "test"]);
-    const status = command(["git", "status", "--porcelain", "--", file], true);
+    const status = command(["git", "status", "--porcelain", "--", ...targets], true);
     const before = parseShopData(JSON.parse(command(["git", "show", "HEAD:" + file], true)));
-    const snapshot = readFileSync(resolve(root, file), "utf8");
-    const data = parseShopData(JSON.parse(snapshot));
-    diff = { changed: !!status, ...changes(before.shops, data.shops) };
+    const { files } = readStore(resolve(root, "data"));
+    const data = files[0].data;
+    diff = { changed: !!status, pending: files[1].data.shops.length, ...changes(before.shops, data.shops) };
     if (!status || values["dry-run"]) return;
 
     if (command(["git", "branch", "--show-current"], true) !== "main")
       throw new Error("每日發布只能在 main 執行。");
     command([process.execPath, "run", "build"]);
     command([process.execPath, "run", "test:ui"]);
-    if (readFileSync(resolve(root, file), "utf8") !== snapshot)
-      throw new Error("測試期間 shops.json 有變更，請重新發布。");
-    command(["git", "commit", "--only", "-m", "Update shop data from Threads (daily scan)", "--", file]);
+    if (files.some(({ path, text }) => readFileSync(path, "utf8") !== text))
+      throw new Error("測試期間店家資料有變更，請重新發布。");
+    command(["git", "commit", "--only", "-m", "Update shop data from Threads (daily scan)", "--", ...targets]);
     command(["git", "push", "origin", "main"]);
     await waitForDeployment(data);
     deployed = true;
@@ -128,7 +130,7 @@ async function publish() {
     console.error("發布失敗：", error instanceof Error ? error.message : String(error));
     process.exitCode = 1;
   } finally {
-    const unchecked = { changed: null, before: null, after: null, added: [], updated: [] };
+    const unchecked = { changed: null, pending: null, before: null, after: null, added: [], updated: [] };
     console.log(JSON.stringify({ ...(diff ?? unchecked), deployed, localServer }));
   }
 }

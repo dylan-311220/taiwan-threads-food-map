@@ -2,13 +2,15 @@ import { expect, test } from "bun:test";
 import { cpSync, mkdirSync, mkdtempSync, rmSync, symlinkSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
-import seed from "../data/shops.json";
+import published from "../data/shops.json";
+import pending from "../data/pending-shops.json";
 import { parseShopData } from "../src/model";
 import { otherCounties, townships } from "../src/townships";
 import { prepare } from "./prep-raw-posts";
 import { mergePosts } from "./scan-threads";
 import { readDumps } from "./threads-dumps";
 
+const seed = { ...published, shops: [...published.shops, ...pending.shops] };
 const now = "2026-12-12T04:00:00Z";
 const shops = parseShopData(structuredClone(seed)).shops;
 const fixtures = resolve(import.meta.dir, "fixtures/prep");
@@ -356,7 +358,7 @@ test("CLI：在隔離目錄執行 prep、scan 及重掃，只更新店家副本"
   const tmp = mkdtempSync(join(tmpdir(), "prep-scan-"));
   try {
     mkdirSync(join(tmp, "data"));
-    for (const path of ["package.json", "data/shops.json", "scripts"])
+    for (const path of ["package.json", "data/shops.json", "data/pending-shops.json", "scripts"])
       cpSync(join(root, path), join(tmp, path), { recursive: true });
     for (const path of ["src", "node_modules"]) symlinkSync(join(root, path), join(tmp, path));
     const run = (...args: string[]) => {
@@ -371,12 +373,37 @@ test("CLI：在隔離目錄執行 prep、scan 及重掃，只更新店家副本"
     const file = join(tmp, "data/shops.json");
     const first = await Bun.file(file).text();
     const data = parseShopData(JSON.parse(first));
-    expect(data.shops).toHaveLength(shops.length + 1);
-    expect(data.shops.at(-1)).toMatchObject({ name: "測試小巷牛肉湯", county: "台南市", township: "善化區", totalLikes: 1231 });
+    expect(data.shops).toHaveLength(published.shops.length);
+    const waiting = Bun.file(join(tmp, "data/pending-shops.json"));
+    const initial = await waiting.text();
+    const candidates = parseShopData(JSON.parse(initial));
+    expect(candidates.shops).toHaveLength(pending.shops.length + 1);
+    const candidate = candidates.shops.at(-1)!;
+    expect(candidate).toMatchObject({ name: "測試小巷牛肉湯", county: "台南市", township: "善化區", totalLikes: 1231 });
     const known = data.shops.find(s => s.name === "小陳牛肉麵")!;
     expect(known.sources.at(-1)?.mentionIds).toEqual(["post", "reply:b"]);
     run("scan");
     expect(await Bun.file(file).text()).toBe(first);
+    expect(await waiting.text()).toBe(initial);
+
+    candidate.aliases = ["小巷測試分店"];
+    await Bun.write(waiting, JSON.stringify(candidates));
+    const input = join(tmp, "input");
+    mkdirSync(input);
+    for (const [id, name, mentions] of [["second", candidate.aliases[0], 2], ["third", candidate.name, 3]] as const) {
+      await Bun.write(join(input, "posts.json"), JSON.stringify([{ ...post(id, "台南市善化區推薦" + name), likes: 9 }]));
+      run("prep", "--", "--input", input, "--now", now);
+      expect((await Bun.file(join(tmp, "data/raw-posts.json")).json())[0].shopNames).toEqual([candidate.name]);
+      run("scan");
+      const promoted = parseShopData(await Bun.file(file).json()).shops.filter(s => s.id === candidate.id);
+      expect(promoted).toHaveLength(1);
+      expect(promoted[0]).toMatchObject({ aliases: candidate.aliases, mentions, totalLikes: 1231 + 9 * (mentions - 1) });
+      expect(promoted[0].sources[0]).toEqual(candidate.sources[0]);
+      expect(parseShopData(await waiting.json()).shops.some(s => s.id === candidate.id)).toBe(false);
+      const saved = await Bun.file(file).text();
+      run("scan");
+      expect(await Bun.file(file).text()).toBe(saved);
+    }
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }

@@ -16,10 +16,11 @@ FIX-REPORT.md
 UX-CRITIQUE.md
 docs/ux/
 
-# Only the published shop list belongs in Git. This also excludes raw posts,
+# Only the published and pending shop lists belongs in Git. This also excludes raw posts,
 # .scan.lock, .scan-state/ and temporary files produced by the scanner.
 /data/*
 !/data/shops.json
+!/data/pending-shops.json
 /prep-summary.json
 *.sqlite*
 *.db

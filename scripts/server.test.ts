@@ -16,6 +16,7 @@ test("P2-13、P2-15 開發伺服器重建期間仍可讀取上一版，且僅發
     await put("public/index.html", "v1");
     await put("public/backup.db");
     await put("data/scan.sqlite");
+    await put("data/pending-shops.json");
     await put("data/raw-posts.json", "[]");
     await mkdir(join(project, "public/assets/food"), { recursive: true });
     await put("public/assets/food/old.webp");

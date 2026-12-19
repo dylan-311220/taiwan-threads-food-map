@@ -4,7 +4,7 @@ Guidance for AI coding agents (Codex, Antigravity/agy, Muse, etc.) working in th
 
 ## What this project is
 
-A pure-frontend Taiwan food map built from Threads food posts. TypeScript + Bun, Leaflet + OpenStreetMap, no backend. All shop data lives in `data/shops.json`; `bun run build` produces a static `dist/` deployed to GitHub Pages (https://dylan-311220.github.io/taiwan-threads-food-map/). A local Bun server (`serve.ts`, port 8090) serves the same build on the owner's machine (dylan-playground) behind Tailscale Serve.
+A pure-frontend Taiwan food map built from Threads food posts. TypeScript + Bun, Leaflet + OpenStreetMap, no backend. Published shop data lives in `data/shops.json`; `bun run build` produces a static `dist/` deployed to GitHub Pages (https://dylan-311220.github.io/taiwan-threads-food-map/). A local Bun server (`serve.ts`, port 8090) serves the same build on the owner's machine (dylan-playground) behind Tailscale Serve.
 
 The 13 open regions in UI order are 基隆市、台北市、新北市、桃園市、新竹市、新竹縣、台中市、彰化縣、南投縣、台南市、高雄市、花蓮縣、台東縣. 員林市 is a township-level city in 彰化縣. The remaining nine counties render as 開發中 (in development).
 
@@ -16,6 +16,7 @@ The 13 open regions in UI order are 基隆市、台北市、新北市、桃園�
 4. **Provisional data stays flagged.** Sources with unconfirmed district/placement carry `provisional: true` and are excluded from headline stats and nearby results until verified. Never silently promote provisional data.
 5. **Shop names are plain text.** Only the popup's 「Google 地圖搜尋」 button links out (Google Maps search with county + township in the query). Do not turn shop names into links.
 6. **No secrets in the repo.** `THREADS_ACCESS_TOKEN` and any credentials stay in environment/secret storage, never committed. The official Threads API path in the scan script is dormant; do not revive it or add GitHub Actions scanning unless the owner asks.
+7. **Map threshold.** Only shops with `mentions >= 2` belong in `data/shops.json`. Track one-mention shops in `data/pending-shops.json` in Git, never in `dist/`. Prep matches exact names and aliases across both files. Scan merges both catalogs under the same write lock, dedupes mentions and likes, then moves the entire record to the map at the second mention. Preserve IDs, sources, baselines, aliases and provisional flags. Each county/name or alias and each ID must belong to just one shop across both files.
 
 ## Data pipeline
 
@@ -59,7 +60,7 @@ Muse runs daily at 12:00 Asia/Taipei. Fetch dumps → prep → read summary → 
 
 ### Publish
 
-`bun run publish` runs `bun test`, checks only `data/shops.json`, and compares shop IDs and contents against pre-commit `git show HEAD:data/shops.json`. No changes means exit 0 with `changed:false`. `bun run publish -- --dry-run` stops after tests and the diff. For changes, publish builds, runs the UI checks, commits only that file, then pushes `origin main`. The push triggers `.github/workflows/deploy.yml`. There is no scheduled GitHub Actions scan.
+`bun run publish` runs `bun test`, checks both shop files, reports the candidate count in `pending`, and compares published shop IDs and contents against pre-commit `git show HEAD:data/shops.json`. No changes means exit 0 with `changed:false`. `bun run publish -- --dry-run` stops after tests and the diff. For changes, publish builds, runs the UI checks, commits only the two shop files (including pending-only changes), then pushes `origin main`. The push triggers `.github/workflows/deploy.yml`. There is no scheduled GitHub Actions scan.
 
 Publish checks the Pages JSON count and contents for up to five minutes, including updates with unchanged counts. It uses Linux `/proc` and `lsof` on dylan-playground to restart only this project's `bun serve.ts` on 8090 and verify HTTP 200. `deployed` and `localServer` are true only for completed checks. Progress and errors go to stderr. A nonzero exit after commit needs investigation of the push, deployment or local restart even if the working tree is now clean.
 
@@ -90,5 +91,7 @@ Publish checks the Pages JSON count and contents for up to five minutes, includi
 - `scripts/scan-threads.ts` — ingestion, dedupe, special accounts
 - `scripts/publish-scan.ts` — daily data checks, commit, push and deployment verification
 - `scripts/check-ui.ts` — Playwright UI regression checks
-- `data/shops.json` — the dataset (single source of truth)
+- `data/shops.json` — published shops with at least two mentions
+- `data/pending-shops.json` — one-mention candidates used by prep and scan
+- `scripts/shop-store.ts` — validation and partitioning of both shop files
 - `SPEC.md` — original product spec
