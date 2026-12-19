@@ -1,3 +1,4 @@
+import type { StopSnapshot } from "./routes";
 import L from "leaflet";
 import { icon } from "./icons";
 import { countyOnly, escapeHtml as esc, mapsUrl, rankingStats, type Shop } from "./model";
@@ -135,11 +136,13 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
     repaint();
   }
 
-  function single(shop: Shop, tier: string, size: number, order?: number) {
+  function single(shop: Shop | StopSnapshot, tier: string, size: number, order?: number) {
     const marker = L.marker([shop.lat,shop.lng], { title: order ? order + ". " + shop.name : shop.name, alt: shop.name,
       zIndexOffset: order ? 2000 : 0, icon: L.divIcon({
       className: order ? "route-stop" : "food-marker " + tier, html: order ? String(order) : icon("utensils"), iconSize: [size,size], iconAnchor: [size/2,size/2]
-    }) }).bindPopup(() => popup(shop), popupOptions());
+    }) });
+    if (!("id" in shop)) return marker.bindPopup(() => esc(shop.name) + "（未上圖）", popupOptions());
+    marker.bindPopup(() => popup(shop), popupOptions());
     marker.on("popupopen", () => {
       selected = shop;
       area.textContent = countyOnly(shop) ? shop.county + " · 位置待確認" : shop.county + " · " + shop.township;
@@ -304,18 +307,22 @@ export function createFoodMap(onSelection: (id: string | null, restoreFocus: boo
   document.addEventListener("keydown", e => { if (e.key === "Escape" && shell.classList.contains("expanded")) { setExpanded(false); expand.focus(); } });
   resize();
   return {
-    showRoute(shops: Shop[]) {
+    showRoute(route: (Shop | StopSnapshot | undefined)[]) {
       clearSelection();
       map.stop();
       routeLayers.clearLayers();
       stops.clear();
-      if (!shops.length) return;
+      const located = route.flatMap((shop, i) => shop ? [{ shop, order: i + 1 }] : []);
+      if (!located.length) return;
       resize();
-      const points = shops.map((s): L.LatLngTuple => [s.lat, s.lng]);
+      const points = located.map(({ shop }): L.LatLngTuple => [shop.lat, shop.lng]);
       if (points.length > 1) L.polyline(points, {
         className: "route-line", color: "#4731ac", weight: 5, interactive: false
       }).addTo(routeLayers);
-      shops.forEach((shop, i) => stops.set(shop.id, single(shop, "", 44, i + 1).addTo(routeLayers)));
+      for (const { shop, order } of located) {
+        const marker = single(shop, "", 44, order).addTo(routeLayers);
+        if ("id" in shop) stops.set(shop.id, marker);
+      }
       const short = map.getSize().y < 240;
       map.flyToBounds(L.latLngBounds(points), {
         maxZoom: 17, paddingTopLeft: short ? [120, 26] : [42, 92],

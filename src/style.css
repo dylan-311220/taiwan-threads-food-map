@@ -355,6 +355,7 @@ body:has(.credits) { height:auto; overflow:auto }
 #routes button[aria-pressed] { font-size:16px; background:var(--field) }
 #routes button[aria-pressed=true] { background:#4731ac; color:white }
 #routes button:disabled { opacity:.35 }
+#routes button:first-child:disabled { opacity:1; color:var(--soft); cursor:default }
 #route-options { display:grid; gap:6px; margin-top:12px }
 #route-options button { background:var(--field); overflow-wrap:anywhere }
 .route-stop { display:grid; place-items:center; color:white; font:bold 15px var(--sans); background:radial-gradient(circle,#4731ac 49%,white 51% 57%,transparent 59%) }

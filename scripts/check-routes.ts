@@ -1,3 +1,4 @@
+import seed from "../data/shops.json";
 import assert from "node:assert/strict";
 import type { Page } from "playwright-core";
 
@@ -33,6 +34,22 @@ export async function checkRoutes(p: Page) {
     })));
   }
   await verify();
+  // 只在下一次載入模擬第二家店下圖，重存後再使用真實清單。
+  const id = await cards.nth(1).locator(".add-route").getAttribute("data-shop");
+  await p.route("**/data/shops.json", route => route.fulfill({
+    json: { ...seed, shops: seed.shops.filter(shop => shop.id !== id) }
+  }), { times: 1 });
+  await p.reload();
+  await p.click("#routes-open");
+  assert.deepEqual(await rows.allTextContents(), [ordered[0] + "（未上圖）", ordered[1]]);
+  assert.ok(await rows.first().isDisabled());
+  assert.deepEqual(await markers.allTextContents(), ["1", "2"]);
+  await line.waitFor({ state: "visible" });
+  await p.getByRole("button", { name: "下移" + second + "（未上圖）" }).click();
+  await p.reload();
+  await p.click("#routes-open");
+  assert.deepEqual(await rows.allTextContents(), ["1. " + first, "2. " + second]);
+  await p.getByRole("button", { name: "上移" + second, exact: true }).click();
   await p.reload();
   await p.waitForSelector("#routes-open:enabled");
   assert.ok(await p.isHidden("#routes-panel"));
@@ -84,7 +101,9 @@ export async function checkRouteStorage(p: Page) {
   }, id);
   await p.reload();
   await p.click("#routes-open");
-  assert.deepEqual(await p.locator(".route-stop").allTextContents(), ["1"]);
+  assert.deepEqual(await p.locator(".route-stop").allTextContents(), ["2"]);
+  assert.ok(await p.getByText("1. 未上圖店家（missing）", { exact: true }).isDisabled());
+  assert.equal(await p.locator(".route-line").count(), 0);
   let message = "";
   p.once("dialog", async d => { message = d.message(); await d.dismiss(); });
   await p.click("#route-new");

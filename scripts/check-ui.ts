@@ -70,7 +70,7 @@ async function checkDesktopPanel(page: Page, name: string) {
 }
 
 try {
-  await check("路線儲存復原、失效店家與上限提示", checkRouteStorage);
+  await check("路線儲存復原、未上圖店家與上限提示", checkRouteStorage);
   for (const [width, height] of [[1366, 800], [390, 844]]) {
     await check("我的美食路線 " + width, checkRoutes, width, height);
     await check("縣市順序、鄉鎮市區、空結果與全台概覽 " + width, async p => {

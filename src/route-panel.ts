@@ -1,6 +1,6 @@
 import type { createFoodMap } from "./map";
 import type { Shop } from "./model";
-import { addStop, createRoute, loadRoutes, moveStop, routeLimit, saveRoutes, type FoodRoute } from "./routes";
+import { addStop, createRoute, loadRoutes, moveStop, removeStop, routeLimit, saveRoutes, type FoodRoute } from "./routes";
 
 function button(text: string, action: () => void, label?: string) {
   const el = document.createElement("button");
@@ -12,7 +12,7 @@ function button(text: string, action: () => void, label?: string) {
 
 export function setupRoutes(shops: Shop[], map: ReturnType<typeof createFoodMap>) {
   const byId = new Map(shops.map(shop => [shop.id, shop]));
-  const routes = loadRoutes(new Set(byId.keys()));
+  const routes = loadRoutes(byId);
   const list = document.getElementById("list-panel")!;
   const panel = document.getElementById("routes-panel")!;
   const content = document.getElementById("routes")!;
@@ -47,33 +47,37 @@ export function setupRoutes(shops: Shop[], map: ReturnType<typeof createFoodMap>
       section.append(header);
       if (!route.shopIds.length) section.append("尚未加入店家");
       route.shopIds.forEach((id, index) => {
-        const shop = byId.get(id)!;
+        const shop = byId.get(id);
+        const saved = route.snapshots[id];
+        const name = shop?.name ?? (saved ? `${saved.name}（未上圖）` : `未上圖店家（${id}）`);
         const row = document.createElement("div");
-        const locate = button(`${index + 1}. ${shop.name}`, () => {
+        const locate = button(`${index + 1}. ${name}`, () => {
+          if (!shop) return;
           if (active !== route) {
             active = route;
             render();
           }
           map.locate(shop);
         });
+        locate.disabled = !shop;
         const move = (delta: -1 | 1) => {
           moveStop(route, index, delta);
           active = route;
           save();
         };
-        const up = button("↑", () => move(-1), "上移" + shop.name);
-        const down = button("↓", () => move(1), "下移" + shop.name);
+        const up = button("↑", () => move(-1), "上移" + name);
+        const down = button("↓", () => move(1), "下移" + name);
         up.disabled = index === 0;
         down.disabled = index === route.shopIds.length - 1;
         row.append(locate, up, down, button("移除", () => {
-          route.shopIds.splice(index, 1);
+          removeStop(route, index);
           save();
-        }, "移除" + shop.name));
+        }, "移除" + name));
         section.append(row);
       });
       content.append(section);
     }
-    map.showRoute(active?.shopIds.map(id => byId.get(id)!) ?? []);
+    map.showRoute(active ? active.shopIds.map(id => byId.get(id) ?? active.snapshots[id]) : []);
   }
 
   function save() {
@@ -81,13 +85,13 @@ export function setupRoutes(shops: Shop[], map: ReturnType<typeof createFoodMap>
     if (!panel.hidden) render();
   }
 
-  function create(id?: string) {
+  function create(shop?: Shop) {
     if (routes.length >= routeLimit) return alert("最多只能建立 5 條路線，無法再新增。");
     const name = prompt("輸入路線名稱");
     if (name === null) return;
     const route = createRoute(routes, name);
     if (!route) return alert("請輸入路線名稱。");
-    if (id) addStop(route, id);
+    if (shop) addStop(route, shop);
     active = route;
     picker.close();
     save();
@@ -112,14 +116,15 @@ export function setupRoutes(shops: Shop[], map: ReturnType<typeof createFoodMap>
   // Leaflet stops popup clicks before they bubble to the document.
   document.addEventListener("click", event => {
     const id = event.target instanceof Element && event.target.closest<HTMLElement>(".add-route")?.dataset.shop;
-    if (!id || !byId.has(id)) return;
-    if (!routes.length) return create(id);
+    const shop = id && byId.get(id);
+    if (!shop) return;
+    if (!routes.length) return create(shop);
     options.replaceChildren(...routes.map(route => button(route.name, () => {
-      if (!addStop(route, id)) return alert("這家店已存在於此路線。");
+      if (!addStop(route, shop)) return alert("這家店已存在於此路線。");
       picker.close();
       active = route;
       save();
-    })), button("＋新增路線", () => create(id)));
+    })), button("＋新增路線", () => create(shop)));
     picker.showModal();
   }, true);
 }
