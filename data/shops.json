@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:41:43.000Z",
+  "updatedAt": "2026-12-19T09:37:29.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -4567,6 +4567,45 @@
           ],
           "lastMentionedAt": "2026-12-19T06:44:45.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-82e566e88450d6cd",
+      "name": "That's Tarta 芝士塔塔",
+      "lat": 24.838599201953155,
+      "lng": 120.99342388570993,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 595,
+      "lastMentionedAt": "2026-12-19T09:00:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        },
+        {
+          "url": "https://www.threads.com/@neoisme168/post/DhH9PidgvUW",
+          "author": "@neoisme168",
+          "summary": "竹北好多特色美食，黑皮驊魯肉飯魯肉採用帶皮豬肉、有玉米粒；That's Tarta 芝士塔塔巴斯克柔軟細緻；Seed Bakery 麵包籽海鹽奶油捲好吃，竹北美食（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:00:32.000Z",
+          "likes": 1
         }
       ],
       "note": ""

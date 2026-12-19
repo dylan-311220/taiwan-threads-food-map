@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T07:41:43.000Z",
+  "updatedAt": "2026-12-19T09:37:29.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -5747,35 +5747,6 @@
       "name": "Terzo",
       "lat": 24.83936120698863,
       "lng": 120.99070367513544,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 594,
-      "lastMentionedAt": "2026-10-10T01:11:39.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
-          "author": "@hsinhua._.mimio",
-          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
-          "likes": 594
-        }
-      ],
-      "note": ""
-    },
-    {
-      "county": "新竹縣",
-      "township": "竹北市",
-      "id": "shop-82e566e88450d6cd",
-      "name": "That's Tarta 芝士塔塔",
-      "lat": 24.838599201953155,
-      "lng": 120.99342388570993,
       "locationPrecision": "township",
       "categories": [
         "其他"
@@ -13675,6 +13646,267 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-19T06:50:56.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "左營區",
+      "id": "shop-7478c0c6ad6620a9",
+      "name": "第一匙",
+      "lat": 22.684704740978106,
+      "lng": 120.2937912291142,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T09:37:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fir.stspoon/post/DhIBeLVDY9U",
+          "author": "@fir.stspoon",
+          "summary": "冬天來了，就該來碗熱呼呼的燒仙草！ 🍵\n\n天氣漸漸轉涼，最適合來點暖心的冬季甜品。\n\n第一匙嚴選香濃燒仙草，搭配各式豐富配料，每一口都能品嚐到不同層次的口感。仙草滑順、配料香Q，甜而不膩，熱熱吃上一碗，讓寒冷的天氣也多了一份溫暖。\n\n不論是午後想來點甜食，還是晚餐後想替自己加點",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:37:29.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-68a5d50c869cf346",
+      "name": "燒鍋飯",
+      "lat": 24.99986141756313,
+      "lng": 121.30198558937973,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T09:37:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@abc_0314/post/DhIBbtuE1HL",
+          "author": "@abc_0314",
+          "summary": "小孩子才做選擇\n我海陸空都要 😎\n\n🚢 燒鍋飯海巡大隊\n🛵 燒鍋飯陸巡大隊\n✈️ 燒鍋飯航空大隊\n\n正式宣布全面部署！\n\n別人做餐飲搞外送\n胡搞瞎搞的餐飲日常\n老闆可以不正經\n但料理絕對是認真的！\n\n📍燒鍋飯｜桃園大豐店\n桃園市桃園區大豐路70號\n☎️ 03-367808",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:37:11.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "南區",
+      "id": "shop-c35110c2ad84453e",
+      "name": "世界炸雞",
+      "lat": 22.957590764476997,
+      "lng": 120.18688822842756,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T09:35:31.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@cookie_0709/post/DhIBNKwEswP",
+          "author": "@cookie_0709",
+          "summary": "台南有邪惡新據點\n這家炸雞一路從下午開到凌晨 02:30\n他們家最大的特色就是\n🌍用炸雞環遊世界\n現點現炸的酥脆炸雞\n可以自由搭配不同國家的特色醬粉、醬料\n每次來都能換新口味\n完全不怕吃膩\n🍗 世界炸雞拼盤\n選擇困難症直接點這份\n一次能挑三種不同國家的風味醬粉\n外皮炸得金黃酥",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:35:31.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "南港區",
+      "id": "shop-8466a46621eb365d",
+      "name": "皮皮手作千層蛋糕",
+      "lat": 25.036180325017167,
+      "lng": 121.61073533836881,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T09:28:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@nick318190/post/DhIAeIgDB2D",
+          "author": "@nick318190",
+          "summary": "最推薦的～台北南港千層蛋糕🍰\n\n✅ 多種手工千層蛋糕\n✅ 提供切片、4吋、6吋、8吋蛋糕\n✅ 門市每日現貨、可預訂\n✅ 雙北外送、全台宅配\n\n想吃下午茶、買生日蛋糕，可以把這間收藏起來！\n\n📍皮皮手作千層蛋糕\n📍台北市南港區東新街116-3號\n🔎  @ppmillecre",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:28:46.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-4368209baa24449b",
+      "name": "滷滷飯",
+      "lat": 25.010053167772945,
+      "lng": 121.4550915693904,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T09:10:28.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lulufan108/post/DhH-Wo5DhFh",
+          "author": "@lulufan108",
+          "summary": "四年，一鍋。🍚\n阿嬤的火、爸爸的手、牆上的線。\n滷汁，也講控流。\n故事，慢慢看：https://lurou-ordering.fly.dev/story\n滷滷飯 #板橋美食 #滷肉飯 #板橋午餐（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:10:28.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-c1c2f225efd6888d",
+      "name": "伊捲厚蛋燒",
+      "lat": 23.98083814602884,
+      "lng": 120.96569124055848,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T09:10:10.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@elaine_1022_/post/DhH-WFtjYBy",
+          "author": "@elaine_1022_",
+          "summary": "🎉 星期六晚上去哪裡？當然是逛夜市、吃美食啦！\n\n忙了一整個禮拜，週末就是要好好犒賞自己！❤️\n\n雨終於停叻～～～ 🥹🥹🥹\n\n伊捲厚蛋燒今晚一樣準備好滿滿的美味，等大家來找我們啦！🥚\n\n✨ 人氣口味推薦 ✨\n\n🌽 奶油玉米 $60\n🧀 炙燒起司 $80\n🧀 金沙起",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:10:10.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-8772aa8f44ae2344",
+      "name": "100seoul 首爾食堂",
+      "lat": 23.979243639276724,
+      "lng": 120.96373378271153,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T09:07:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jolin801009/post/DhH-C8PkTy6",
+          "author": "@jolin801009",
+          "summary": "最近大家的聖誕大餐，\n居然選中了我們家。✨🎄\n\n有人來吃韓式炸雞，\n有人點了玫瑰辣炒年糕＋金馬利，\n還有人把海鮮煎餅也安排上了。\n\n原來在埔里過聖誕，\n也可以過得很韓國ㅋㅋㅋ 🇰🇷\n\n謝謝大家把值得慶祝的日子，\n留了一個位置給 100seoul。🧡\n\n聖誕大餐的韓式部分，",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:07:33.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-823efe290ea6c13d",
+      "name": "Seed Bakery 麵包籽",
+      "lat": 24.838581364156557,
+      "lng": 120.99755979781797,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T09:00:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@neoisme168/post/DhH9PidgvUW",
+          "author": "@neoisme168",
+          "summary": "竹北好多特色美食，黑皮驊魯肉飯魯肉採用帶皮豬肉、有玉米粒；That's Tarta 芝士塔塔巴斯克柔軟細緻；Seed Bakery 麵包籽海鹽奶油捲好吃，竹北美食（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:00:32.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-0136e92f05c36f3c",
+      "name": "黑皮驊魯肉飯",
+      "lat": 24.835053112077514,
+      "lng": 120.99698621118488,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T09:00:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@neoisme168/post/DhH9PidgvUW",
+          "author": "@neoisme168",
+          "summary": "竹北好多特色美食，黑皮驊魯肉飯魯肉採用帶皮豬肉、有玉米粒；That's Tarta 芝士塔塔巴斯克柔軟細緻；Seed Bakery 麵包籽海鹽奶油捲好吃，竹北美食（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:00:32.000Z",
           "likes": 1
         }
       ],
