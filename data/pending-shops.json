@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:37:29.000Z",
+  "updatedAt": "2026-12-19T11:38:31.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -13908,6 +13908,180 @@
           ],
           "lastMentionedAt": "2026-12-19T09:00:32.000Z",
           "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "左營區",
+      "id": "shop-855b47facd89ec40",
+      "name": "富苑喜宴經典會館",
+      "lat": 22.68516649423972,
+      "lng": 120.29048813916228,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T11:36:15.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fuyuan_wedding_hall/post/DhIPECkE25W",
+          "author": "@fuyuan_wedding_hall",
+          "summary": "🦆 烤鴨飄香、港點上桌！高雄聚餐就來富苑 🥢\n自1998年起，富苑港式飲茶在高雄左營飄香近30年，堅持手工現做、用料實在、價格公道。油亮誘人的現片烤鴨、香酥涮嘴的避風塘鴨架，搭配精緻手工港點、蒜香牛仔骨，一壺好茶、一桌好菜，與家人好友共享道地美味！😋\n✨ 獨立包廂，親友聚餐",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T11:36:15.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-964e8af1d9adacf4",
+      "name": "烏丸烤肉飯",
+      "lat": 24.07604995651179,
+      "lng": 120.56969923704891,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-19T11:22:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@wanpohsin/post/DhINdMAEruz",
+          "author": "@wanpohsin",
+          "summary": "🤤 …\nLet’s eat …\n\n#萬萬日貨 \n#wanwanjapan \n\n#彰化市 #彰化 #彰化市美食 大埔路 烏丸烤肉飯 去骨雞腿飯（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T11:22:13.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-e374cef9d7690570",
+      "name": "芯豐朝",
+      "lat": 25.014429516289006,
+      "lng": 121.45985949492638,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T11:17:25.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yu_feng1122/post/DhIM6GMkjeg",
+          "author": "@yu_feng1122",
+          "summary": "又是一家鼎泰豐師傅出來自己開的店🍜🍖🍛🥟\n#平價鼎泰豐\n#芯豐朝板橋美食（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T11:17:25.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "平鎮區",
+      "id": "shop-acafbd8caa45cbb1",
+      "name": "義私藏",
+      "lat": 24.92250188906691,
+      "lng": 121.21570300144961,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-19T11:09:49.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@e.vault_kitchen/post/DhIMCZIHUAQ",
+          "author": "@e.vault_kitchen",
+          "summary": "你好👋義私藏的貓小編出現了！\n又冷又下雨的天氣大家都在幹嘛呢？\n小編要海巡海巡海巡！！！\n希望今天可以多認識一些朋友\n麻煩大家了！！！\n我們來推薦自己的美食給大家認識吧！\n我們在桃園平鎮育達路89-1號！\n互追不退唷！\n順便推上各位餐廳和喜歡的美食吧！\n\n我是貓小編 ！ 喵嗚～",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T11:09:49.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "南投市",
+      "id": "shop-830d8bbdeba42a30",
+      "name": "品園飯捲",
+      "lat": 23.921883474479287,
+      "lng": 120.67916102693216,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 17,
+      "lastMentionedAt": "2026-12-19T11:07:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sandratsai_/post/DhILtuOFCB-",
+          "author": "@sandratsai_",
+          "summary": "OMG！\n這應該是我在南投吃過料最多的飯捲了吧！\n光吃一捲就可以飽到天靈蓋欸！\n但來品園飯捲，我更愛的是他們家的炸三角骨！\n\n天啊！真的有夠好吃！\n你們以為我平常那麼認真飲控是為了什麼？\n就是為了這一刻，可以吃炸物吃得這麼爽啊！\n\n#南投 #南投美食（南投縣南投市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T11:07:01.000Z",
+          "likes": 17
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-5eee326ce372e6cd",
+      "name": "一鍋好日子",
+      "lat": 23.978135773250937,
+      "lng": 120.9604487441825,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 5,
+      "lastMentionedAt": "2026-12-19T11:01:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@gec00085/post/DhILC5WETOu",
+          "author": "@gec00085",
+          "summary": "來埔里，發現一家新開的素食火鍋🍲\n「一鍋好日子」，就在好優齋裡面。\n\n🥬 蔬菜、水果、醬料都可以自己拿，選擇很多，看起來也很新鮮\n🔥 湯一滾，香氣就出來了\n🍵 湯頭不只是清淡，還有慢慢煮出來的層次\n🍦 最後還有飲料和冰淇淋\n\n吃素的人可以安心吃，\n不吃素的人，也會覺得這",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T11:01:27.000Z",
+          "likes": 5
         }
       ],
       "note": ""

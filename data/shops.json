@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T09:37:29.000Z",
+  "updatedAt": "2026-12-19T11:38:31.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -4426,10 +4426,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 2,
-      "postCount": 2,
-      "totalLikes": 4,
-      "lastMentionedAt": "2026-12-18T16:38:53.000Z",
+      "mentions": 3,
+      "postCount": 3,
+      "totalLikes": 9,
+      "lastMentionedAt": "2026-12-19T11:20:41.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@gs_cafecake/post/DhGDejqkp3W",
@@ -4450,6 +4450,16 @@
           ],
           "lastMentionedAt": "2026-12-18T16:38:53.000Z",
           "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@jeaneve213/post/DhINSFVkYum",
+          "author": "@jeaneve213",
+          "summary": "✨花蓮必吃肉桂捲✨\n❗️東寶怪獸大尺寸❗️\n連 品冠、杜詩梅 都說讚讚的～～\n吃起來很有飽足感～肉桂醬很濃郁🧡\n來花蓮跑咖絕對不能錯過🔥\n\n*～桂香喫茶～*\n🏠花蓮縣花蓮市成功街182號\n🕰️12:00-18:00（公休日看IG置頂文）￼（花蓮縣花蓮市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T11:20:41.000Z",
+          "likes": 5
         }
       ],
       "note": ""
@@ -4606,6 +4616,66 @@
           ],
           "lastMentionedAt": "2026-12-19T09:00:32.000Z",
           "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-b8fba467ff0b9446",
+      "name": "竹北秀蘭豆花",
+      "lat": 24.840078136873426,
+      "lng": 120.99510544518198,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T11:17:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@douhua1110706/post/DhIMjW3k38z",
+          "author": "@douhua1110706",
+          "summary": "下週就是一年一度的冬至佳節了🥺\n大家看看這實現湯圓自由的快感～～～\n㊗️大家冬至佳節愉快😃\n謝謝大家的踴躍支持與愛戴\n12/22當天很滿🈵滿出來了 如果還有還沒訂購的同仁公司行號們～～\n可以12/21.12/23訂購 還有空位唷 還是可以應景一下的🥰\n謝謝大家踴躍的長期支",
+          "mentionIds": [
+            "post",
+            "reply:18136443217772098"
+          ],
+          "lastMentionedAt": "2026-12-19T11:17:32.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西屯區",
+      "id": "shop-d5aa52345d72fb7f",
+      "name": "東港正宗鮪魚飯湯",
+      "lat": 24.18543246585794,
+      "lng": 120.62548777599756,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 1,
+      "totalLikes": 5,
+      "lastMentionedAt": "2026-12-19T10:57:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ju_bridal_artist/post/DhIGGAbErLr",
+          "author": "@ju_bridal_artist",
+          "summary": "台中一天四季！\n有沒有下雨天有停車場的餐廳或小吃推薦？（台中市西屯區）",
+          "mentionIds": [
+            "post",
+            "reply:18340154524272807"
+          ],
+          "lastMentionedAt": "2026-12-19T10:57:46.000Z",
+          "likes": 5
         }
       ],
       "note": ""
