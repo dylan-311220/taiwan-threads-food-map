@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:40:38.000Z",
+  "updatedAt": "2026-12-19T07:41:43.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -4300,10 +4300,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 2,
-      "postCount": 2,
+      "mentions": 4,
+      "postCount": 4,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-18T11:36:30.000Z",
+      "lastMentionedAt": "2026-12-19T07:41:43.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@hui.mei118/post/DhEzK38E26l",
@@ -4322,6 +4322,26 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-18T11:36:30.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@hui.mei118/post/DhH0OQQE5Wt",
+          "author": "@hui.mei118",
+          "summary": "在台南南區的一個小巷子，有家寵物友善、溫暖小小的店叫木木彡食舖，餐點把不同的小吃組合在一起，也有鍋燒意麵，地址：台南市新建路3巷12號（台南市南區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:41:43.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@hui.mei118/post/DhHzeBpk9Cf",
+          "author": "@hui.mei118",
+          "summary": "在台南南區的一個小巷子，有家寵物友善、溫暖小小的店叫木木彡食舖，餐點把不同的小吃組合在一起，也有鍋燒意麵，地址：台南市新建路3巷12號（台南市南區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:35:08.000Z",
           "likes": 0
         }
       ],
@@ -4429,6 +4449,123 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-18T16:38:53.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "永靖鄉",
+      "id": "shop-862445be407b1043",
+      "name": "夯三小肉丫義碳烤",
+      "lat": 23.921657963683526,
+      "lng": 120.5399870420386,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T07:31:08.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hangsanxiaorou/post/DhHzA0ElONF",
+          "author": "@hangsanxiaorou",
+          "summary": "禮拜六下雨天，晚上還會變涼，最適合來幾串熱熱的碳烤暖一下🔥\n\n夯三小肉～丫義碳烤今天一樣 16:00 開烤到 23:30，純炭烤、現點現烤。\n招牌金針豬、三節翅、肥腸串、四季豆，都是客人最常點的，烤得香香的，配著吃剛剛好。\n\n外帶和預約都可以，先用 LINE 訂好再來拿，不用淋",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:31:08.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@bbq11_02/post/DhHy3e_Gaqd",
+          "author": "@bbq11_02",
+          "summary": "禮拜六下雨天，晚上還會變涼，最適合來幾串熱熱的碳烤暖一下🔥\n\n夯三小肉～丫義碳烤今天一樣 16:00 開烤到 23:30，純炭烤、現點現烤。\n招牌金針豬、三節翅、肥腸串、四季豆，都是客人最常點的，烤得香香的，配著吃剛剛好。\n\n外帶和預約都可以，先用 LINE 訂好再來拿，不用淋",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:29:52.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-157c01e1f9cb0f3e",
+      "name": "超屁炸雞",
+      "lat": 23.953697472343023,
+      "lng": 120.58966137712672,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T07:28:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yyina.__/post/DhHywUqI8Wa",
+          "author": "@yyina.__",
+          "summary": "超屁炸雞，地址：員林市東和里民生路17號，營業時間13:00～20:00（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:28:53.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@___51168___/post/DhHylNBk-fc",
+          "author": "@___51168___",
+          "summary": "緊來唷8個雞翅+一塊雞排只要150！！！\n只剩今天 ！\n只剩今天！\n只剩今天！\n-\n加入我們的超屁炸雞官方賴 隨時會有優惠卷\n以及好康的消息！！\n/\n官方賴：@859pxzve\n地址：員林市東和里民生路17號（超屁炸雞）\n營業時間：13:00～20:00\n訂購電話：04-8396",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:27:22.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-f18f77165d45df8c",
+      "name": "MUSA",
+      "lat": 23.98214521858549,
+      "lng": 120.9623263057908,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T06:49:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chailin_lai/post/DhHuNyhnd5k",
+          "author": "@chailin_lai",
+          "summary": "🎤 今晚週六音樂之夜｜12/19\n\n週六晚上不想待在家？來 MUSA 就對了！🔥\n\n今晚邀請 游雪翎（吉瓦斯） 現場駐唱，用溫暖歌聲搭配吉他，帶來老歌、抒情及多種語言演唱！🎸\n\n🕖 駐唱時間｜19:00～21:00\n\n🍣 精緻日式料理 × 🍹 特色調酒 × 🎶 現場",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T06:49:13.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@musa.202606/post/DhHttDIksrY",
+          "author": "@musa.202606",
+          "summary": "🎤 今晚週六音樂之夜｜12/19\n\n週六晚上不想待在家？來 MUSA 就對了！🔥\n\n今晚邀請 游雪翎（吉瓦斯） 現場駐唱，用溫暖歌聲搭配吉他，帶來老歌、抒情及多種語言演唱！🎸\n\n🕖 駐唱時間｜19:00～21:00\n\n🍣 精緻日式料理 × 🍹 特色調酒 × 🎶 現場",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T06:44:45.000Z",
           "likes": 0
         }
       ],

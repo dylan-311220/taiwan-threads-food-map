@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T05:40:38.000Z",
+  "updatedAt": "2026-12-19T07:41:43.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -13560,6 +13560,122 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-19T01:38:51.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "北區",
+      "id": "shop-fe270629ff775da6",
+      "name": "溫爸鵝肉",
+      "lat": 23.01352958419165,
+      "lng": 120.20260844434272,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T07:35:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@usagi_machi/post/DhHzdXXjxeN",
+          "author": "@usagi_machi",
+          "summary": "台南西門路三段的溫爸鵝肉，米其林指南入選、500碗推薦，經典鵝肉飯75元，地址：台南市北區西門路三段274號，台南美食（台南市北區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:35:07.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "三重區",
+      "id": "shop-149822b4ff0dcf94",
+      "name": "A.J Brunch",
+      "lat": 25.060163118944075,
+      "lng": 121.48460892805372,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T07:32:57.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@rebeca111128/post/DhHzNDXkSCL",
+          "author": "@rebeca111128",
+          "summary": "【三重隱藏版早午餐｜A.J Brunch 🍳】\n\n在菜寮捷運站附近，\n發現一家會讓人想再訪的巷弄早午餐！\n\n平日週五來訪，原本以為可以悠閒吃個早午餐，\n沒想到小小的店裡早已坐得滿滿滿！\n\n餐點選擇很豐富，\n班尼迪克蛋、歐姆蛋、手工漢堡、法式吐司、鬆餅，\n每一道都讓人陷入選擇困難",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:32:57.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "小港區",
+      "id": "shop-69797da7daaf3f33",
+      "name": "蘋果雞鹹酥雞",
+      "lat": 22.54759406195163,
+      "lng": 120.35251585870147,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T07:02:10.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting85.02.06/post/DhHvsnxpZXi",
+          "author": "@ting85.02.06",
+          "summary": "蘋果雞鹹酥雞高雄小港店，地址：高雄市小港區崇文路9號，營業時間下午17:00-晚上23:00，小港美食小吃宵夜（高雄市小港區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:02:10.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "瑞芳區",
+      "id": "shop-71fff0519bb03454",
+      "name": "阿玉鍋貼",
+      "lat": 25.09812712825208,
+      "lng": 121.82666125200274,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T06:50:56.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jianshisheng/post/DhHuaYckUzd",
+          "author": "@jianshisheng",
+          "summary": "休假日 下雨天☔️\n「瑞芳 / 基隆 」早餐 ： 瑞芳 阿玉鍋貼 \n店家使用高麗菜豬肉內餡口感帶蔥香味，焦香酥脆、咬開熱氣多汁！還有特調蒜蓉醬（辣醬），保證會進入你的鍋貼口袋名單前五名🫰\n唯一缺點：基本早上點餐都要等待15-30分鐘，可以預約唷。（新北市瑞芳區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T06:50:56.000Z",
+          "likes": 1
         }
       ],
       "note": ""
