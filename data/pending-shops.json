@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T11:38:31.000Z",
+  "updatedAt": "2026-12-19T13:36:09.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -14082,6 +14082,209 @@
           ],
           "lastMentionedAt": "2026-12-19T11:01:27.000Z",
           "likes": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-5b941fc343f28c0c",
+      "name": "稻香緣",
+      "lat": 24.083124127565423,
+      "lng": 120.42375849774929,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T13:36:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@a819043/post/DhIcyKxEnxn",
+          "author": "@a819043",
+          "summary": "鹿港「稻香緣」買甜點，鮮奶口味好吃，站在稻香緣櫃檯前買了鮮奶甜點。（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T13:36:09.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "林口區",
+      "id": "shop-e11028da2d517686",
+      "name": "土爸爸行動廚房",
+      "lat": 25.1030941466392,
+      "lng": 121.35011705195697,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T13:35:14.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hua.dh/post/DhIcrEyCcUe",
+          "author": "@hua.dh",
+          "summary": "📍新北·林口\n土爸爸行動廚房\n-\n🌸排隊人潮很誇張！\n烤餅和肉都是現烤\n包大量的肉和菜好好吃👍🏻\n-\n🔎✨ #冬吃美食 \n-\n🚩 新北市林口區南勢里文化二路一段277號\n🕗週六-日 13:30-19:30\n週二-週五16:30-19:30/週一公休\n📞0902-4",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T13:35:14.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "南屯區",
+      "id": "shop-0af68139bfb4352c",
+      "name": "友你蒸好",
+      "lat": 24.138379717708094,
+      "lng": 120.61789348592355,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T13:34:14.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@dou_hua_mao/post/DhIckIUmnnl",
+          "author": "@dou_hua_mao",
+          "summary": "台中南屯嶺東\n友你蒸好 麻油雞湯 才100元！！\n\n誰說嶺東是美食沙漠！！（台中市南屯區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T13:34:14.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "平鎮區",
+      "id": "shop-cf2fa58dd61fd28b",
+      "name": "騰之雞排專門店",
+      "lat": 24.92344526283665,
+      "lng": 121.21504684824903,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T13:31:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tengzhi.kangle/post/DhIcM3BiXAL",
+          "author": "@tengzhi.kangle",
+          "summary": "現點現炸的騰之雞排，雞排宵夜。騰之雞排專門店｜桃園康樂店，桃園市平鎮區康樂路41號（桃園市平鎮區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T13:31:05.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-2a2d55ea3bb32c66",
+      "name": "吃雞派對",
+      "lat": 23.95426326161593,
+      "lng": 120.59195924849317,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T13:25:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sh.ine169/post/DhIbky3IF89",
+          "author": "@sh.ine169",
+          "summary": "接▓\n員林 吃雞派對 雞排\n員林市員鹿路190號（員林游泳池對面）\n📞0979-302038 13:30-21:00（週日公休）（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T13:25:35.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-4bfb55556b9947f3",
+      "name": "波粼茶寓",
+      "lat": 24.837097622644386,
+      "lng": 120.99294333333334,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 6,
+      "lastMentionedAt": "2026-12-19T13:23:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@cambric0625/post/DhIbX0TGNMI",
+          "author": "@cambric0625",
+          "summary": "今天探索一間新開的酒吧，食物中式為主，口味水準之上，調酒以茶入酒。📍波粼茶寓｜竹北（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T13:23:48.000Z",
+          "likes": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-7217c22480821274",
+      "name": "清寶鹹油條",
+      "lat": 23.97865969176776,
+      "lng": 120.96437861371786,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-19T13:09:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@1129miranda/post/DhIZvdREuKg",
+          "author": "@1129miranda",
+          "summary": "滿滿的 12%–16% 陡坡日，腿直接被虐爆🥹\n\n週末的埔里美食約騎\n136 赤崁頂－埔里－清寶鹹油條－虎頭山觀景台\n距離 53.77km\n爬升 1,213m\n時間2 小時 58 分\n\n赤崁頂真的是每次騎每次都覺得累，不管騎慢騎快都累🥹\n下滑後往埔里市區的清寶鹹油條前進，第一",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T13:09:33.000Z",
+          "likes": 4
         }
       ],
       "note": ""
