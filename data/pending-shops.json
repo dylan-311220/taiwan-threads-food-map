@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T01:44:23.000Z",
+  "updatedAt": "2026-12-23T03:38:16.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -17503,6 +17503,267 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-23T00:46:55.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-eb07746e75143f45",
+      "name": "晞麵",
+      "lat": 22.98480662699321,
+      "lng": 120.22786367284657,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T03:36:15.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@xiezewei3445/post/DhRrT58GSKs",
+          "author": "@xiezewei3445",
+          "summary": "#晞麵 #東區美食 #台南美食（台南市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T03:36:15.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "大肚區",
+      "id": "shop-c8ef60c7879ca460",
+      "name": "薪橋引",
+      "lat": 24.14681436179141,
+      "lng": 120.55342629587244,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T03:33:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@newchoice_tw/post/DhRq8OVkbaJ",
+          "author": "@newchoice_tw",
+          "summary": "🎄 聖誕節吃點暖心的！\n這個冬天，讓薪橋引用一碗熱騰騰的麵線，陪您渡過最有溫度的聖誕節💙\n\n🦪 蚵仔麵線｜鮮味滿滿\n🐟 香脆魚皮麵線｜酥脆口感滿分\n🍜 清麵線｜簡單暖胃\n聖誕節的願望很簡單：\n有熱騰騰的美食，有喜歡的人，\n還有一杯好喝的飲料。🥤\n\nMerry Chri",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T03:33:01.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "永康區",
+      "id": "shop-7f1f992975e5a329",
+      "name": "十里傳香",
+      "lat": 23.02735602044709,
+      "lng": 120.25494803692683,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T03:30:12.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@s.l_202608/post/DhRqnmEk7SP",
+          "author": "@s.l_202608",
+          "summary": "📍【十里傳香｜鍋燒・冰品・飲品】\n\n🍜 招牌鍋燒｜🍧 清涼冰品｜🥤 消暑飲品\n\n不管是吃午餐、下午來吃冰，小點心🍞\n還是晚上想找個地吃點東西，喝口熱湯🍲\n都歡迎來十里傳香走走！\n還有還有‼️‼️\n🎉 新品上市啦！ 🎉\n又有新選擇啦！❤️除了人氣鍋燒、冰品之外，\n這",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T03:30:12.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-f074b130c648d69a",
+      "name": "正彰化肉圓",
+      "lat": 24.078514990463113,
+      "lng": 120.57074504463264,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T03:28:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kellyhii88/post/DhRqaMjj0YS",
+          "author": "@kellyhii88",
+          "summary": "彰化市 正彰化肉圓✨\n雞腿肉圓+秘燉補氣龍髓盅🔮\n老闆很帥🫶🏻闆娘氣質🫶🏻\n@chw.dumpling \n從小吃到大的美食\n到現在回家還想再去吃肉圓跟龍髓湯\n別的地方真的吃不到 只在正彰化肉圓（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T03:28:22.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "北埔鄉",
+      "id": "shop-53a854ff59cfa6e9",
+      "name": "李記杏仁茶",
+      "lat": 24.670967510490577,
+      "lng": 121.06308414740215,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T03:28:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@minya_0829/post/DhRqYGRAOnR",
+          "author": "@minya_0829",
+          "summary": "新竹北埔老街\n存濟堂藥房 X 李記杏仁茶\n\n杏仁香氣柔和、口感順口，逛完老街來一杯，暖心也暖胃。\n\n以溫潤杏仁香氣與順口風味，陪伴冬日午後、團聚時光與老街散步。\n\n#存濟堂藥房 #李記杏仁茶 #新竹北埔 #北埔老街 #杏仁茶 #冬日暖心 #老街美食（新竹縣北埔鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T03:28:05.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "和美鎮",
+      "id": "shop-010f67b1e74f5f13",
+      "name": "粿才好吃",
+      "lat": 24.110368946364538,
+      "lng": 120.51052535515373,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-23T03:24:52.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yongfar620501/post/DhRqAmZGn5S",
+          "author": "@yongfar620501",
+          "summary": "彰化和美❤️粿才好吃\n古早味純米蘿蔔糕👍\n炸蘿蔔糕！糯米炸！\n營業時間：週二~週六 14:00-19:00（或提早完售）\n047355850\n彰化縣和美鎮彰新路四段746號\n\n目前還沒有被很多人知道～\n可以來當朋友圈裡第一個發現這家美食的人喲❤️❤️（彰化縣和美鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T03:24:52.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "大內區",
+      "id": "shop-69d4dde5ea8103bf",
+      "name": "大內黑殿",
+      "lat": 23.144313781948576,
+      "lng": 120.40136752117189,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-23T03:20:26.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sunpppboy/post/DhRpgFYnR9w",
+          "author": "@sunpppboy",
+          "summary": "#台南 #大內 大內黑殿Oden\n👍👍👍烤的 大腸 30元 香腸 30元 甜不辣25元 必點，不錯吃\n地址： 臺南市大內區石城里 75-10 號\n電話：0922 750 103。\n營業時間：\n週四 11:30–17:00；週五至週日 11:30–18:00\n週一二三 公休3",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T03:20:26.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "中區",
+      "id": "shop-c8f258faadc8a441",
+      "name": "上海未名麵點",
+      "lat": 24.143724682230868,
+      "lng": 120.67955299000535,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T02:14:19.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@freedom0939413/post/DhRh7j4EVOO",
+          "author": "@freedom0939413",
+          "summary": "市府路上有一家店，名字取得很謙虛，叫「上海未名麵點」。未名，就是沒有名字的意思。可是這家沒有名字的店，從 1950 年開到現在，傳了三代，七十幾年了。\n招牌是豬排麵。上海細麵有彈性，湯頭清爽帶著酸菜香，豬排另外裝一盤，不會被湯泡爛，咬下去是紮實的家常味，像媽媽煎的那種。桌上還有醃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T02:14:19.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "八德區",
+      "id": "shop-a5b532bb57d2113b",
+      "name": "御鼎牛排創意料理-八德店",
+      "lat": 24.95077112077516,
+      "lng": 121.2892071824216,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T03:38:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@xian__xian___/post/DhRris1DeKJ",
+          "author": "@xian__xian___",
+          "summary": "這間真的厲害死！一生推，牛排創意料理。（桃園市八德區）\n店名：御鼎牛排創意料理-八德店",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T03:38:16.000Z",
           "likes": 0
         }
       ],
