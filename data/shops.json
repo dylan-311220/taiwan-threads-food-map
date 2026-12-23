@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:34:04.000Z",
+  "updatedAt": "2026-12-23T07:38:37.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -4949,6 +4949,82 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-20T19:07:20.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-319691922af44cc1",
+      "name": "寶珍香",
+      "lat": 24.073295886167696,
+      "lng": 120.56988049897002,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T07:25:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@itsmylifeits/post/DhSFj0aGbAD",
+          "author": "@itsmylifeits",
+          "summary": "彰化：美食推薦以下：餐廳：Liki 小館（要到ig 預約）、立軒閣、興瑞食堂、艸亭、銘古烤肉、瘋牛孔盤燒。小吃：阿源烤肉、皇家排骨、真好味鹽酥雞、峽谷漢堡、爌肉飯（各有各的支持）、阿樹擔仔麵、蓁古早味蛋糕、寶珍香桂圓蛋糕。甜點店：感官之旅。\n（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T07:25:37.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-1c4691af3e24e205",
+      "name": "蓁古早味蛋糕",
+      "lat": 24.072713113603417,
+      "lng": 120.56988359655146,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T07:25:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@itsmylifeits/post/DhSFj0aGbAD",
+          "author": "@itsmylifeits",
+          "summary": "彰化：美食推薦以下：餐廳：Liki 小館（要到ig 預約）、立軒閣、興瑞食堂、艸亭、銘古烤肉、瘋牛孔盤燒。小吃：阿源烤肉、皇家排骨、真好味鹽酥雞、峽谷漢堡、爌肉飯（各有各的支持）、阿樹擔仔麵、蓁古早味蛋糕、寶珍香桂圓蛋糕。甜點店：感官之旅。\n（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T07:25:37.000Z",
           "likes": 0
         }
       ],

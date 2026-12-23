@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T05:41:04.000Z",
+  "updatedAt": "2026-12-23T07:38:37.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -7357,34 +7357,6 @@
     {
       "county": "彰化縣",
       "township": "彰化市",
-      "id": "shop-319691922af44cc1",
-      "name": "寶珍香",
-      "lat": 24.073295886167696,
-      "lng": 120.56988049897002,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
-          "author": "@ceoeagle9898",
-          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "county": "彰化縣",
-      "township": "彰化市",
       "id": "shop-0e11ef71221c36b4",
       "name": "木瓜牛乳大王",
       "lat": 24.07232463416495,
@@ -7585,34 +7557,6 @@
       "name": "精誠夜市三入好棧",
       "lat": 24.078196260013733,
       "lng": 120.57277940794995,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
-          "author": "@ceoeagle9898",
-          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "county": "彰化縣",
-      "township": "彰化市",
-      "id": "shop-1c4691af3e24e205",
-      "name": "蓁古早味蛋糕",
-      "lat": 24.072713113603417,
-      "lng": 120.56988359655146,
       "locationPrecision": "township",
       "categories": [
         "其他"
@@ -17939,6 +17883,148 @@
           ],
           "lastMentionedAt": "2026-12-23T05:07:06.000Z",
           "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "台東市",
+      "id": "shop-66892db648cd0d12",
+      "name": "cheela 小屋咖啡館",
+      "lat": 22.750983738460366,
+      "lng": 121.10828992751965,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T07:38:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kaiboy0413/post/DhSHCjuCF3Q",
+          "author": "@kaiboy0413",
+          "summary": "藏身在台東市區巷弄裡的 cheela 小屋咖啡館，低調的外觀，走進店內卻別有一番風景。\n帶著一點復古、一點文藝的空間氛圍，搭配舒服的音樂，讓人不自覺放慢腳步。\n這次點了咖啡與甜點，巧克力蛋糕搭配香濃冰淇淋及鮮奶油，苦甜交織的滋味，配上一杯咖啡，就是簡單又幸福的午後時光。\n\n📮店",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T07:38:37.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "中正區",
+      "id": "shop-8bbc68aaefcd3d58",
+      "name": "水產老店",
+      "lat": 25.14806092011902,
+      "lng": 121.7657519516289,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T07:34:12.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@a9413_400/post/DhSGiw_GOrq",
+          "author": "@a9413_400",
+          "summary": "【基隆美食】水產老店，正濱漁港旁的古早味白斬雞\n位於中正路勝利巷口、土地銀行對面的水產老店，也就是許多在地人熟悉的陳仔麵店，是經營超過五十年的老字號小吃。招牌白斬雞，還有什錦麵、炒飯、炒麵。\n📍 水產老店（古早味麵店）\n地址：基隆市中正區中正路437號\n#基隆美食 #水產老店 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T07:34:12.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-e663baabf0b5c569",
+      "name": "森關東煮",
+      "lat": 25.014509732967117,
+      "lng": 121.45930428015565,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 5,
+      "lastMentionedAt": "2026-12-23T07:21:52.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mori_oden/post/DhSFIYpEpeg",
+          "author": "@mori_oden",
+          "summary": "營業啦～～今天的蘿蔔也太巨大了吧！\n冬天的蘿蔔特別好吃特別甜😻\n快來找闆娘吃一碗熱呼呼的關東煮吧！\n不想出門外送也點的到唷！\n📌food panda🐼 /.Uber eats /foodomo\n營業時間：15:30-22:30\n☎️訂購自取：0976290203\n📌地址：",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T07:21:52.000Z",
+          "likes": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "中正區",
+      "id": "shop-9aecd509245a1e1e",
+      "name": "雙月食品社 濟南店",
+      "lat": 25.03320620965896,
+      "lng": 121.52216526894026,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T07:06:14.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@alston_lifestyle_/post/DhSDV7KlWtB",
+          "author": "@alston_lifestyle_",
+          "summary": "🍴 雙月食品社 濟南店\n📍 臺北市中正區（台北車站／善導寺一帶）\n愛恨蔥蔥飯是油蔥口味的雞肉飯，滷肉飯、虱目魚蛤蜊湯都推薦。\n#台北美食 #雞肉飯 #台灣小吃\n（台北市中正區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T07:06:14.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-ebfc4b94aa60f32e",
+      "name": "有·茶 U-TEA",
+      "lat": 24.08707279621576,
+      "lng": 120.4249566208896,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T05:58:31.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@u.tea8282/post/DhR7l9eEu16",
+          "author": "@u.tea8282",
+          "summary": "草莓控必收清單，聖誕限定限時販售中。\n📍 有·茶 U-TEA 鹿港店\n營業時間 09:30－22:00\n#鹿港美食 #鹿港飲料\n（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T05:58:31.000Z"
         }
       ],
       "note": ""
