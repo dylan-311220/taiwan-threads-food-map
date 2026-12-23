@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T03:38:16.000Z",
+  "updatedAt": "2026-12-23T05:41:04.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -17765,6 +17765,180 @@
           ],
           "lastMentionedAt": "2026-12-23T03:38:16.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "中區",
+      "id": "shop-e104324282b6bd25",
+      "name": "中華臭豆腐蚵仔煎",
+      "lat": 24.14438286488136,
+      "lng": 120.67849425803007,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T05:41:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sweetmelonfilm/post/DhR5l1ZEjoI",
+          "author": "@sweetmelonfilm",
+          "summary": "🥢蚵仔煎加空心菜？台中這家蚵仔煎晚上八點10分才開！\n\n台中中華夜市蚵仔煎，粉漿煎蛋邊緣微酥，蚵仔顆顆飽滿。白醬紅醬一次兩種，空心菜給得大方。\n\n📍中華臭豆腐蚵仔煎｜台中市中區台灣大道一段555號前（中華路口）\n\n#台灣小吃 #台中美食 #蚵仔煎 #中華夜市 #台中宵夜（台中",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T05:41:04.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "信義區",
+      "id": "shop-ba97d2271fda2e7e",
+      "name": "牧羊人餐館",
+      "lat": 25.127322143892577,
+      "lng": 121.77508644083315,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-23T05:33:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shepherd_restaurant/post/DhR4r6_GFyy",
+          "author": "@shepherd_restaurant",
+          "summary": "（基隆市信義區）\n牧羊人餐館 📍基隆市信義區義三路4巷28號 營業時間：11:30–14:00｜17:00–20:00 #牧羊人餐館 #基隆美食 #基隆信義區美食 #基隆簡餐",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T05:33:07.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-8fffe9341f704ca7",
+      "name": "順口味麵線",
+      "lat": 23.979477453269247,
+      "lng": 120.96544674525063,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T05:31:23.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@oitrewuy1012/post/DhR4fPqE1s9",
+          "author": "@oitrewuy1012",
+          "summary": "埔里美食懶人包\nhttps://fruitlovelife.com/post-f1120305/\n\n順口味麵線\nhttps://fruitlovelife.com/post-f1121030/（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T05:31:23.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-dee793bbbb80e83a",
+      "name": "ANIKI BURGER",
+      "lat": 24.982635078965437,
+      "lng": 121.21524956664378,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-23T05:16:43.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aniki.cl/post/DhR2zymkjGe",
+          "author": "@aniki.cl",
+          "summary": "大家好👋我們是在地中壢\n中原大學附近12年美式餐廳！\n餐點都是現點現做！\n不只有賣漢堡🍔還有義大利麵🍝\n加辣油、辣椒碎🌶️大人的滋味！\n\n｜爆漿酥炸牛肉堡，手打牛肉超多ㄓ\n｜ANIKI BURGER ，有飽嗝（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T05:16:43.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-1358f635c698c40a",
+      "name": "裕海鮮魚湯",
+      "lat": 22.978908938735028,
+      "lng": 120.23141232623789,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 6,
+      "lastMentionedAt": "2026-12-23T04:55:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fangfang7422/post/DhR0ZTHEtC4",
+          "author": "@fangfang7422",
+          "summary": "台南東區在地小吃，就在\n#（裕海鮮魚湯）\n#強推抱蛋鯽魚\n#西瓜綿魚湯\n#膠質黏嘴肉燥飯\n#古早人的味道（台南市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T04:55:38.000Z",
+          "likes": 6
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "三重區",
+      "id": "shop-0637ae613e7b9fb1",
+      "name": "一碗甜一碗鹹",
+      "lat": 25.059769939726863,
+      "lng": 121.48842824597544,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-23T05:07:06.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lin12209/post/DhR1tV2H_Ny",
+          "author": "@lin12209",
+          "summary": "（新北市三重區）\n一碗甜一碗鹹 12:30-21:00 豆花、嫩仙草、關東煮、烏龍麵、丼飯",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T05:07:06.000Z",
+          "likes": 2
         }
       ],
       "note": ""
