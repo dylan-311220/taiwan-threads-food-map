@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:37:10.000Z",
+  "updatedAt": "2026-12-22T23:34:04.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -3967,10 +3967,10 @@
       "categories": [
         "餐酒館"
       ],
-      "mentions": 4,
-      "postCount": 4,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-18T15:37:54.000Z",
+      "mentions": 5,
+      "postCount": 5,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-21T12:36:42.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@rm_restaurant_bar_/post/DhA5ymGkUVG",
@@ -4011,6 +4011,16 @@
           ],
           "lastMentionedAt": "2026-12-18T15:37:54.000Z",
           "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@serenlab_universe/post/DhNfkmEoCU2",
+          "author": "@serenlab_universe",
+          "summary": "後天要跟姐妹一起去竹北，想去看看朝方的德政，還有尋找美食。不過對於竹北真的不熟，希望有竹北的朋友給點方向，讓我們可以玩的開心、吃的很撐回家😅（新竹縣竹北市） 店名：RM餐酒館（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T12:36:42.000Z",
+          "likes": 3
         }
       ],
       "note": ""
@@ -4495,10 +4505,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 2,
-      "postCount": 2,
+      "mentions": 3,
+      "postCount": 3,
       "totalLikes": 1,
-      "lastMentionedAt": "2026-12-19T07:31:08.000Z",
+      "lastMentionedAt": "2026-12-20T07:29:56.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@hangsanxiaorou/post/DhHzA0ElONF",
@@ -4519,6 +4529,16 @@
           ],
           "lastMentionedAt": "2026-12-19T07:29:52.000Z",
           "likes": 1
+        },
+        {
+          "url": "https://www.threads.com/@hangsanxiaorou/post/DhKXq0olPFB",
+          "author": "@hangsanxiaorou",
+          "summary": "禮拜天又下雨又吹風，永靖人今晚宵夜想吃點熱呼呼的嗎？\n\n我這邊炭火一樣生起來了，金針豬、三節翅、肥腸串、四季豆，現點現烤，烤好熱熱的最好吃。\n\n夯三小肉～丫義碳烤\n16:00 開烤到 23:30，純炭烤\n外帶、預約都可以，LINE @132qunjn\n\n#永靖美食 #彰化美食 #",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T07:29:56.000Z",
+          "likes": 0
         }
       ],
       "note": ""
@@ -4696,6 +4716,240 @@
           ],
           "lastMentionedAt": "2026-12-19T10:57:46.000Z",
           "likes": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-f0636e591fa1ce2f",
+      "name": "夜間部爌肉飯",
+      "lat": 24.147023174639507,
+      "lng": 120.66418736476692,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1369,
+      "lastMentionedAt": "2026-12-22T11:39:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
+          "author": "@ceoeagle9898",
+          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
+          "likes": 1369
+        },
+        {
+          "url": "https://www.threads.com/@sweetmelonfilm/post/DhP9wiTj4O9",
+          "author": "@sweetmelonfilm",
+          "summary": "夜間部的炒麵，是古早味那種。\n\n黃油麵下鍋快炒，韭菜蝦米提香，麵條油亮、醬香夠味，不用多加什麼就好吃。想吃台中味，再淋東泉辣椒醬。\n\n傍晚開到凌晨兩點，連續四年必比登（2023–2026），越晚越熱鬧。\n\n炒麵你配爌肉飯，還是豬血湯？\n\n📍夜間部爌肉飯｜台中市西區精誠路109號",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T11:39:13.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-45ca13375df02cf2",
+      "name": "源式仙草",
+      "lat": 24.783638323796442,
+      "lng": 121.18365541390096,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1626,
+      "lastMentionedAt": "2026-12-20T01:50:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
+          "author": "@sealcat_0831",
+          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
+          "likes": 1626
+        },
+        {
+          "url": "https://www.threads.com/@as19881025/post/DhJw18_Eeya",
+          "author": "@as19881025",
+          "summary": "新竹美食-源式仙草\n#源式仙草 #仙草茶 #新竹 #關西鎮（新竹縣關西鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T01:50:40.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-1c481b1903266c60",
+      "name": "玉里橋頭臭豆腐",
+      "lat": 23.368963327229725,
+      "lng": 121.3580209628443,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-22T15:51:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@c_.04_/post/DhGQZNHk-cS",
+          "author": "@c_.04_",
+          "summary": "因為男朋友生日想去花蓮走走玩玩\n想問看看大家有沒有推薦的好玩的地方&美食！\n歡迎大家推薦🥺🩷（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-18T17:09:24.000Z",
+          "likes": 1
+        },
+        {
+          "url": "https://www.threads.com/@im_minnieday/post/DhQarrAmK3s",
+          "author": "@im_minnieday",
+          "summary": "來到玉里一定要吃臭豆腐呀！！！！\n好香好嫩好好吃 直接列入人生TOP3臭豆腐候選\n但小陳覺得如果可以不要切開 \n享受咬下去爆汁就更好了\n\n地標：玉里橋頭臭豆腐（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T15:51:42.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-8772aa8f44ae2344",
+      "name": "100seoul 首爾食堂",
+      "lat": 23.979243639276724,
+      "lng": 120.96373378271153,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T06:26:00.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jolin801009/post/DhH-C8PkTy6",
+          "author": "@jolin801009",
+          "summary": "最近大家的聖誕大餐，\n居然選中了我們家。✨🎄\n\n有人來吃韓式炸雞，\n有人點了玫瑰辣炒年糕＋金馬利，\n還有人把海鮮煎餅也安排上了。\n\n原來在埔里過聖誕，\n也可以過得很韓國ㅋㅋㅋ 🇰🇷\n\n謝謝大家把值得慶祝的日子，\n留了一個位置給 100seoul。🧡\n\n聖誕大餐的韓式部分，",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T09:07:33.000Z",
+          "likes": 1
+        },
+        {
+          "url": "https://www.threads.com/@100seoul_/post/DhPZ8OIo8ur",
+          "author": "@100seoul_",
+          "summary": "육개장｜韓式辣牛肉湯🇰🇷（冬季限定）\n\n牛油爆香，香辣紅湯裡，藏著手撕牛胸腹肉的鮮香。\n搭配黃豆芽、冬粉與滑嫩蛋花，\n每一口都暖呼呼。🍲\n\n冬季限定，今天想推薦這一鍋。\n\n配上一碗白飯，剛剛好。🍚\n\n100seoul 首爾食堂\n📍埔里·南興街284號\n⏰17:00-22",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T06:26:00.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "豐原區",
+      "id": "shop-768518fa22b107ed",
+      "name": "田心小吃",
+      "lat": 24.249820817883574,
+      "lng": 120.73473296330205,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-22T15:44:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tianxinxiaochi_fengyuan2016/post/DhQZ5E9ku0d",
+          "author": "@tianxinxiaochi_fengyuan2016",
+          "summary": "偷偷推薦一下！🤣 如果會來台中豐原，歡迎來田心小吃坐坐喔！我們有香噴噴的爌肉飯、滷肉飯和炒麵，都是在地家常味！來豐原別忘了把我們排進美食清單啦！🥰🍚❤️（台中市豐原區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T15:44:48.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@jxfxbase/post/DhO4ZmokvOf",
+          "author": "@jxfxbase",
+          "summary": "早午餐\n走過路過\n千萬不要錯過\n好吃的腳庫飯 讚👍\n#豐原 #豐原吃的 #豐原美食\n#台中美食 #腳庫飯 #美食（台中市豐原區） 店名：田心小吃（台中市豐原區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T01:32:54.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-c67d93f047afbbfe",
+      "name": "拾羽串燒專門店",
+      "lat": 23.958537496757458,
+      "lng": 120.5936552277409,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T19:38:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@picking541/post/DhLq-pAvrtV",
+          "author": "@picking541",
+          "summary": "感謝小胖哥相挺，帶領聖誕車隊專程前來拾羽🎄\n小提琴老師：愛拉小胖 🎻\n扯鈴表演：湘湘老師 🤹\n讓拾羽 5 週年慶熱鬧滾滾，提前跟大家一起過聖誕😊\n\n祝你今天有個美好的一天✨\n\n📍 拾羽串燒專門店\n彰化縣員林市中正路541號（員林火車站附近）\n📞 訂位：04-83670",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T19:38:48.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@bbq_jason/post/DhLna4VvNsF",
+          "author": "@bbq_jason",
+          "summary": "感謝小胖哥相挺，帶領聖誕車隊專程前來拾羽🎄\n小提琴老師：愛拉小胖 🎻\n扯鈴表演：湘湘老師 🤹\n讓拾羽 5 週年慶熱鬧滾滾，提前跟大家一起過聖誕😊\n\n祝你今天有個美好的一天✨\n\n📍 拾羽串燒專門店\n彰化縣員林市中正路541號（員林火車站附近）\n📞 訂位：04-83670",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T19:07:20.000Z",
+          "likes": 0
         }
       ],
       "note": ""

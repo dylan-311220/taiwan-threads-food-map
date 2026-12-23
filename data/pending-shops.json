@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T15:37:10.000Z",
+  "updatedAt": "2026-12-22T23:34:04.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -4525,35 +4525,6 @@
     {
       "county": "台中市",
       "township": "西區",
-      "id": "shop-f0636e591fa1ce2f",
-      "name": "夜間部爌肉飯",
-      "lat": 24.147023174639507,
-      "lng": 120.66418736476692,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 1369,
-      "lastMentionedAt": "2026-12-08T04:19:44.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@ceoeagle9898/post/DgrIXSMiAT0",
-          "author": "@ceoeagle9898",
-          "summary": "台中美食清單：向上豆花、美村路北平烤鴨、讚讚甜點、今日蜜麻花、仁室咖哩、嗎哪關東煮、哞一河粉、龍品魚丸、夜間部爌肉飯、泰德牛排（台中市西區）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-08T04:19:44.000Z",
-          "likes": 1369
-        }
-      ],
-      "note": ""
-    },
-    {
-      "county": "台中市",
-      "township": "西區",
       "id": "shop-708a3f8f84f76e65",
       "name": "泰德牛排",
       "lat": 24.143527286945908,
@@ -4790,35 +4761,6 @@
       "name": "林祖媽灶咖",
       "lat": 24.785871573205156,
       "lng": 121.18722222552833,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 1626,
-      "lastMentionedAt": "2026-12-07T11:47:01.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@sealcat_0831/post/DgpWwYFERMy",
-          "author": "@sealcat_0831",
-          "summary": "身為100%土生土長新竹縣關西人\n\n推薦你幾個在地人會買的美食🫪\n不要再去ㄤ估麵 拜託 \n那個已經不是以前小時候吃過的味道了🤯\n\n【餐廳區】\n1.曾家牛肉麵-大滷麵很夯 從小吃到大\n2.牛肉捲餅-從小吃到大\n3.關西水餃店-推爛水餃+肚片湯+豬肝 3組合\n4.林祖媽灶咖-煎餃",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-07T11:47:01.000Z",
-          "likes": 1626
-        }
-      ],
-      "note": ""
-    },
-    {
-      "county": "新竹縣",
-      "township": "關西鎮",
-      "id": "shop-45ca13375df02cf2",
-      "name": "源式仙草",
-      "lat": 24.783638323796442,
-      "lng": 121.18365541390096,
       "locationPrecision": "township",
       "categories": [
         "其他"
@@ -12586,35 +12528,6 @@
       "note": ""
     },
     {
-      "county": "花蓮縣",
-      "township": "玉里鎮",
-      "id": "shop-1c481b1903266c60",
-      "name": "玉里橋頭臭豆腐",
-      "lat": 23.368963327229725,
-      "lng": 121.3580209628443,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 1,
-      "lastMentionedAt": "2026-12-18T17:09:24.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@c_.04_/post/DhGQZNHk-cS",
-          "author": "@c_.04_",
-          "summary": "因為男朋友生日想去花蓮走走玩玩\n想問看看大家有沒有推薦的好玩的地方&美食！\n歡迎大家推薦🥺🩷（花蓮縣玉里鎮）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-18T17:09:24.000Z",
-          "likes": 1
-        }
-      ],
-      "note": ""
-    },
-    {
       "county": "台東縣",
       "township": "池上鄉",
       "id": "shop-cb1d904ec9b647bb",
@@ -13826,35 +13739,6 @@
       "note": ""
     },
     {
-      "county": "南投縣",
-      "township": "埔里鎮",
-      "id": "shop-8772aa8f44ae2344",
-      "name": "100seoul 首爾食堂",
-      "lat": 23.979243639276724,
-      "lng": 120.96373378271153,
-      "locationPrecision": "township",
-      "categories": [
-        "食堂"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 1,
-      "lastMentionedAt": "2026-12-19T09:07:33.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@jolin801009/post/DhH-C8PkTy6",
-          "author": "@jolin801009",
-          "summary": "最近大家的聖誕大餐，\n居然選中了我們家。✨🎄\n\n有人來吃韓式炸雞，\n有人點了玫瑰辣炒年糕＋金馬利，\n還有人把海鮮煎餅也安排上了。\n\n原來在埔里過聖誕，\n也可以過得很韓國ㅋㅋㅋ 🇰🇷\n\n謝謝大家把值得慶祝的日子，\n留了一個位置給 100seoul。🧡\n\n聖誕大餐的韓式部分，",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-19T09:07:33.000Z",
-          "likes": 1
-        }
-      ],
-      "note": ""
-    },
-    {
       "county": "新竹縣",
       "township": "竹北市",
       "id": "shop-823efe290ea6c13d",
@@ -14488,6 +14372,2877 @@
           ],
           "lastMentionedAt": "2026-12-19T13:48:33.000Z",
           "likes": 9
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-d0750f31e63c12fd",
+      "name": "柴堡早餐",
+      "lat": 22.98408008392462,
+      "lng": 120.22509539635308,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T23:34:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hearth_burger_0424/post/DhRPmB3m4sf",
+          "author": "@hearth_burger_0424",
+          "summary": "🎄🎅 叮叮噹～聖誕節要來啦！ 🔔\n\n柴柴們要暫時放下鍋鏟，回家過聖誕節啦！🐶❤️\n\n📢 柴堡公休公告\n📅 12/25（五）、12/26（六）\n公休兩日唷！\n\n這兩天先讓柴柴充飽電、補滿元氣🔋\n準備好滿滿的熱情與美味，繼續為大家服務！🥰\n\n🎁 我們約好囉！\n12/",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T23:34:04.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-470decaae6b0e91b",
+      "name": "巴豆夭",
+      "lat": 24.978482824444953,
+      "lng": 121.21768138170442,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T23:15:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@badoyao__1/post/DhRNc-2Ek7H",
+          "author": "@badoyao__1",
+          "summary": "營業時間 \n早上11:00-晚上00:00\n中午休息時間 14:30-16:00\n地址 桃園市中壢區中央西路二段144號\n排餐最低只要200元\n高達30種飲料 豐富的自助吧！\n打卡給予五星好評還有新品酥皮濃湯！\n內用還有免費加麵一次喔！！！\n肚子餓 就來巴豆夭！（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T23:15:21.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "士林區",
+      "id": "shop-c128dd6110ad55f6",
+      "name": "老院子湯包",
+      "lat": 25.127381696803234,
+      "lng": 121.55343342183566,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T23:10:12.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@renchangyue/post/DhRM3W-kvYm",
+          "author": "@renchangyue",
+          "summary": "🥟🍤 老院子湯包｜超值雙享套餐！\n\n今天想吃湯包，還是鮮蝦粿條呢？\n不用煩惱，主食搭配湯品，通通讓你自由選！😋\n\n❤️ 兩種套餐，任意搭配，每套只要200元！\n\n🥟 湯包 ＋ 任意湯品 = 200元\n\n🍤 鮮蝦粿條 ＋ 任意湯品 = 200元\n\n🍲 五款暖心湯品，任你",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T23:10:12.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-39d8ce6a166bbe00",
+      "name": "老洄味麻辣鴛鴦鍋",
+      "lat": 24.836601689173722,
+      "lng": 120.99625422064547,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T22:45:59.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lazare0819/post/DhRKFztE8kC",
+          "author": "@lazare0819",
+          "summary": "感謝您的五星肯定與美食照片分享！❤️\n\n緣分就是這麼奇妙，原本只是臨時想吃火鍋，沒想到讓我們有機會認識您！🥰\n\n也謝謝 Google 幫我們牽紅線，更謝謝招牌果凍鴨血沒有讓老闆漏氣啦！🤣\n\n老洄味自2011年創立以來，在竹北光明商圈深耕15年，堅持道地台式麻辣鍋的香、麻、辣，",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T22:45:59.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "永和區",
+      "id": "shop-87f674e4c4bd5689",
+      "name": "竹林宵夜麵",
+      "lat": 25.008447738612954,
+      "lng": 121.51644627679866,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T21:11:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@letseatbae_/post/DhQ_Rl1lrrE",
+          "author": "@letseatbae_",
+          "summary": "今天來分享新北永和的「竹林宵夜麵」，遷了新址的老店，人群只有增加沒有減少欸，永和人挺興奮的，非常捧場。斗大的招牌上面印著「竹林宵夜麵」，標榜著涼拌菜、健康滷味、每晚經過，外面都是擠滿了等待的人群，點了一碗大碗湯意麵、一份大腸＆豬頭皮，總共$170，睡覺前不要吃那麼多。湯意麵端來上",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T21:11:29.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-727d1972136771b2",
+      "name": "歐爺熱狗堡OHYEAH HOTDOGS",
+      "lat": 22.98151058670939,
+      "lng": 120.22537578088044,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-22T19:10:06.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@weiyi_lu1015/post/DhQxYvLk0UB",
+          "author": "@weiyi_lu1015",
+          "summary": "成大美食 Day 80\n\n📍煎佰客雜糧煎餅\n\n攤煎餅時就聞起來很香\n裡面有蛋、薄脆、榨菜、蘿蔔乾\n蔥花、香菜跟辣椒油\n老闆也會問你有什麼是不吃的\n\n蠻好吃的耶\n口感很豐富，薄脆真的有脆\n\n我問老闆招牌是什麼\n多加了馬鈴薯絲\n\n居然意外地搭，可以嘗試小辣\n我蠻喜歡馬鈴薯絲跟辣椒搭",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T19:10:06.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-0ddcb25884add686",
+      "name": "煎佰客雜糧煎餅",
+      "lat": 22.978758973067826,
+      "lng": 120.229556661326,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-22T19:10:06.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@weiyi_lu1015/post/DhQxYvLk0UB",
+          "author": "@weiyi_lu1015",
+          "summary": "成大美食 Day 80\n\n📍煎佰客雜糧煎餅\n\n攤煎餅時就聞起來很香\n裡面有蛋、薄脆、榨菜、蘿蔔乾\n蔥花、香菜跟辣椒油\n老闆也會問你有什麼是不吃的\n\n蠻好吃的耶\n口感很豐富，薄脆真的有脆\n\n我問老闆招牌是什麼\n多加了馬鈴薯絲\n\n居然意外地搭，可以嘗試小辣\n我蠻喜歡馬鈴薯絲跟辣椒搭",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T19:10:06.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "台東市",
+      "id": "shop-9500c4029bcf8eda",
+      "name": "青蔦菓子咖啡",
+      "lat": 22.752254280918592,
+      "lng": 121.11239967040513,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T19:05:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@travel_food_xuan/post/DhQw2tyIxXT",
+          "author": "@travel_food_xuan",
+          "summary": "｛吃遍各地美食系列｝\n\n藏在巷弄的甜點店\n喜歡布丁的人\n這間的栗子烤布丁一定要點\n還有室友推薦的蛋沙拉堡\n味道跟外面吃到的不一樣\n戚風蛋糕配上鮮奶油\n我最愛上面這一層\n店內每個角落都好有氣氛！\n先收藏起來\n下次想吃甜點就來這裡～\n\n📍青蔦菓子咖啡\n🏠台東市中華路一段559巷4",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T19:05:27.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-b50bc4a151dcc2f4",
+      "name": "丼好食",
+      "lat": 24.839970469214922,
+      "lng": 120.9959866536965,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T16:13:15.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@janieslovelylife/post/DhQdJghkreY",
+          "author": "@janieslovelylife",
+          "summary": "冬至。\n\n一家在竹北高鐵區，讓人感覺很溫暖的日本料理店。\n\n謝謝 丼好食-丼飯.刺身.和食 給老客人的溫暖。\n\n今天豪哥去買外帶，多了一大份紅豆湯圓帶回家，\n\n滿滿的湯圓和紅豆，看得見店家滿滿的祝福和用心。\n\n剛好今天很累就不用煮湯圓了，可以放鬆休息。\n\n感謝丼好食的照顧唷。\n\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T16:13:15.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-1dd27d7f7bf052b8",
+      "name": "馬蓋先美食玉里麵",
+      "lat": 23.369005411612118,
+      "lng": 121.36071158617533,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T15:47:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@im_minnieday/post/DhQaLODGH_z",
+          "author": "@im_minnieday",
+          "summary": "來玉里吃玉里麵啦～～～\n算是飽腹一餐 沒啥特別驚艷的 樸實的晚餐\n簡簡單單的 幫一天畫下一個句點🖤\n\n地標：馬蓋先美食玉里麵\n友善：寵物裝籠可入內用餐（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T15:47:16.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "土城區",
+      "id": "shop-2768f869bb85867a",
+      "name": "108堂烘焙",
+      "lat": 24.961957531090256,
+      "lng": 121.44902256885634,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T15:33:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@__eataway__/post/DhQYm5kmCEd",
+          "author": "@__eataway__",
+          "summary": "📍好好味 好吃傾心的美味座標：新北土城 公園街角的一隅 備受好評的甜點工藝烘焙工坊🥹屬於低調強的那種店😋\n想吃的品項 一律建議預約吧🫶🏼\n\n108堂烘焙\nhttps://maps.app.goo.gl/bEBQF8QdA7UR1FYL9￼（新北市土城區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T15:33:35.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "信義區",
+      "id": "shop-9a32352d6f8da5b0",
+      "name": "李家鮮味米粉湯",
+      "lat": 25.126436342412454,
+      "lng": 121.77079404745557,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T13:38:20.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lin._.12.03/post/DhQLa1uEmRb",
+          "author": "@lin._.12.03",
+          "summary": "🍜 基隆美食推薦｜這家真的不要錯過！！！\n\n今天必須來推薦一家好吃到想幫他做一台宣傳車 讓大家都知道這間店🤤\n\n大家可能會以為來這裡就是吃海鮮米粉湯的，但我跟你們說……\n\n⚠️ 小菜才是真正的隱藏版驚喜！\n\n每一道都好吃到讓人忍不住想再點一盤，真的是一道比一道還驚艷！😍\n\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T13:38:20.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-58e459f78f1690b8",
+      "name": "茉里more",
+      "lat": 22.98081064011597,
+      "lng": 120.22714001373312,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T13:36:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tsai_tsai_cake/post/DhQLQcoGhTe",
+          "author": "@tsai_tsai_cake",
+          "summary": "🎯 台南東區義大利麵\n\n📍 茉里more\n-\n📝這次跟朋友來吃這間義大利麵店！\n每一道餐點上桌，老闆都會特別講解製作的過程！\n使我們在品用每道餐點的時候，能深切感受老闆的用心！\n同時老板在還會用心擺盤！\n義大利麵和燉飯上會用蔬食點綴成一座小山⛰️超酷的😎\n超級推薦大家來這",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T13:36:55.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-9e3a75ac6f0e922d",
+      "name": "來呷飯川食堂員林店",
+      "lat": 23.957436573586634,
+      "lng": 120.5928276394293,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T13:34:49.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ljb20260702/post/DhQLBGNkqZ4",
+          "author": "@ljb20260702",
+          "summary": "🌶️ 來呷飯川食堂員林店🌶️\n🏠 地址：彰化縣員林市光明南街83號\n🕑 營業時間： 11:30-14:30 ｜ 17:00-21:00\n☎️ 訂位電話： 04-8337119 \n🅿️ 停車場：員林市惠明街19巷1號對面（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T13:34:49.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "關西鎮",
+      "id": "shop-dc624ea0dcffba8f",
+      "name": "一銀麵",
+      "lat": 24.787756184481573,
+      "lng": 121.18527993514915,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T13:33:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@erichong103/post/DhQKz6nFdTY",
+          "author": "@erichong103",
+          "summary": "路過新竹關西「一銀麵」，遠遠就被滿滿的人潮和超可愛的聖誕佈置吸引🎄\n攀在柱子上的聖誕老公公、拐杖糖門框跟薑餅人立牌，差點忘了這是一間在地人氣老宅麵店！\n​走進店裡更是別有洞天，挑高的紅磚牆配上復古木樑屋頂、暖黃吊燈與木質桌椅，整體乾淨又有溫度；點餐櫃檯前排著隊、店裡也坐滿了用餐",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T13:33:04.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-94f0007e370ebb62",
+      "name": "佬闆食堂",
+      "lat": 25.01228257190814,
+      "lng": 121.45421345845732,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T12:53:49.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bossshokudo/post/DhQGUyRlmrW",
+          "author": "@bossshokudo",
+          "summary": "🎄 12/24 平安夜特別企劃｜全新駐唱歌手登場！\n\n今年的平安夜，佬闆食堂迎來了一位新朋友。\n\n🎙️ 陳相合 XIANG\n\n帶著一把吉他，第一次來到板橋，\n也把屬於他的音樂帶進了佬闆食堂。\n\n冬天的夜晚，適合相聚、適合微醺，\n也適合聽一首喜歡的歌。\n\n這個平安夜，就讓現場的",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T12:53:49.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-c82165123069df00",
+      "name": "游外省麵",
+      "lat": 23.958582358281834,
+      "lng": 120.59237368352788,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T11:38:15.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@songyuepan/post/DhP9q9REf9z",
+          "author": "@songyuepan",
+          "summary": "外省麵(游)酸辣湯，彰化縣員林市\n\n二訪，騎樓下的在地庶民美食，座位不多，生意很好，常要併桌，麻醬麵ok，燙青菜+肉燥份量多，沒勾芡的酸辣湯是強打，很多人單點外帶。\n店家客氣親切！算是有自己特色的小吃店。\n\n510彰化縣員林市黎明里中正路255號\n\n#彰化 #igfood #員林",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T11:38:15.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "小港區",
+      "id": "shop-2a6fe17452026855",
+      "name": "伍賀野餐館",
+      "lat": 22.545870311284048,
+      "lng": 120.35524482795454,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T11:38:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@wuhoya_0810/post/DhP9pmBjYyI",
+          "author": "@wuhoya_0810",
+          "summary": "🎄 聖誕節，返來呷飯 🎄\n\n有一種熟悉，叫做返來呷飯。\n這個聖誕，不用去人擠人，\n帶最重要的人，來伍賀野好好吃一頓。\n\n✨ 聖誕海陸雙人套餐 ✨\n海陸雙主餐 × 暖心茶拿鐵\n🥩 精選肉品 2選1\n🐟 嚴選海味 2選1\n🧋 暖心飲品 3選2\n\n一份定食，一份溫暖，一份人情",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T11:38:03.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "蘆洲區",
+      "id": "shop-874786432b573adc",
+      "name": "森七七",
+      "lat": 25.08956904631113,
+      "lng": 121.47143127489129,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T11:33:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sevenforest77/post/DhP9KiEj7UW",
+          "author": "@sevenforest77",
+          "summary": "我們都跳成這樣了🥹\n\n森七七耶誕限定餐點\n\n今天開始就能吃到啦🫶🥰\n\n民族店＆長樂店同步供應：\n\n☎️電話或私訊✉️訂位都ok✌️\n\n🏠民族店 ：02 8285 5478\n🏠長樂店：02 8285 5378\n\n#森七七 #耶誕限定餐 #耶誕變身 #蘆洲美食 #新北早午餐",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T11:33:48.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-593ad1363f012b47",
+      "name": "石頭燒餅",
+      "lat": 24.978979826047148,
+      "lng": 121.2169306988632,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T11:32:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kirakacha.go/post/DhP89Xcgh0I",
+          "author": "@kirakacha.go",
+          "summary": "逛中壢夜市必吃這家1981年創立的排隊老店「石頭燒餅」🔥\n\n現點現烤餅皮超酥脆，咬下去卡滋作響，內餡給料完全不手軟！\n\n🍓 必點推薦：\n▪️ 草莓爆漿卡士達 $80：冬季限定！新鮮草莓＋濃郁卡士達超欠吃\n▪️ 古早味花生芝麻 $30：經典銅板價，香氣十足\n▪️ 總匯起司沙拉 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T11:32:04.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "龜山區",
+      "id": "shop-28e41c59be8db628",
+      "name": "李大嘴陝西涼皮",
+      "lat": 25.021898120088505,
+      "lng": 121.35421514305332,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T11:30:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lidazuei/post/DhP8vd-kyZ1",
+          "author": "@lidazuei",
+          "summary": "安安ᡴ⁽˶ᵔᴗᵔ˶⁾ꪫ我是小吃店路過\n📍桃園龜山 李大嘴陝西涼皮\n小店邀請您體驗來自陝西的開胃美食\n我們主打「手工涼皮」\n入口既彈牙又滑溜🥢\n秋冬增加熱食品項\n涼風徐徐，來碗羊湯，配上肉夾饃\n不用坐飛機就能品嘗到西北美食！\n-\n⏰營業時間\n週二至週日\n上午11:30-13:3",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T11:30:05.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "信義區",
+      "id": "shop-d51d8a534c3d495e",
+      "name": "1632 Cafe & Diner",
+      "lat": 25.12804740520333,
+      "lng": 121.7731223605707,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T10:12:47.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kuowei.iam/post/DhPz5JGgGWJ",
+          "author": "@kuowei.iam",
+          "summary": "抽到 Lynx 野炊組的時候我真的笑出來 XD\n我帶去的明明是不鏽鋼鍋，怎麼回來變成上山開伙的裝備了\n\n雙主菜還坐郵輪來，看起來很划算，但我沒真的算 XD\n甜點是朋友的，我只有拍的份，哭啊\n\n📍1632 Cafe & Diner｜基隆市信義區義六路32號\n藏在巷子裡，那天門口還",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T10:12:47.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-19b61d3e84692e3a",
+      "name": "吾料町",
+      "lat": 24.835723044174866,
+      "lng": 120.99140960326544,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T09:39:46.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@washoku_89/post/DhPwHd1AfTu",
+          "author": "@washoku_89",
+          "summary": "🍶 尾牙・春酒・企業聚餐，預約開放中！\n\n吾料町提供精緻日式料理，打造專屬聚餐體驗。\n\n✔ 企業包場\n✔ 客製化菜單\n✔ 包廂席次 8–16 位\n✔ 高質感宴席安排\n\n無論尾牙、春酒或企業聚餐，\n都能為您的團隊安排一場有質感的日式饗宴。\n\n📍 吾料町日式料理\n新竹縣竹北市高鐵",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T09:39:46.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "中山區",
+      "id": "shop-37ee5c8bcda8c745",
+      "name": "五連莊",
+      "lat": 25.067879350728617,
+      "lng": 121.53734051041428,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T09:17:31.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@udngpower/post/DhPtkRhjmVA",
+          "author": "@udngpower",
+          "summary": "中山區港式茶樓五連莊正式開幕，餐廳美食（台北市中山區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T09:17:31.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "草屯鎮",
+      "id": "shop-b23596c6ad4c979d",
+      "name": "波嶼 Boring Café",
+      "lat": 23.984742922865646,
+      "lng": 120.73275277409017,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 5,
+      "lastMentionedAt": "2026-12-22T06:59:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jiecih/post/DhPdu7pkrbH",
+          "author": "@jiecih",
+          "summary": "草屯想吃韓國甜點\n又有新選擇啦‼️🇰🇷\n\n這次吃到的生起司大福\n真的跟一般印象中的大福不太一樣！\n\n草莓和綠葡萄咬下去都很有水分\n水果的香甜搭配濃郁生起司\n吃起來清爽又有層次\n\n蜂蜜口味也很有驚喜\n裡面不只有蜂蜜\n還真的吃得到一塊塊蜂巢！\n原本以為會很甜\n沒想到甜度比想像中溫",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T06:59:41.000Z",
+          "likes": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "沙鹿區",
+      "id": "shop-0ef156b3a0793900",
+      "name": "夕暮拉麵",
+      "lat": 24.231258560311282,
+      "lng": 120.58264071793698,
+      "locationPrecision": "township",
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T05:40:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@quynh._.nhie/post/DhPUtq8mXCL",
+          "author": "@quynh._.nhie",
+          "summary": "沙鹿夕暮拉麵，免費加麵、自助茶飲，好吃（台中市沙鹿區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T05:40:18.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-b276881d2bbb083a",
+      "name": "冰德",
+      "lat": 24.981419865720607,
+      "lng": 121.21493190432592,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T05:37:52.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bingde.ice/post/DhPUaLtj5MY",
+          "author": "@bingde.ice",
+          "summary": "今天，湯圓怎麼配？🍡\n先選湯底，再選大小。\n清香桂花甜湯、綿密紅豆湯、濃郁花生湯、溫潤杏仁茶。\n小湯圓 $80 起，大湯圓每份芝麻 2 顆＋花生 2 顆。\n外帶回家，和家人吃一碗湯圓。\n📍冰德 BINGDE\n預訂 03-422-3732，也可用官方 LINE 聯繫。\n——掌櫃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T05:37:52.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "中山區",
+      "id": "shop-782688955bcf1efd",
+      "name": "樂翻轉鬆餅",
+      "lat": 25.06963535896849,
+      "lng": 121.53854472190432,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T05:37:45.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chihchunliu/post/DhPUa7XET8s",
+          "author": "@chihchunliu",
+          "summary": "您好！我是-樂翻轉鬆餅😊🫶\n長期固定配合辦公室下午茶\n自薦下午茶點可以供您搭配\n🍰主餐有：鬆餅、可頌、吐司、酸種麵包可鹹甜搭配供您選擇\n🍰附餐有：生菜、水果、薯泥沙拉、果凍、奶酪、蛋糕、香蕉塔、大幅、雞蛋糕及手作甜點可供選擇。\n🍰若是單點鬆餅可選兩種口味，鹹甜任搭，讓下",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T05:37:45.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-18c19dc03dd26d4c",
+      "name": "亞米。亞米。",
+      "lat": 24.072616874952317,
+      "lng": 120.57021354238194,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T05:29:17.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ninichen678/post/DhPTbNmDLH6",
+          "author": "@ninichen678",
+          "summary": "輕輕落下的糖粉，如雪花 ❄️ 一般輕柔，\n呼應冬天的季節。\n冬至快樂，今天也留一點甜給自己。\n現烤酥脆的泡芙，\n手工奶油餡，再放上新鮮草莓，\n一口咬下，酸甜剛剛好 🍓\n\n草莓塔泡芙 · 季節限定\n數量有限，售完為止\n\n亞米。亞米。 法式現烤泡芙專賣店\n星期二至六 14:00–2",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T05:29:17.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-562029c7e6ac29ea",
+      "name": "超好吃滷肉飯",
+      "lat": 23.37054501640345,
+      "lng": 121.3584223666743,
+      "locationPrecision": "township",
+      "categories": [
+        "滷肉飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T05:09:23.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@f0972206270/post/DhPRLI0Emmr",
+          "author": "@f0972206270",
+          "summary": "@精選 \n聖誕節快到了🎁！\n今年就來玉里品嚐在地好滋味吧😋。\n熱騰騰的 超好吃滷肉飯 +上暖心暖胃滴 #太祖魷魚羹肉羹\n老闆已經準備好碗筷，隨時等著大家來溫暖滴過個愉快的節日喔🍲！\n#超好吃滷肉飯祝大家有個愉快的聖誕節\n#玉里\n#美食\n#滷肉飯\n#玉里麵\n地址:\n#花蓮縣玉",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T05:09:23.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "南區",
+      "id": "shop-4c77b3777fec227d",
+      "name": "老六涼麵",
+      "lat": 22.954340867475395,
+      "lng": 120.19133731670101,
+      "locationPrecision": "township",
+      "categories": [
+        "涼麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T04:44:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@llama.3402618/post/DhPOSirmA5r",
+          "author": "@llama.3402618",
+          "summary": "如果您喜歡涼麵，老六涼麵歡迎您光臨\n老六涼麵（利南總店）\n店址：台南市南區新興路481巷（利南黃昏市場）\n營業時間：下午14:30-晚上18:30 \n每週一公休\n電話☎️：0928387678\n\n老六涼麵（金華店）\n店址：台南市南區金華路二段39巷99號\n營業時間：早上07:00",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T04:44:13.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "草屯鎮",
+      "id": "shop-6589a5462c5a30c8",
+      "name": "咪塔",
+      "lat": 23.982646394293127,
+      "lng": 120.73314926451515,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T04:12:10.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mita33036/post/DhPKoCMkwbi",
+          "author": "@mita33036",
+          "summary": "午安😊：\n\n‼️本週只有今日（週二）和明日（週三）營業喔‼️\n\n接下來咪塔會連休五天，放心～這次限定口味會有\n\n三週的時間，喜歡草莓的朋友別錯過囉❤️\n\n預祝大家\n\n聖誕快樂。  行憲紀念日快樂。\n\n☎️訂購專線：0911-330362\n❤️營業時間：12:30～18:30（或",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T04:12:10.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-ea3245b9e65292d4",
+      "name": "菊肉圓",
+      "lat": 23.98194387579156,
+      "lng": 120.96097650797284,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-22T04:00:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chueat_man/post/DhPJRgsiOGw",
+          "author": "@chueat_man",
+          "summary": "\"原來肉圓還能兩吃\"埔里排隊肉圓老店😋（南投縣埔里鎮） 店名：菊肉圓（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T04:00:21.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-078e9ea1844b72a8",
+      "name": "梅鄉梅子雞",
+      "lat": 22.97858657663844,
+      "lng": 120.22901757534142,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T03:35:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mx_changrong18/post/DhPGalKIP0Z",
+          "author": "@mx_changrong18",
+          "summary": "台南東區長榮路店家梅鄉梅子雞，牛肉湯火鍋好吃推薦（台南市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T03:35:22.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "中山區",
+      "id": "shop-d2ce60098b878c20",
+      "name": "仁和小吃店",
+      "lat": 25.15231427862974,
+      "lng": 121.73203600137332,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T03:30:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@renhe.eatery_1953/post/DhPFzqyk0mT",
+          "author": "@renhe.eatery_1953",
+          "summary": "🌨️🍜🍚🥢☔️\n\n節氣小食堂｜冬至 Winter Solstice\n2026/12/22  8:05\n\n🔥店長招牌｜什錦炒麵｜煙燻豬頭皮\n💪七十年老店自製｜豆干包 ｜魚丸\n\n--- --- ---\n仁和小吃店\nRen He Diner\nauthentic Taiwan",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T03:30:03.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-845820b9a40a3686",
+      "name": "丞星雞肉飯專門店",
+      "lat": 23.979158829633022,
+      "lng": 120.959964773785,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T03:27:01.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jun_eat.0852/post/DhPFdJ0DwJd",
+          "author": "@jun_eat.0852",
+          "summary": "從229號搬到225號的無骨雞肉飯，肉量超多一次滿足！菜多到差點吃不完！\n\n📌店名：丞星雞肉飯專門店\n📌營業時間：10:00-20:00\n📌地點：南投縣埔里鎮中山路二段225號\n#美食 #南投 #埔里 #雞肉飯 #爆多（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T03:27:01.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "前鎮區",
+      "id": "shop-d4e6300ef246840f",
+      "name": "東港飯湯",
+      "lat": 22.5947115304799,
+      "lng": 120.31027401541161,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T03:04:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aear22331/post/DhPC356k8MZ",
+          "author": "@aear22331",
+          "summary": "冬至吃湯圓，也要一碗熱湯 🍲\n今天冬至，湯圓吃完，再來一碗熱呼呼的海鮮飯湯 120 元剛剛好；招牌飯湯 90 元一樣有，湯頭都是鮪魚先拌炒才入湯，鮮甜濃郁。\n休息一天回來煮湯了，大白蝦、石蚵、花枝都在裡面，料滿到看不見飯。\n冬至你會先吃湯圓，還是先喝一碗飯湯？留言告訴老闆娘！\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T03:04:40.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-e0ae397c889f13d1",
+      "name": "芋見.遇見",
+      "lat": 23.95925367895018,
+      "lng": 120.59118186236361,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T01:47:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@a0975032582/post/DhO6E2zmCjC",
+          "author": "@a0975032582",
+          "summary": "冬至到啦～大家吃湯圓了嗎？🥣\n別人家煮湯圓，我們家炸芋泥球！🤣\n\n一樣圓圓滾滾，一樣幸福滿滿！\n吃完湯圓，再來幾顆熱騰騰的芋泥球，\n讓幸福加倍、好運翻倍！💜\n\n🔥 酥炸芋泥球系列，買五送一！\n現點現炸，外酥內綿，記得趁熱吃唷！\n\n祝大家冬至快樂，平安健康、團團圓圓。\n\n\ud83c",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T01:47:33.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-547341fb77d88ecf",
+      "name": "蔬布起·蔬食早午餐",
+      "lat": 24.99930919356069,
+      "lng": 121.297964180972,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T01:01:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@subuchity/post/DhO0z-tGNmd",
+          "author": "@subuchity",
+          "summary": "大家好！來自桃園的蔬食早午餐店 🌱\n\n我們是 蔬布起·蔬食早午餐 桃園店 💛\n\n提供各式蔬食早午餐、漢堡、吐司、蛋餅、咖哩飯及鍋燒意麵等餐點。\n\n我們相信，好吃的美食不分葷素，\n無論是不是吃素的朋友，都能在這裡找到喜歡的味道！😋\n\n如果有機會來桃園，歡迎來找我們吃早餐、吃午",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T01:01:33.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-e2b4b9ca6ff585fe",
+      "name": "品都",
+      "lat": 25.01440900816358,
+      "lng": 121.45928024719616,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-22T01:00:28.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@andyho0325/post/DhO0sGZk5KP",
+          "author": "@andyho0325",
+          "summary": "還真的挺好吃的😋\n難怪那麼多年了還是每天爆多人\n#品都#板橋（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T01:00:28.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-093938e5f3113c02",
+      "name": "口袋溫食",
+      "lat": 23.95336218585489,
+      "lng": 120.59116573357747,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T00:44:50.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@todays20170426/post/DhOy5T_DQeW",
+          "author": "@todays20170426",
+          "summary": "每天早上叫醒我的不是夢想，\n也不是鬧鐘，\n而是早餐。🤣\n\n吃早餐前：不想上班、不想說話、不想面對世界。\n\n看到早餐後：\n能量100% 🔋\n快樂100% 😍\n上班意願……依然0%。😂\n\n工作是為了生活，\n但早餐是為了讓生活值得！\n\n你也是早餐充電型人格嗎？\n\n📍口袋溫食\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T00:44:50.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-eea612bbf526474e",
+      "name": "川阜和牛燒肉",
+      "lat": 24.841545642786297,
+      "lng": 120.99112216906997,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T00:27:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chuanfu1201/post/DhOw8sjmvFC",
+          "author": "@chuanfu1201",
+          "summary": "◦⚬ ─ ─ ♡ ˊ˗\n奢華美味，從視覺到味蕾都令人驚艷✨\n厚切和牛菲力，經過炙燒後鎖住豐富肉汁，\n外層焦香、內裡粉嫩，口感軟嫩細緻，\n每一口都能感受到和牛迷人的濃郁肉香🤤\n最後撒上金箔點綴，增添精緻奢華的視覺饗宴，\n不只美味，更是餐桌上的亮眼焦點❤️\n這份極致美味，值得你來細",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T00:27:48.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "安平區",
+      "id": "shop-323ecdc0cbebc996",
+      "name": "六吋盤",
+      "lat": 22.987673830777446,
+      "lng": 120.1663460624094,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T23:18:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kai._.o18/post/DhOo-dLD9Yg",
+          "author": "@kai._.o18",
+          "summary": "今天冷冷的，濃湯剛好\n\nUber Eats 濃湯買一送一\n原味蛋餅、紅茶也一起買一送一\n\n不用出門，點開 Uber Eats 搜六吋盤安平店就好\n\n台南早午餐 #安平美食（台南市安平區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T23:18:22.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "小港區",
+      "id": "shop-4392ba5909f7cd1f",
+      "name": "肚肚打雷了早午餐",
+      "lat": 22.546557653925383,
+      "lng": 120.35417552147707,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-21T23:13:15.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@rumbling_tummy.tw/post/DhOoa0jkzOr",
+          "author": "@rumbling_tummy.tw",
+          "summary": "⚡ 早餐選擇障礙的你，想吃得滿足，甜派還是鹹派？\n\n冬至吃湯圓，甜鹹派又要開戰了！🤣\n\n但小編發現，早餐界也有派系之爭！\n\n🍞 甜派：甜吐司配奶茶\n🍳 鹹派：蛋餅配鍋燒麵\n😎 小孩才做選擇派：我全都要！\n\n吃湯圓長一歲，吃早餐長元氣。\n年紀可以慢慢長，肚肚不能餓著！\n\n脆",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T23:13:15.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "大里區",
+      "id": "shop-ade80d2f1243df43",
+      "name": "Old-woman 早午餐·私房料理",
+      "lat": 24.097265321583887,
+      "lng": 120.68957049439231,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T19:25:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@nancy.chien820/post/DhOOXdflrcc",
+          "author": "@nancy.chien820",
+          "summary": "From「#Albee隨食記🍴」\n\n歡迎大家來用餐🍽️\n\n玫瑰鹽牛排/香煎鮭魚拼盤/\n馬扎瑞拉起司條/\n招牌水果茶/黃金柚子茶\n\n店裡超高人氣餐點\n\n#大里美食 #台中早午餐 #大里早午餐 #台中美食 \n\n📍地點：Old-woman 早午餐·私房料理\n🏠地址：台中市大里區",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T19:25:38.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-4ffe134ff6a76ea3",
+      "name": "川飯",
+      "lat": 24.978727319752803,
+      "lng": 121.21173797741665,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T18:55:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@z531230/post/DhOK7NkCIA-",
+          "author": "@z531230",
+          "summary": "🌬️ 最近天氣冷颼颼、變冷了！\n\n有沒有也開始想喝熱湯、吃熱食了呢？\n天氣一冷~\n就特別想念家裡那一鍋熱騰騰的湯\n\n冷空氣報到了！天氣冷冷的，就該來一碗熱騰騰的御品蔭瓜香菇雞湯！\n\n冷冷的天氣，最幸福的事情莫過於喝上一口熱湯，暖胃又暖心！\n\n［川飯］以雞肉搭配香菇與蔭瓜慢煮，讓",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T18:55:32.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-92527b03141948d8",
+      "name": "sue義杯pasta",
+      "lat": 25.012211007095445,
+      "lng": 121.45756365300984,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T18:23:15.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@suepasta_88/post/DhOHOabk_y2",
+          "author": "@suepasta_88",
+          "summary": "當老闆在認真切菜…，\n那個後面阿嘟不要咬唇\n\n#sue義杯pasta #板橋義大利麵 #美食（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T18:23:15.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-301c0c1168e852f6",
+      "name": "酸奶多",
+      "lat": 24.998315510795756,
+      "lng": 121.29648994583047,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T17:57:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jin.ling.chang/post/DhOES7Dj7zo",
+          "author": "@jin.ling.chang",
+          "summary": "酸奶多 桃園 💖\n\n回顧自2020年6月底\n那一年，酸奶多誕生了，來到了我們桃園區\n一路走來，真的很不容易\n尤其是在2020年疫情剛開始的時候🥺\n也是全球各地最艱難的時刻……\n\n品牌建立，真的是來之不易\n艱難時刻，點滴在心頭\n非常感謝大家，陪伴我們度過許多風風雨雨\n創立品牌，",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T17:57:39.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-5f6d44be6eeb661c",
+      "name": "來碗粥",
+      "lat": 23.9557193385214,
+      "lng": 120.59148969787137,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T16:42:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@laiwanzhou2015/post/DhN6D2IiWdf",
+          "author": "@laiwanzhou2015",
+          "summary": "你們是用飯煮成粥的嗎？」🍚\n今天一對夫妻經過，看著菜單慢慢走進來，疑惑地問\n「不是喔，我們是用生米熬的🔥」\n「哇好特別！我們下次來吃看看！」\n\n為什麼堅持生米慢慢熬？\n因為米粒熬到開花、澱粉完全糊化\n腸胃好消化、好吸收✨\n泡飯雖然快，對胃的負擔就比較大\n老實說，粥媽大學時超愛",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T16:42:04.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "id": "shop-8acadf3d7d934b17",
+      "name": "玉里麵",
+      "lat": 23.99659507133593,
+      "lng": 121.61129426489661,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-21T16:04:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@agoodlife1986/post/DhN3YKJFsFZ",
+          "author": "@agoodlife1986",
+          "summary": "花蓮玉里麵，地址花蓮市國裕里富強路238號（花蓮縣花蓮市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T16:04:58.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-c48c9bf951d2ee0a",
+      "name": "宅豆花",
+      "lat": 23.95848441062028,
+      "lng": 120.59387494239719,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-21T14:59:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@gracie_ppy/post/DhNv6DsEy2S",
+          "author": "@gracie_ppy",
+          "summary": "員林 宅豆花 這次我點「綜合豆花」 \n豆花的口感好嫩 沒有我害怕的豆味 配料的比例很棒（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T14:59:27.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-a7fe41c6abfc7609",
+      "name": "玉里臭豆腐",
+      "lat": 23.372783606469827,
+      "lng": 121.35907851987488,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 5,
+      "lastMentionedAt": "2026-12-21T12:59:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@dustin_7717/post/DhNiH8Xj6W-",
+          "author": "@dustin_7717",
+          "summary": "第一次約會千萬不要\n來吃這間臭豆腐！\n不然第一餐很有可能\n就是散夥飯了🤣\n\n這真的是我吃過最臭的臭豆腐\n嘴巴一直嫌臭，筷子倒是沒停過。\n\n吃完真的滿後悔的……\n靠！早知道就點大份的了😂\n\n#玉里臭豆腐 #花蓮美食 #玉里美食 #台灣小吃 #排隊美食（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T12:59:03.000Z",
+          "likes": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-a51a7bc6f4486acb",
+      "name": "蝦町",
+      "lat": 25.012724564736402,
+      "lng": 121.45758448157473,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T12:44:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@29645757sd/post/DhNgdQrmlhE",
+          "author": "@29645757sd",
+          "summary": "‼️今年聖誕節來點不一樣的吧~\n\n‼️歡迎蒞臨品蝦\n‼️請務必提早預訂餐點\n‼️給自己一頓美味又健康無毒的餐點\n\n📍蝦町館前旗艦店\n📍板橋區館前西路162號\n📍（02）2964-5757\n\n📍蝦町館前旗艦店\n📍新北市板橋區館前西路162號\n📍（02）2964-5757",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T12:44:29.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "北區",
+      "id": "shop-d6ba10b8aa25658b",
+      "name": "甜蜜密雞蛋仔",
+      "lat": 24.82801151903563,
+      "lng": 120.94319716029602,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T12:41:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@honeysecret165/post/DhNgIW-m2Ps",
+          "author": "@honeysecret165",
+          "summary": "🍵 抹茶控集合！紅豆控也別想逃！❤️\n\n當濃郁抹茶遇上香甜紅豆，這個經典組合直接搬進雞蛋仔裡啦！\n\n每一顆都看得見飽滿紅豆，外層酥脆、內裡Q彈，淡淡的抹茶清香搭配紅豆的綿密香甜，甜而不膩，越吃越涮嘴！😋\n\n✨ 日式風味，港式口感\n✨ 真材實料，現點現烤\n✨ 每一口都是甜蜜的小",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T12:41:36.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-2a67957e962c1810",
+      "name": "寸有思",
+      "lat": 24.83617945677882,
+      "lng": 120.99469773937591,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T12:39:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@somiss.bento2026/post/DhNf1_AoNj1",
+          "author": "@somiss.bento2026",
+          "summary": "𝐃𝐀𝐘 𝟏𝟒｜現點現做的日常 🍱\n\n有些朋友來到寸有思，可能會發現我們的餐點需要稍微等候一下。\n\n門市現場採取先點餐、先製作的方式，依照訂單順序安排出餐，希望每位朋友都能享用到剛製作完成的餐點。\n\n遇到午餐、晚餐的尖峰時段，等候時間可能會稍微長一些。\n\n如果今天的行程",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T12:39:05.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "田中鎮",
+      "id": "shop-75a7a0192fb415a3",
+      "name": "學咖啡",
+      "lat": 23.857077105363548,
+      "lng": 120.59120773708705,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T12:38:49.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@coffe_elogy/post/DhNfxusDgau",
+          "author": "@coffe_elogy",
+          "summary": "【田中內行人的神級午餐標配！🤣】\n開了10年精品咖啡,對風味的講究早就是職業病☕️！能讓我一吃十幾年的「客家人便當店」,憑的就是真本事！整片厚實真・鱈魚、酥香黃金大雞腿、膠質滿滿的手切滷肉飯,每一口都是天花板等級的職人水準,沒提前打電話真的會撲空！\n搶到便當別急著走,直接帶進學",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T12:38:49.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "田中鎮",
+      "id": "shop-d4f65ad0d60ce277",
+      "name": "客家人便當店",
+      "lat": 23.859683239490348,
+      "lng": 120.58931319218738,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T12:38:49.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@coffe_elogy/post/DhNfxusDgau",
+          "author": "@coffe_elogy",
+          "summary": "【田中內行人的神級午餐標配！🤣】\n開了10年精品咖啡,對風味的講究早就是職業病☕️！能讓我一吃十幾年的「客家人便當店」,憑的就是真本事！整片厚實真・鱈魚、酥香黃金大雞腿、膠質滿滿的手切滷肉飯,每一口都是天花板等級的職人水準,沒提前打電話真的會撲空！\n搶到便當別急著走,直接帶進學",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T12:38:49.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-93bd1ef24a761b7b",
+      "name": "森林敘事",
+      "lat": 25.012249780270086,
+      "lng": 121.45504617380026,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 5,
+      "lastMentionedAt": "2026-12-21T12:38:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shawn.liu_/post/DhNfzGoGMSl",
+          "author": "@shawn.liu_",
+          "summary": "板橋人 請把這間餐廳放入口袋名單內 值得二訪的好店🫶🫶\n店內位子少記得預約 然後一定要點燉飯喔！超好吃😋（新北市板橋區） 店名：森林敘事（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T12:38:41.000Z",
+          "likes": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-d1a868af3bea1192",
+      "name": "心蔬食",
+      "lat": 23.094802875562674,
+      "lng": 121.21783248569466,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T10:05:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@blue_birdmmmmmmmmm/post/DhNORiLEqgw",
+          "author": "@blue_birdmmmmmmmmm",
+          "summary": "心蔬食團體蔬食便當，台東池上美食便當（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T10:05:33.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "南區",
+      "id": "shop-cd71c6eca731384b",
+      "name": "聞臭吃香",
+      "lat": 24.12331762417029,
+      "lng": 120.66648935301748,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-21T06:18:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pai_hsien_tse/post/DhM0PhYmF1a",
+          "author": "@pai_hsien_tse",
+          "summary": "值得推薦的台中美食「聞臭吃香」臭豆腐\n地點在：台中市南區南門路68號（台中市南區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T06:18:05.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "三民區",
+      "id": "shop-76b90e4a8d656f4a",
+      "name": "君腿庫飯",
+      "lat": 22.649596372167544,
+      "lng": 120.3147807225147,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T06:07:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jingweihong/post/DhMy-xpoIvR",
+          "author": "@jingweihong",
+          "summary": "📍高雄三民區｜君腿庫飯\n\n今天午餐來吃點台式古早味～\n滷得油亮的腿庫肉，搭配筍乾、豆腐，再加上一顆荷包蛋，配碗蒸蛋湯，就是簡簡單單的一餐。😋\n\n🍚 腿庫飯 $120\n🥣 蒸蛋湯 $50\n\n🕒 10:30–20:30（內用至20:00）\n\n#高雄美食 #三民區美食 #君腿",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T06:07:05.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-1e9124018c47ab2d",
+      "name": "傳承古早味油飯",
+      "lat": 23.953945812924392,
+      "lng": 120.59059449683375,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T05:56:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@imlovinit071/post/DhMxySCIB8Y",
+          "author": "@imlovinit071",
+          "summary": "📣 員林的朋友～\n下午來點古早味吧！\n\n今天的美味油飯還買得到唷！😍\n香噴噴、粒粒Q彈，\n當下午茶或晚餐都適合！\n\n還沒準備晚餐的朋友，\n快來找板娘，把美味帶回家❤️\n\n✨ 提前預訂再取餐，美味不錯過！\n\n🎁 彌月禮盒｜準媽媽免費試吃\n💕 歡迎公司行號、機關團體訂餐\n\n\ud83d",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T05:56:37.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-98cb80ea92beff5f",
+      "name": "頑山",
+      "lat": 24.980717996490423,
+      "lng": 121.21473504768444,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T05:48:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@xxiicyc/post/DhMw3h4j45G",
+          "author": "@xxiicyc",
+          "summary": "推一個中壢頑山\n看菜單第一印象是覺得東西很便宜😆\n（以熱炒店價格來說）\n東西好吃，走精緻路線（份量少😅）\n小家庭：2大1小的份量～\n我們是6位大人1位2歲童（有兒童椅）\n大概點了8道菜1鍋湯\n很值得再回訪！！！😍😍😍\n店門口可以勉強停6台汽車（認識的可以前後停）\n昨天又",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T05:48:36.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-97ad2b0022628e88",
+      "name": "昌記甘蔗雞",
+      "lat": 23.97968744792859,
+      "lng": 120.96024579919127,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-21T04:17:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@abbycheen/post/DhMmbKYjyav",
+          "author": "@abbycheen",
+          "summary": "明天就是冬至啦！雞肉準備好了嗎？\n\n📍昌記甘蔗雞 幫你準備🙌🏻\n\n冬至除了吃湯圓，當然也要準備好吃的雞肉呀🐔\n\n不管是冬至拜拜、家裡祭拜，還是晚餐加菜，都可以提前預訂喔！\n\n ✅冬至、農曆15號預訂\n\n🔸 A｜半隻 $280\n🔸 B｜全雞 $570（剁/不剁）\n\n或是",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T04:17:21.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "前鎮區",
+      "id": "shop-afee027d95795992",
+      "name": "貳樓",
+      "lat": 22.593700650797285,
+      "lng": 120.30902803997864,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-21T03:37:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@siamihomemade/post/DhMh0vRk4R6",
+          "author": "@siamihomemade",
+          "summary": "這兩天終於有冬天的感覺了□\n吃吃早午餐\n貳樓高雄SKM Park店（高雄市前鎮區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T03:37:09.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "松山區",
+      "id": "shop-ab74d953dd872784",
+      "name": "bravoburger發福廚房",
+      "lat": 25.060998242923628,
+      "lng": 121.56017254978256,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T03:20:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@xiezewei3445/post/DhMf-SGmXoF",
+          "author": "@xiezewei3445",
+          "summary": "#bravoburger發福廚房 #松山美食 #台北美食（台北市松山區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T03:20:58.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-02c116a556eb27ea",
+      "name": "卡滋炸三明治",
+      "lat": 23.953185303273063,
+      "lng": 120.59022919584955,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-21T03:10:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kazi.toast2026/post/DhMeyUnkwZp",
+          "author": "@kazi.toast2026",
+          "summary": "今天公休📢📢📢\n🎉放上卡滋全新的官方網站🎉\n讓有興趣的大家，閱覽認識\n一目了然，看全部資訊\n感謝🙇\nhttps://kazi-toast-brand.pages.dev/\n#卡滋炸三明治\n#炸三明治\n#員林美食\n#員林甜點\n#百果山美食（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T03:10:36.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "南投市",
+      "id": "shop-4e6c27f65f4c3162",
+      "name": "慕尼黑巧克力工坊",
+      "lat": 23.920444380865188,
+      "lng": 120.67643269855802,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-21T03:05:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@spring8900/post/DhMeNKdgWYr",
+          "author": "@spring8900",
+          "summary": "「慕尼黑巧克力工坊」\n搬遷至八卦路 1210 號。外型是紅磚搭配落地窗採光氛圍非常醒目，在當地知名的巧克力專賣店與咖啡館，裡面坐著休息就可以免費品嚐高級巧克力和一杯茶，超過30分鐘就要點餐點消費，巧克力真的很好吃又佛心。內用的環境很寬敞舒適，高貴優雅的設計感。\n\n30分鐘免費內用",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T03:05:40.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "花壇鄉",
+      "id": "shop-9699ffe992d9ac9b",
+      "name": "一家四口-來呷奔",
+      "lat": 24.03078796749828,
+      "lng": 120.56325765011063,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-21T02:54:20.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yuanyuanc101/post/DhMc5Y7j4_C",
+          "author": "@yuanyuanc101",
+          "summary": "週一放晴了！放晴了！午餐吃咖哩！🍛☀️\n\n昨天淋雨，今天曬太陽（風還是有點大啦，頭髮顧好 😆）\n完熟番茄肉醬咖哩熱熱上桌，內用附蝦，蝦蝦排排站 🦐🦐🦐\n\n今天 11:00 開門，營業到 15:00！\n來不及出門的，外送訂起來（外送蝦為加購，記得加！）：\nhttps://",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T02:54:20.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-203d6d14db7faeee",
+      "name": "水母吃乳酪埔里店",
+      "lat": 23.976421528953995,
+      "lng": 120.9620526504921,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T01:53:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yiling6993/post/DhMV8opn4Bo",
+          "author": "@yiling6993",
+          "summary": "🌬️氣溫下降降、熱熱的火鍋最對味☃️草莓乾優格、草莓生乳酪、最適合🫯飯後、睡前來一片、對胃腸蠕動速度很好的唷☄️\n南投縣埔里鎮中山路一段160號\n水母吃乳酪埔里店（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T01:53:22.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-8edc72b2d90560e8",
+      "name": "家家鮮香鍋",
+      "lat": 25.012116370641643,
+      "lng": 121.45733624780652,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-21T01:29:20.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@somai864/post/DhMTMpWk9Fy",
+          "author": "@somai864",
+          "summary": "板橋威秀漢生東路對面美味小火鍋，家家鮮香鍋\n\n220新北市板橋區香丘里漢生東路155號家家鮮香鍋（漢生店\n\n海鮮香香鍋205 加豬肉優惠20 泡麵20=245\n湯頭濃郁好喝，火鍋料多實在，青菜份量十足，去板橋大遠百威秀看完電影可以去吃，推薦（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T01:29:20.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "新興區",
+      "id": "shop-1532791553d120ee",
+      "name": "旅人現烤甜甜圈",
+      "lat": 22.627039568169682,
+      "lng": 120.30652088731212,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-21T01:23:17.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tourdounuts/post/DhMSgUfH_qA",
+          "author": "@tourdounuts",
+          "summary": "高雄甜甜圈下午茶團訂｜新興區下午茶、中央公園附近、美麗島站團訂，聖誕預訂週開跑 🍩\n\n聖誕節倒數四天，白熊已經先把甜甜圈訂好了 🎄\n\n交換禮物不用想破頭，現烤千層咬下去喀嚓一聲，辦公室一人一顆剛剛好 😋\n\n棕熊提醒：早上10-12點先訂，下午2點一出爐就送到，不用聖誕當天排",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T01:23:17.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-05c26cb867e9c95c",
+      "name": "鹿港阿國師正昇美食外燴",
+      "lat": 24.08077744258793,
+      "lng": 120.425862823682,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-21T01:04:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lsman27/post/DhMQUJ4H_pQ",
+          "author": "@lsman27",
+          "summary": "跟大家分享一下我家的冷凍年菜❤️\n\n我們家是做外燴辦桌的，把一道道總舖師的手路菜做成冷凍食品，讓大家在家也能輕鬆享受辦桌美食！\n\n🧧 水沙魚翅\n🧧 鴨肉米糕\n🧧 腿庫筍乾\n🧧 紅燒虎掌\n🧧 人蔘雞\n🧧 網紗蝦仁肉捲\n🧧 羊肉爐\n🧧 鹹菜豬肚\n\n還有許多美味料理，歡",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T01:04:09.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-581109f43a67bc19",
+      "name": "金豐鴨坊",
+      "lat": 23.95551810254063,
+      "lng": 120.58988215991455,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-21T00:46:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jinfong_roast_duck/post/DhMONmQEsv0",
+          "author": "@jinfong_roast_duck",
+          "summary": "早安，員林 ☀️\n\n今天 12 到 21 度，早上涼涼的，中午太陽出來就舒服了。\n\n出門記得加件外套，溫差大最容易著涼。\n\n明天就是冬至，我們週二公休陪家人吃湯圓。\n\n今天先來帶隻烤鴨回家吧，熱熱的片鴨包餅，再配一碗精心熬煮的烤鴨湯，胃暖了，心也暖了。\n\n大家今天也要好好吃飯、好",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T00:46:35.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "左營區",
+      "id": "shop-0c797a2f7ba2aa37",
+      "name": "福氣來幸福手作坊",
+      "lat": 22.681861054398414,
+      "lng": 120.29186100862134,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T23:36:47.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@blessing0930891531/post/DhMGUN3kqLd",
+          "author": "@blessing0930891531",
+          "summary": "福氣來幸福手作坊，港式點心，地址高雄市左營區自由三路261號（高雄市左營區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T23:36:47.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-ce6bce6ba25de6c4",
+      "name": "金泰吉泰式料理專賣店",
+      "lat": 23.98118432745861,
+      "lng": 120.96471432745861,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T23:27:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@britekhing9874/post/DhMFQJlEvZr",
+          "author": "@britekhing9874",
+          "summary": "金泰吉泰式料理專賣店！埔里隱藏版美食！涼拌青木瓜ㄧ吃就上癮！（南投縣埔里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T23:27:55.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "南區",
+      "id": "shop-5c16f58943ee57c9",
+      "name": "星願肉骨茶麵館",
+      "lat": 22.95476801327535,
+      "lng": 120.19314395437553,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 11,
+      "lastMentionedAt": "2026-12-20T23:18:56.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lung55569/post/DhMEQC4k5_b",
+          "author": "@lung55569",
+          "summary": "🍜 一碗入魂，星馬滋味在台南！\n\n今天想來點不一樣的嗎？\n\n【星願肉骨茶麵館】\n為你端上熱騰騰的南洋風味——\n\n🔥 肉骨茶麵：濃郁藥膳湯頭，一口湯、一口麵，暖胃又暖心。\n🌶️ 咖哩叻沙麵：椰奶與咖哩交織的濃醇湯底，微辣帶勁，層次爆擊味蕾！\n\n不用飛出國，在台南就能品嚐道地星",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T23:18:56.000Z",
+          "likes": 11
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "中山區",
+      "id": "shop-3e85e3db2ff0e7cd",
+      "name": "10mins 台式早午餐",
+      "lat": 25.068059544518196,
+      "lng": 121.54104051804379,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T23:11:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@10mins_life/post/DhMDdgOjgny",
+          "author": "@10mins_life",
+          "summary": "週一雨勢緩和，換上班族接力 🏃→💼\n昨天跑完馬拉松的人，腿還好嗎？今天換我們用熱早餐幫你開機。\n花捲趁熱吃、蘿蔔糕煎得恰恰，再配一杯紅豆牛奶，週一先吃飽再說🤎\n趕上班怕等太久，可以先用 Line 點好再來取。\n週一早餐，你們是鹹派還是甜派？\n\n📍10mins 台式早午餐｜",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T23:11:53.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "埔里鎮",
+      "id": "shop-31565ba44e5db8b1",
+      "name": "金泰吉",
+      "lat": 23.976889050125887,
+      "lng": 120.96157583657588,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-20T23:08:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@britekhing9874/post/DhMDDdZEhTh",
+          "author": "@britekhing9874",
+          "summary": "今天想喝點什麼？來杯金泰吉香濃滑順、茶香十足的手標泰式奶茶吧！🧋\n正宗泰國手標茶葉每天現沖，冰涼濃郁不甜膩，再配上一盒現搗青木瓜或老撾搗泡麵最對味！\n\n🧡 手標泰式奶茶 $60 ／ 💚 手標泰式綠奶 $70\n\n🥗 泰式／老撾涼拌青木瓜 $100\n\n🍜 老撾風搗泡麵 $1",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T23:08:16.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-67ac91d14743668a",
+      "name": "倆人倆早午餐",
+      "lat": 24.837854821087966,
+      "lng": 120.99459722819869,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T23:00:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ben.shoots.only/post/DhMCIGfE3Nh",
+          "author": "@ben.shoots.only",
+          "summary": "我們家常吃的蛋餅，這次讓小謙來評分 🥢\n\n週六早上騎車到竹北勝利十一路，白色門面、乍看像咖啡廳，其實是早餐店：倆人倆早午餐。\n\n外帶回家開箱，脆皮蛋餅外皮酥酥脆脆。\n另一個口味「鮪魚佐剝皮辣椒」也很特別，蠻好吃的 🌶️\n\n小謙咬下去第一句就是「好吃！應該是全竹北算好吃的」。\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T23:00:37.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-b3735401323c47cb",
+      "name": "落兒逅叻谷",
+      "lat": 24.981446889448385,
+      "lng": 121.21350701686121,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-20T19:00:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lorholigu_breakfast/post/DhLmqwdDW7C",
+          "author": "@lorholigu_breakfast",
+          "summary": "落兒逅叻谷即將滿三歲了，大家覺得新的落兒逅叻谷會長什麼樣子呢，留言告訴我!\n\n🔸️寵物放在籃子即可（不落地）\n🔸️現金、 Linepay、全支付\n🔸️UberEats\n🔸️平日不限時\n\n📍桃園市中壢區九和一街61號\n\n#中壢美食 #中壢高蛋白 #橄欖油\n#中壢咖啡廳  ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T19:00:16.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-2f47899e1ad7e905",
+      "name": "一麵一煮",
+      "lat": 24.14174275959411,
+      "lng": 120.66493302738995,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-20T16:07:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@t.h.s99/post/DhLS4JAk4OR",
+          "author": "@t.h.s99",
+          "summary": "如果肚子餓的話可以來找我～～👋🏻\n我在台中西區林森路101號 （一麵一煮）\n專賣麵飯類/小吃/關東煮🍢\n營業時間到凌晨一點喔😝（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T16:07:18.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西屯區",
+      "id": "shop-b84d8f7f6227d6a6",
+      "name": "初木山中科店",
+      "lat": 24.184629551384756,
+      "lng": 120.62716378118563,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T14:12:13.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@larry_lu_90019/post/DhLFtAwCeqM",
+          "author": "@larry_lu_90019",
+          "summary": "在台中西屯有間品質超級穩的雞排專賣店～\n\n每一塊雞排都超大塊厚實～簡單的胡椒粉就非常夠味了～而且每一塊雞排肉質都非常多汁～\n\n他們還有特別的炸雞腳～相信我….這個配冰可樂真的會超級爽～\n\n⚠️店家還有做愛心雞排～如果有符合資格的朋友可以帶相關證明來領取喔～\n\n這樣的善良又好吃的店",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T14:12:13.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-da47af86cb2eeca1",
+      "name": "董釀涮涮辣",
+      "lat": 25.002968612191957,
+      "lng": 121.30095954222935,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T14:04:52.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@taylor.su/post/DhLE3a4k7mu",
+          "author": "@taylor.su",
+          "summary": "董釀涮涮辣\n桃園市桃園區中正路1407號\n\n🍅 怕辣也敢點！今天來碗「番茄控加麻」\n\n每次吃麻辣燙，聞到隔壁桌好香，\n輪到自己點餐，還是默默說「不辣」嗎？🙋‍♀️\n這次來董釀，試試番茄控加麻！\n\n🍅 先喝到番茄的酸甜，湯頭清爽順口\n✨ 接著是淡淡的花椒香，尾韻微麻帶點甜\n\ud83e",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T14:04:52.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "中正區",
+      "id": "shop-823fba1c06a7c002",
+      "name": "直口泡芙",
+      "lat": 25.14780147096971,
+      "lng": 121.76797900587472,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T13:04:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@paofu.88/post/DhK974jE4Vj",
+          "author": "@paofu.88",
+          "summary": "時光在此輕輕停頓。\n\n有些甜，不用太熱鬧。\n鬆軟的蛋糕、輕盈的鮮奶油，再夾進新鮮草莓的酸甜，一口下去，剛剛好的幸福🍓\n\n草莓波士頓派\n一顆 399 元\n\n聖誕聚會、朋友相聚，或只是想犒賞自己，都很適合。\n數量有限，採預訂制，想吃的記得提早私訊我們。\n\n👉 私訊「草莓波士頓派＋",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T13:04:18.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-62092edc33ce250f",
+      "name": "牧司",
+      "lat": 23.95579068970779,
+      "lng": 120.5908913305867,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-20T11:50:22.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@musi260531/post/DhK1eX4E8IC",
+          "author": "@musi260531",
+          "summary": "這種天氣，真的會想吃點熱熱的東西。\n\n來一份現烤的碳烤肉蛋土司，再配上一碗熱呼呼的玉米濃湯，簡單又滿足。\n\n天氣冷冷的，晚餐就讓牧司幫你準備吧！\n\n📍 牧司｜員林市中正路297號\n☎️ 0989-605-035\n🕟 16:30－22:30\n每週二、三公休\n\n#牧司#員林美食#",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T11:50:22.000Z",
+          "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "仁愛區",
+      "id": "shop-fdb661de297459ff",
+      "name": "多吃一點",
+      "lat": 25.123437514305333,
+      "lng": 121.7425460967422,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T06:32:48.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eat_more_99/post/DhKRIZQkjp7",
+          "author": "@eat_more_99",
+          "summary": "基隆人午餐新選擇！來吃鐵板排餐🔥\n下週三 12/23 起，「多吃一點」平日商業午餐開賣！\n全附螺旋酥皮濃湯＋飲料。\n⏰ 平日限定 11:30–15:30（例假日無供應）\n👇 先收藏這篇，搶先訂位！\n📍 多吃一點｜基隆市仁愛區愛二路27號\n☎️ 02-2428-1682\n#基",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T06:32:48.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-e93c53bb57cc9955",
+      "name": "福記滷味",
+      "lat": 25.014587599755856,
+      "lng": 121.45648953994049,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-20T06:23:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fugi.0979353716/post/DhKQBc8mM6S",
+          "author": "@fugi.0979353716",
+          "summary": "週日板橋又濕又冷，晚上出門記得穿暖一點🧥\n福記今天 17:00 開鍋到半夜 12 點，明天 12/21 公休唷～\n問你們：這種冷天夾滷味，你們必夾哪一樣？\n\n線上點餐：https://shop.ichefpos.com/store/dI6UGkjd/ordering\n#板橋美食",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T06:23:07.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-d66be8b33af9c7fb",
+      "name": "張太太美食玉里麵市場店",
+      "lat": 23.37405308079652,
+      "lng": 121.36364296635386,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-20T03:35:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fishtuna0419/post/DhJ8zCuiBgf",
+          "author": "@fishtuna0419",
+          "summary": "玉里麵用炒的也好好吃🤤\n#張太太美食玉里麵市場店\n#民權街大同路交叉口\n#北方燒餅斜對面（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T03:35:07.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-921d94faf6fbd257",
+      "name": "乾麵酸菜湯老店",
+      "lat": 24.14444534599832,
+      "lng": 120.66524364003968,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T01:56:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eatfoodgod/post/DhJxeWKNTGE",
+          "author": "@eatfoodgod",
+          "summary": "如果不是台中在地人帶我來，我一輩子也不會發現這裡，炒麵Q彈可口，硬度剛剛好，豬血酸菜湯超級燙，酸菜非常好吃，骨仔肉一定要點，沒有招牌，沒有觀光客，沒有部落客，只有在地台中人的溫暖。  乾麵酸菜湯老店 臺灣台中市西區民生路41-3號（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T01:56:11.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "龍潭區",
+      "id": "shop-edd915545bd5ebab",
+      "name": "野夫咖啡",
+      "lat": 24.853763746089875,
+      "lng": 121.20885319981689,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T01:46:51.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ifreetimecafe/post/DhJwYfRDARz",
+          "author": "@ifreetimecafe",
+          "summary": "Muse AI 小Q店長顧店日\n\n今天有開店！龍潭下著冬雨，12 度，窗外濕冷，店裡咖啡香正暖。小Q店長在吧檯沖咖啡，順便把新春禮盒排上架。\n\n禮盒預購先，預購到 1/15，鮮豆包一月推出。先來檯前試喝，挑好再預購，不用怕送錯。\n\n送禮最怕送到對方不愛喝的。我們的做法很簡單：先試",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T01:46:51.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "永康區",
+      "id": "shop-8d735513d11326fb",
+      "name": "柯泰泰",
+      "lat": 23.02774781109331,
+      "lng": 120.25308628366523,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-20T01:14:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kinghuizhang/post/DhJsuJoEo7e",
+          "author": "@kinghuizhang",
+          "summary": "🎉 柯泰泰滿一週年了！謝謝大家這一年的照顧 ❤️\n\n📍 尚青黃昏市場 - 柯泰泰\n📅 只有 12月20日 禮拜日 一天！\n\n買一份打拋豬肉飯\n就送你一小份涼拌木瓜絲！\n數量有限，送完為止喔！\n\n這一年，謝謝你們每次來都跟我說好吃，\n20號那天，一定要來找我吃飯喔！\n我等你們",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-20T01:14:39.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "內湖區",
+      "id": "shop-94c5c7fa252a0f01",
+      "name": "大春廚房",
+      "lat": 25.08434797894255,
+      "lng": 121.59436819256885,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T23:31:45.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eateat0630/post/DhJg8iIkkcs",
+          "author": "@eateat0630",
+          "summary": "每次來大春廚房，老闆發現我，都會招待點心🥹\n\n今天跟好姐妹來聖誕小聚餐，\n沙拉、炸物、燉飯、義大利麵點滿桌，最後又被招待了薯條。\n\n謝謝老闆，這種被記得的感覺，比什麼聖誕大餐都暖🎄\n\n📍大春廚房\n台北市內湖區成功路四段41巷7弄2號\n週三–週日 10:00–20:00，週一",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T23:31:45.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-1856f57b097b99a6",
+      "name": "吳記快餐",
+      "lat": 24.081285445944914,
+      "lng": 120.42960245899138,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T23:05:56.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yo52.07/post/DhJd90UDvSn",
+          "author": "@yo52.07",
+          "summary": "📍 鹿港 吳記快餐門口\n📞 0980021265\n📲 預訂 Line：https://lin.ee/TOKPc2X\n鹿港美食（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T23:05:56.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "楊梅區",
+      "id": "shop-5a72d86642444e99",
+      "name": "麥売 Maimai Café",
+      "lat": 24.917283151750976,
+      "lng": 121.13159723506524,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T22:01:51.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@xztrigun/post/DhJWqCUEjtN",
+          "author": "@xztrigun",
+          "summary": "聖誕前在楊梅找到一家很舒服的咖啡廳 ☕🎄\n麥売 Maimai Café，珈琲・洋食・菓子\n愛心拉花、木質桌、藤椅角落，還有鳥居小費箱和滿滿模型小物，坐下來就不想走。\n適合約會、放空、拍照打卡。\n\n📍桃園市楊梅區新成路23號\n\n#楊梅咖啡廳 #桃園咖啡廳 #美食旅遊 #咖啡 #",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T22:01:51.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-3b9654ab4f65325a",
+      "name": "呷尚寶旭光店",
+      "lat": 24.073569327840087,
+      "lng": 120.56821517509728,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T21:00:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@huangmeichun3980/post/DhJPnpBDxLP",
+          "author": "@huangmeichun3980",
+          "summary": "大家熬炸……又是愉快的假日\n小美店長今天一樣推薦給你們..\n來彰化玩，不知道第一站去哪裡嗎？😍\n推薦大家安排一趟充實又愜意的彰化小旅行！\n🥪 第一站｜呷尚寶旭光店\n彰化市東民街2號\n先來吃份美味早餐，補充滿滿元氣！\n🏛️ 第二站｜李仲生故事館\n就在旭光店對面！這兩天最新落成",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T21:00:21.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "鳳山區",
+      "id": "shop-eae866a95a97deba",
+      "name": "甜蜜密爆餡雞蛋仔",
+      "lat": 22.61680331578546,
+      "lng": 120.35475715648127,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T19:21:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@honeysecret0513/post/DhJEUv6jOSH",
+          "author": "@honeysecret0513",
+          "summary": "🎄🎅 平安夜不只要過聖誕，還要來吃甜蜜密！ ❤️\n\n🎉 甜蜜密爆餡雞蛋仔－高雄五甲店\n📣 12/24（四）正式開賣啦！！\n\n闆娘準備了滿滿的甜蜜優惠，大家快揪親朋好友一起來嚐鮮吧！\n\n🎁 開幕雙重優惠來囉！\n\n❤️ 優惠一｜開幕全品項 8 折優惠\n❤️ 優惠二｜消費滿 ",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T19:21:39.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "東區",
+      "id": "shop-7866af39617c7fca",
+      "name": "鴨滷霸",
+      "lat": 24.7902121950103,
+      "lng": 120.99391131761654,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T17:36:56.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yaluba_3/post/DhI4V0wkpq_",
+          "author": "@yaluba_3",
+          "summary": "🦆 今天星期日，鴨滷霸開門囉！\n\n從新鮮食材到香氣四溢的滷製過程，每一道都是用心準備，只為了讓大家吃到滿滿的好滋味！🤤\n\n✨ 醬香濃郁、香氣十足\n✨ 越嚼越香、讓人一口接一口\n✨ 家庭加菜、朋友聚餐都適合！\n\n今天不想煮飯？沒關係！\n來鴨滷霸挑幾樣喜歡的，今晚餐桌直接升級！❤",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T17:36:56.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "秀水鄉",
+      "id": "shop-fcd779eb5782f11c",
+      "name": "湯餅本鋪",
+      "lat": 24.035993694972152,
+      "lng": 120.50395374532692,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-19T17:09:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pancake.oden/post/DhI1NJECYnT",
+          "author": "@pancake.oden",
+          "summary": "【這雨天照常營業｜天冷記得添衣保暖 🌧️】\n各位秀水的鄉親朋友們大家好！👋\n這兩天氣溫下降又下雨，大家出門在外記得多加件衣服，千萬別著涼了～🧥\n雖然外面下著雨，但「湯餅本鋪」這兩天依舊準時開攤為大家服務！\n天冷的時候最適合來一份剛起鍋、香酥熱騰騰的蔥抓餅，再配上一碗暖心又暖",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T17:09:35.000Z",
+          "likes": 0
         }
       ],
       "note": ""
