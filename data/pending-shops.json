@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:35:53.000Z",
+  "updatedAt": "2026-12-23T11:37:47.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -18170,6 +18170,151 @@
           ],
           "lastMentionedAt": "2026-12-23T09:24:00.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "土城區",
+      "id": "shop-650fd6d184c3dae9",
+      "name": "莓好日子",
+      "lat": 24.963643363088426,
+      "lng": 121.44810397573815,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-23T11:37:47.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@elk.1596271/post/DhSiazWkYyn",
+          "author": "@elk.1596271",
+          "summary": "🎄🎅 土城人～～～平安夜的甜蜜約會，就交給莓好日子啦▓\n\n叮叮噹～叮叮噹～聖誕節的腳步越來越近啦！🎄\n\n土城的朋友們，平安夜除了交換禮物、吃大餐，還有一件幸福的小事不能少\n\n就是來一顆冬天限定的療癒系甜點——草莓大福 🍓\n\n今年平安夜，不只要有聖誕氣氛，還要有草莓香氣▓\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T11:37:47.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "南屯區",
+      "id": "shop-ea07f687d6e6173d",
+      "name": "潮港城國際美食館-太陽百匯",
+      "lat": 24.144479282825973,
+      "lng": 120.62110108491645,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T11:37:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@futurecouple_mk/post/DhSiWFlnyky",
+          "author": "@futurecouple_mk",
+          "summary": "年底吃到飽首選！台中潮港城平日晚餐 \n4 人同行 1 人免費，平均一人只要 $758🔥\n\n12 月南洋海鮮季🦞🦀🦐\n平日晚餐直接祭出 「4 人同行・1 人免費」，\n算下來平均一人只要 $758！\n不管是朋友聚餐、家庭慶祝，還是公司歲末聚會，\n這檔絕對是最划算的開吃時機🙌",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T11:37:09.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-e4fc7c8a9ad59e00",
+      "name": "越南豬肉河粉",
+      "lat": 24.07820138704509,
+      "lng": 120.56930541695277,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T11:32:25.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@rose_chang888/post/DhShzeEH4NR",
+          "author": "@rose_chang888",
+          "summary": "㊙️越式美食料理㊙️\n㊙️獨特湯頭\n\n🔥自製辣辣醬🔥\n\n🏠店面：越南豬肉河粉\n🚖地址：彰化市光復路51號\n⏰營業時間：週一至週五  10:00–18:30\n週六10:00–14:00（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T11:32:25.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "中西區",
+      "id": "shop-7bd7cdb326d38101",
+      "name": "感性魯味",
+      "lat": 22.995176297398338,
+      "lng": 120.19562467383841,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T11:31:17.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sugar_lan_foodie/post/DhShrJAkzBj",
+          "author": "@sugar_lan_foodie",
+          "summary": "台南海安路超人氣滷味！這間我真的吃了好多年，便宜又好吃！🤤\n\n今天來吃台南在地人氣老店「感性魯味」！\n\n其實感性餐飲旗下有好多不同類型的店，像是飲料店、滷味店，還有炸物店，選擇非常多。\n\n而我最喜歡的還是他們家的滷味，真的吃了好多年，每次來都覺得很好吃！不只價格親民，選擇也很多",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T11:31:17.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "南投市",
+      "id": "shop-1929025edc77df0d",
+      "name": "老議長咖啡",
+      "lat": 23.918987983520257,
+      "lng": 120.67540472877089,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-23T10:04:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@os_kaffa/post/DhSXsjAEutB",
+          "author": "@os_kaffa",
+          "summary": "南投市老議長咖啡，期待你有機會來吃飯喔▓▓（南投縣南投市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T10:04:05.000Z",
+          "likes": 1
         }
       ],
       "note": ""
