@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:38:37.000Z",
+  "updatedAt": "2026-12-23T09:35:53.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -18025,6 +18025,151 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-23T05:58:31.000Z"
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-9e6c59a8e840b65e",
+      "name": "壹零水產",
+      "lat": 24.980871914244297,
+      "lng": 121.213661575494,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T09:35:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@_2.huang/post/DhSUeBFGVTO",
+          "author": "@_2.huang",
+          "summary": "壹零水產\n桃園市中壢區自治里莊敬路165號1樓\n花蟹鮮甜（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T09:35:53.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西屯區",
+      "id": "shop-8dcb6412574b34f8",
+      "name": "Black韓noodle",
+      "lat": 24.183467210650797,
+      "lng": 120.62597633936065,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 7,
+      "lastMentionedAt": "2026-12-23T09:32:30.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aaaaa0532022/post/DhSUFM7EqAF",
+          "author": "@aaaaa0532022",
+          "summary": "逢甲最強韓式 cp值超高🌟\n必點敲敲海鮮炸醬麵 超濃超香😻\n老闆是韓國人 難怪那麼道地！！！\n📍 Black韓noodle（臺中市西屯區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T09:32:30.000Z",
+          "likes": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "中和區",
+      "id": "shop-fb601ee727e4f871",
+      "name": "林蜀塾川味麵堂",
+      "lat": 24.994353640039673,
+      "lng": 121.49151499885556,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T09:24:23.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@__stanlife/post/DhSTJfBDGNk",
+          "author": "@__stanlife",
+          "summary": "林蜀塾川味麵堂\n地址：新北市中和區興南里信義街56號\n肥腸麵、招牌麻辣鴨血、老罈酸菜肉片湯、麻醬牛肚（新北市中和區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T09:24:23.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "新莊區",
+      "id": "shop-5ff6d6f5559cb337",
+      "name": "1985窯烤披薩",
+      "lat": 25.0350439719234,
+      "lng": 121.43914782101167,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-23T09:18:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@1985pizza29988525/post/DhSSfu3GlYV",
+          "author": "@1985pizza29988525",
+          "summary": "🎄 聖誕節，就是要和喜歡的人一起吃披薩！ 🎅🏻\n\n今年聖誕節，想好要帶家人去哪裡過節了嗎？❤️\n\n不用跑太遠，在新莊就能享受滿滿的聖誕幸福感！\n\n🍓 草莓的酸甜香氣\n🧀 濃郁牽絲的起司\n🍕 香氣四溢的窯烤披薩\n\n每一口都是冬天最幸福的滋味！\n\n聖誕節最珍貴的禮物，不一",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T09:18:39.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-b59c9e54afa1994f",
+      "name": "風城之月懷舊餐廳",
+      "lat": 24.83998595712215,
+      "lng": 120.99493935072863,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T09:24:00.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@leo_nina_777/post/DhSTG37jU2B",
+          "author": "@leo_nina_777",
+          "summary": "風城之月懷舊餐廳\n傳統客家料理、台式家常菜，梅干扣肉、客家小炒、薑絲大腸、豬油拌飯，懷舊餐廳美食推薦（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T09:24:00.000Z",
+          "likes": 0
         }
       ],
       "note": ""
