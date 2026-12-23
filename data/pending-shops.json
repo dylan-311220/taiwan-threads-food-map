@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:34:04.000Z",
+  "updatedAt": "2026-12-23T01:44:23.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -17242,6 +17242,267 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-19T17:09:35.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "北屯區",
+      "id": "shop-afee792522edcb98",
+      "name": "豐生茶館梅川東店",
+      "lat": 24.185420650797283,
+      "lng": 120.73595259632258,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T01:36:07.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@haha_food08/post/DhRdkD_Ey7i",
+          "author": "@haha_food08",
+          "summary": "（台中北屯）\n台中宵夜的好選擇！營業到凌晨一點！每道味道都還不錯，只是價格略不親民😅\n\n📍 豐生茶館梅川東店\n臺中市北屯區松竹里梅川東路五段77號（台中市北屯區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T01:36:07.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "松山區",
+      "id": "shop-25c6e1092b10c507",
+      "name": "森田雞肉",
+      "lat": 25.057342883192185,
+      "lng": 121.56038339894714,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T01:35:50.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pabloshen/post/DhRdcwMnUXJ",
+          "author": "@pabloshen",
+          "summary": "饒河夜市旁竟然藏著這碗！獅子頭配雞肉飯太犯規？🔥 森田雞肉｜台北松山美食\n\n來台北饒河夜市，別只顧著逛夜市！附近這家「森田雞肉」，獅子頭雞肉飯的組合實在太吸睛！香氣十足的雞肉飯，搭配外層金黃、淋上醬汁的獅子頭，還有滷蛋、豆腐與爽口配菜，每一口都充滿層次。再來一碗熱騰騰的貢丸湯，",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T01:35:50.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "安平區",
+      "id": "shop-7be5063f34dc92ec",
+      "name": "嗑咖啡",
+      "lat": 22.989687792782483,
+      "lng": 120.16089079423209,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T01:34:51.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@g1941016/post/DhRdaLbj5Wd",
+          "author": "@g1941016",
+          "summary": "🎅 聖誕老人已經在路上了\n只是……請大家先用想像的😜\n嗑一杯咖啡，等聖誕節慢慢爬進來☕️\n\n臺南咖啡 #安平咖啡 #手沖咖啡 #RestaurantGuru2026 #popmart #kercoffee #嗑咖啡 #soe #臺南 #臺南美食 #手沖咖啡專門店 #音樂家的咖",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T01:34:51.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "大社區",
+      "id": "shop-5daa50a79d59606e",
+      "name": "菜菜看火鍋",
+      "lat": 22.73897116578927,
+      "lng": 120.3694953711757,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T01:29:51.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@caicaikan.hotpot/post/DhRc2NEGN-9",
+          "author": "@caicaikan.hotpot",
+          "summary": "今天禮拜三，老闆又要來提醒一下啦～\n\n我們家的無肉日，\n只是沒有肉盤而已嘿！\n蝦子、蛤蜊、大花枝攏總有🤣\n\n🥬 每週三限定｜無肉日\n不出肉盤，每人只要249元！\n自助吧一樣吃到飽～\n\n啊如果你本來就不愛吃肉，\n這100元就省下來啦😆\n\n⚠️ 優惠不得併用\n📍菜菜看火鍋｜高",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T01:29:51.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-f18a61ea4d751c8b",
+      "name": "昔日STAY",
+      "lat": 24.983144684519722,
+      "lng": 121.21388737850003,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T01:26:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sirih_stay/post/DhRceq1DKV3",
+          "author": "@sirih_stay",
+          "summary": "🍊 一口柚香，品味生活的美好時光。\n\n有時候，幸福其實很簡單。\n一頓美味的料理、一段悠閒的用餐時光，還有一個值得期待的理想家園。❤️\n\n✨ 昔日STAY 精選美味｜柚香照燒海鱸魚\n\n嚴選鮮嫩海鱸魚，搭配酸甜清新的柚香與香氣濃郁的照燒醬汁，讓魚肉的鮮甜與醬香完美融合。\n\n每一口都",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T01:26:39.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-cc4790809b9cea6a",
+      "name": "豬豬拉麵",
+      "lat": 24.840605793850614,
+      "lng": 120.99456123216602,
+      "locationPrecision": "township",
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T01:25:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pig_7625/post/DhRcTEMkiG2",
+          "author": "@pig_7625",
+          "summary": "聖誕節來豬豬拉麵，吃拉麵、咖哩飯。📍豬豬拉麵 竹北市莊敬北路120號1樓，營業時間 11:30～14:00/17:00～20:30（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T01:25:04.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "id": "shop-445638ed2f335aaa",
+      "name": "野灼",
+      "lat": 23.994668589303426,
+      "lng": 121.6067465880827,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-23T01:20:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@a9774704/post/DhRbxjMEzjq",
+          "author": "@a9774704",
+          "summary": "🎄✨ 野灼聖誕限定優惠 ✨🎄\n\n⭐ 12/24 平安夜\n⭐ 12/25 聖誕節\n\n🧨 電話預訂，當日來店用餐！\n\n🔥 四川麻辣魚 🔥\n原價 $980\n聖誕優惠只要 $880！\n\n🎁 不只現省100元，肉片再送你一份！\n原本一份，直接升級兩份，不加價！\n\n🍻 聖誕節就",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T01:20:29.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-7f42cd4e59a41926",
+      "name": "PIEPAI",
+      "lat": 24.980019758907453,
+      "lng": 121.21682388570993,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-23T01:10:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@piepai_cafe/post/DhRalz4mV0B",
+          "author": "@piepai_cafe",
+          "summary": "有一群小傢伙, 正手牽手準備回家過年 🏠❤️\n\n猜猜看, 他們是誰?\n留言告訴我們 👇\n\n還找了五個小傢伙，\n準備一起回家過年。\n\n有甜的、有鹹的，\n還有一個偷偷帶了點辣。\n\n這次的口味真的跟以往很不一樣，\n光是試吃就不知道吃掉多少了（笑）\n限量 200 盒, 12/28 (",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T01:10:09.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-abb474e6a34840bc",
+      "name": "唐草園",
+      "lat": 24.839715078965437,
+      "lng": 120.99380649042497,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-23T00:46:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ziweibrother666/post/DhRX7dEkuNG",
+          "author": "@ziweibrother666",
+          "summary": "必比登獵人-唐草園-逼她吃辣測試：這辣完全不嗆鼻，愛吃辣一定要加\n#美食 #必比登 #竹北美食 #麵食（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T00:46:55.000Z",
           "likes": 0
         }
       ],
