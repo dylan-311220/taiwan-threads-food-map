@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:13:44.000Z",
+  "updatedAt": "2026-12-26T08:04:59.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -14902,35 +14902,6 @@
       "note": ""
     },
     {
-      "county": "台中市",
-      "township": "沙鹿區",
-      "id": "shop-0ef156b3a0793900",
-      "name": "夕暮拉麵",
-      "lat": 24.231258560311282,
-      "lng": 120.58264071793698,
-      "locationPrecision": "township",
-      "categories": [
-        "拉麵"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-22T05:40:18.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@quynh._.nhie/post/DhPUtq8mXCL",
-          "author": "@quynh._.nhie",
-          "summary": "沙鹿夕暮拉麵，免費加麵、自助茶飲，好吃（台中市沙鹿區）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-22T05:40:18.000Z",
-          "likes": 0
-        }
-      ],
-      "note": ""
-    },
-    {
       "county": "桃園市",
       "township": "中壢區",
       "id": "shop-b276881d2bbb083a",
@@ -19533,6 +19504,296 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-23T13:21:31.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "暖暖區",
+      "id": "shop-2fa046e20594bede",
+      "name": "你你我我咖啡",
+      "lat": 25.07881226596475,
+      "lng": 121.74318823147937,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T07:58:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ni_wo_coffee/post/DhZ3wywH34u",
+          "author": "@ni_wo_coffee",
+          "summary": "你你我我咖啡 咖啡廳 好喝推薦（基隆市暖暖區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:58:58.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "信義區",
+      "id": "shop-c0fa4aac2971394e",
+      "name": "隱世餐酒館",
+      "lat": 25.032526783398186,
+      "lng": 121.57019184023805,
+      "locationPrecision": "township",
+      "categories": [
+        "餐酒館"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T07:58:57.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@nicolecat0221/post/DhZ3wQdGTUM",
+          "author": "@nicolecat0221",
+          "summary": "隱世餐酒館 永春捷運站 餐廳 好吃推薦（台北市信義區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:58:57.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "苓雅區",
+      "id": "shop-3a531617a7024ab5",
+      "name": "蔗一攤苓雅文橫店",
+      "lat": 22.621464827191577,
+      "lng": 120.31724402838178,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-26T07:58:30.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jacklin68919/post/DhZ3tWkEZ60",
+          "author": "@jacklin68919",
+          "summary": "蔗一攤苓雅文橫店 甘蔗青茶 好喝推薦（高雄市苓雅區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:58:30.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-8efb7708964825db",
+      "name": "陳府涼麵",
+      "lat": 25.012119681849395,
+      "lng": 121.45745481040666,
+      "locationPrecision": "township",
+      "categories": [
+        "涼麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T07:54:00.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@qaz710619/post/DhZ3MUBkWbZ",
+          "author": "@qaz710619",
+          "summary": "陳府涼麵 重慶酸辣粉 好吃推薦（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:54:00.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-2d56d97325e4b341",
+      "name": "木曜森炸雞",
+      "lat": 23.95434967345693,
+      "lng": 120.59555596780346,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-26T07:49:28.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@tommoy000435/post/DhZ2rM2E4ph",
+          "author": "@tommoy000435",
+          "summary": "木曜森炸雞 好吃推薦（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:49:28.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "湖口鄉",
+      "id": "shop-95a5fb27629e45ac",
+      "name": "HA 咖啡",
+      "lat": 24.886361905088883,
+      "lng": 121.05509755168994,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-26T07:42:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@eataround2024/post/DhZ15S_kYLU",
+          "author": "@eataround2024",
+          "summary": "HA 咖啡 湖口農會 好吃推薦（新竹縣湖口鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:42:39.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "林口區",
+      "id": "shop-d5a1db58b5fc6809",
+      "name": "初開鍋 Open Pot",
+      "lat": 25.102781504539557,
+      "lng": 121.35499777218281,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-26T07:26:12.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeroeatforlife/post/DhZzvooE57c",
+          "author": "@zeroeatforlife",
+          "summary": "初開鍋 Open Pot 小火鍋 好吃推薦（新北市林口區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:26:12.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "魚池鄉",
+      "id": "shop-7e65adcaf2c59f1e",
+      "name": "Motto|提拉可可巴斯克",
+      "lat": 23.87604615320058,
+      "lng": 120.92697211718928,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T07:21:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@annaleedh/post/DhZzc1-GUxa",
+          "author": "@annaleedh",
+          "summary": "Motto｜提拉可可巴斯克 甜點 好吃推薦（南投縣魚池鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:21:18.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-bc4c1744b547824e",
+      "name": "吳媽媽美食",
+      "lat": 23.37333882124056,
+      "lng": 121.35791617914093,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 19,
+      "lastMentionedAt": "2026-12-26T06:10:38.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@liu_ado/post/DhZrXVIj_r9",
+          "author": "@liu_ado",
+          "summary": "吳媽媽美食 四神湯 排骨飯 好吃推薦（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T06:10:38.000Z",
+          "likes": 19
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "仁愛區",
+      "id": "shop-6cd828c9c9108c68",
+      "name": "成銘月亮蝦餅基隆廟口店",
+      "lat": 25.11947624170291,
+      "lng": 121.74098523613337,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T07:38:59.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chmin888888/post/DhZ1eFvkZ_O",
+          "author": "@chmin888888",
+          "summary": "成銘月亮蝦餅基隆廟口店 基隆美食 好吃推薦（基隆市仁愛區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:38:59.000Z",
           "likes": 0
         }
       ],

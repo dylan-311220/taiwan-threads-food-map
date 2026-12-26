@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T01:13:44.000Z",
+  "updatedAt": "2026-12-26T08:04:59.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -4819,10 +4819,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 2,
-      "postCount": 2,
-      "totalLikes": 3,
-      "lastMentionedAt": "2026-12-22T15:51:42.000Z",
+      "mentions": 3,
+      "postCount": 3,
+      "totalLikes": 5,
+      "lastMentionedAt": "2026-12-26T08:04:59.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@c_.04_/post/DhGQZNHk-cS",
@@ -4842,6 +4842,16 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-22T15:51:42.000Z",
+          "likes": 2
+        },
+        {
+          "url": "https://www.threads.com/@be_a_queen_not_be_a_queen/post/DhZ4c15k2yo",
+          "author": "@be_a_queen_not_be_a_queen",
+          "summary": "玉里橋頭臭豆腐 臭豆腐 好吃推薦（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T08:04:59.000Z",
           "likes": 2
         }
       ],
@@ -5269,6 +5279,45 @@
           ],
           "lastMentionedAt": "2026-12-24T22:00:25.000Z",
           "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "沙鹿區",
+      "id": "shop-0ef156b3a0793900",
+      "name": "夕暮拉麵",
+      "lat": 24.231258560311282,
+      "lng": 120.58264071793698,
+      "locationPrecision": "township",
+      "categories": [
+        "拉麵"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T07:25:42.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@quynh._.nhie/post/DhPUtq8mXCL",
+          "author": "@quynh._.nhie",
+          "summary": "沙鹿夕暮拉麵，免費加麵、自助茶飲，好吃（台中市沙鹿區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T05:40:18.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@dj214508/post/DhZzbWBE212",
+          "author": "@dj214508",
+          "summary": "夕暮拉麵 拉麵 好吃推薦（台中市沙鹿區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T07:25:42.000Z",
+          "likes": 0
         }
       ],
       "note": ""
