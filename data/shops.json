@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:38:37.000Z",
+  "updatedAt": "2026-12-26T01:13:44.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -4271,10 +4271,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 3,
-      "postCount": 3,
+      "mentions": 4,
+      "postCount": 4,
       "totalLikes": 3,
-      "lastMentionedAt": "2026-12-18T20:56:06.000Z",
+      "lastMentionedAt": "2026-12-23T22:00:50.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@p10705/post/DhEGCv5Ci26",
@@ -4305,6 +4305,16 @@
           ],
           "lastMentionedAt": "2026-12-18T20:56:06.000Z",
           "likes": 3
+        },
+        {
+          "url": "https://www.threads.com/@p10705/post/DhTpuJeCvqu",
+          "author": "@p10705",
+          "summary": "早安～彰化的朋友們！🙌\n\n今天是平安夜🎄\n聖誕老人還沒來，我們的抓餅已經上桌啦！\n\n金黃酥香的抓餅，層層餅皮加上蛋香，\n沾上一點醬汁，再配上一杯熱奶茶，\n早晨的小幸福就是這麼簡單！😋\n\n今天不管多忙，都別忘了好好吃早餐。\n\n祝大家今天有好心情、好運氣，\n平平安安、開開心心過",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T22:00:50.000Z",
+          "likes": 0
         }
       ],
       "note": ""
@@ -5026,6 +5036,239 @@
           ],
           "lastMentionedAt": "2026-12-23T07:25:37.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "id": "shop-f617f06bb88caf05",
+      "name": "鼎泰豐",
+      "county": "台北市",
+      "township": "連鎖（分店未定）",
+      "lat": 25.088229,
+      "lng": 121.563074,
+      "categories": [
+        "小籠包"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 22787,
+      "lastMentionedAt": "2026-12-25T18:47:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zeke_6973/post/DdNs2StIK_R",
+          "author": "@zeke_6973",
+          "summary": "2026-09-12 · 大讚鼎泰豐太好吃。",
+          "kind": "special-account",
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 22787
+        },
+        {
+          "url": "https://www.threads.com/@living_intern/post/DhYdNmlElvu",
+          "author": "@living_intern",
+          "summary": "A：我喜歡台北的食物\nB：啊，我也是……哈哈。\nC：哇，你們也是？！\nD：我們好好相處吧！\nE：你們都喜歡台北美食啊！？\n然而，他們卻無法成為朋友\n\nA 是台北人，他喜歡叫Uber eats。\n\nB是北漂仔，他只是在敷衍台北人。\n\nC是台北人，他喜歡吃媽媽煮的。\n\nD是日本人，他",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-25T18:47:44.000Z",
+          "likes": 0
+        }
+      ],
+      "note": "大讚鼎泰豐太好吃。分店未定，地圖暫標於縣市中心。",
+      "locationPrecision": "county"
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-5c0dc12e9efa2d29",
+      "name": "暖暖窩義式廚房",
+      "lat": 25.01072705195697,
+      "lng": 121.45948233768216,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 10,
+      "lastMentionedAt": "2026-12-23T19:01:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zhi_07_04/post/Dg1JIiQk5bP",
+          "author": "@zhi_07_04",
+          "summary": "歡迎來到板橋暖暖窩義式廚房，餐點好吃，還有特色私房料理。新北市板橋區文化路一段286巷16號一樓，新埔捷運站2號出口步行5分鐘。",
+          "mentionIds": [
+            "reply:18124226363003958"
+          ],
+          "lastMentionedAt": "2026-12-12T03:31:01.000Z",
+          "likes": 10
+        },
+        {
+          "url": "https://www.threads.com/@tommy67_tsai/post/DhTVKS4Dwz4",
+          "author": "@tommy67_tsai",
+          "summary": "暖暖窩義式廚房（新北市板橋區）（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T19:01:11.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-5f588d68e8e86e4b",
+      "name": "享廚鐵板燒",
+      "lat": 24.837627095445182,
+      "lng": 120.99447663614863,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 597,
+      "lastMentionedAt": "2026-12-23T13:07:55.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsinhua._.mimio/post/DeS38JFI2_9",
+          "author": "@hsinhua._.mimio",
+          "summary": "新竹美食第三彈：竹北篇\n\n蛋糕：灆橙甜點、Mitsu 蜜、That's Tarta 芝士塔塔\n泰式：505 Thai泰式料理\n漢堡：藝巷漢堡 Vision Alley Burger | 美式漢堡\n麵包：BARN bakery 穀倉烘焙工作室、金月笈食．皇后吐司專賣店 \n美式：榅燻",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-10-10T01:11:39.000Z",
+          "likes": 594
+        },
+        {
+          "url": "https://www.threads.com/@mrs____busy/post/DhSsurjEXnT",
+          "author": "@mrs____busy",
+          "summary": "📍#新竹美食  #竹北美食｜#享廚鐵板燒\n\n🔥各位直男朋友請先收藏起來！\n這間竹北的鐵板燒真的太會給情緒價值了🥹💕\n$520加購專屬的「儀式感體驗」\n客製化四吋蛋糕、精緻花禮、主題水晶球、浪漫燭台、告白氣球及迎賓飲品通通有！\n蛋糕跟花禮還能帶回家🎂💐\n不管是慶生、紀念",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T13:07:55.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-a19f4569a4e93dea",
+      "name": "不二坊",
+      "lat": 24.07635939421683,
+      "lng": 120.56779796292058,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-24T23:35:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@letseatbae_/post/DhWZY9hlkeI",
+          "author": "@letseatbae_",
+          "summary": "今天來分享我心目中最愛的蛋黃酥-彰化不二坊，每次來彰化必買，就算排到天荒地老也要排，店家門口明確的表明，店內請勿錄影拍攝，所以我們要尊重人家，拍個招牌過過乾癮也好。我買了一盒，6個$300，提在手上沉甸甸的，我的心也有著大大的滿足。買到手的成品給大家看看，好吃在哪裡？外面餅皮酥脆",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-24T23:35:53.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-e5fadbdb233da873",
+      "name": "吉哆火鍋百匯",
+      "lat": 25.014498517586023,
+      "lng": 121.46021176470589,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-24T17:01:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@joycewang0206/post/Dg9EVymDp84",
+          "author": "@joycewang0206",
+          "summary": "🍲 板橋火鍋吃到飽太狂！連台灣經典小吃都吃得到！\n\n這次來到 吉哆火鍋百匯，推出「台味趴」主題聯名，直接把台灣美食搬進火鍋百匯！\n\n✨ 台味必吃亮點\n🍗 台灣鹹酥雞\n🍲 阿圖麻油雞\n🍧 遠東泡泡冰\n\n不只有火鍋，還有各種台灣經典美食，菜色選擇超豐富，一次滿足火鍋控和小吃控",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-15T03:30:57.000Z",
+          "likes": 4
+        },
+        {
+          "url": "https://www.threads.com/@johngen0705/post/DhVsQgLEhWU",
+          "author": "@johngen0705",
+          "summary": "【新北板橋美食】吉哆火鍋百匯：不到700元！台式熟食百匯與火鍋吃到飽（Canon V1）\nhttps://www.johngen.com/2026/12/banqiao-gido-hotpot-canon-v1.html（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-24T17:01:29.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-cfc2f72e808c140d",
+      "name": "大口吐司",
+      "lat": 24.08630096437018,
+      "lng": 120.42964892271306,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-25T06:45:45.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shin_fang_spa/post/DhXKlm7o-NZ",
+          "author": "@shin_fang_spa",
+          "summary": "歡迎彰化鹿港「大口吐司」來蓋樓！🍞\n逛鹿港老街之前，先來一份現點現做的韓系爆料吐司，搭配手作飲品，開啟美好的一天！\n📍彰化縣鹿港鎮民族路196號A3（鹿港第一市場旁）\n☎️04-7772097\n🍳韓系吐司｜手作飲品｜早午餐\n連假準備到鹿港走走的脆友們，可以把這間收進美食口袋",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-25T06:45:45.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@docktoast047772097/post/DhWOeAYCGRj",
+          "author": "@docktoast047772097",
+          "summary": "📢 鹿港人注意！\n大口吐司出現巨無霸吐司啦！🤣\n\n等等！這個吐司怎麼比人還大？😂\n\n這不是要你吃的，是要你拿著拍照的啦！📸\n\n大口吐司全新打卡神器登場！\n不管大人、小孩，只要來店內用餐，都可以拿起巨型吐司看板拍一張，當一天的大口吐司代言人！🍞\n\n📍鹿港大口吐司（第一市",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-24T22:00:25.000Z",
+          "likes": 4
         }
       ],
       "note": ""
