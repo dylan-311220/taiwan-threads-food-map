@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:43:10.000Z",
+  "updatedAt": "2026-12-26T11:39:57.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -20026,6 +20026,325 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-26T09:20:03.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "汐止區",
+      "id": "shop-6642eb0d699c859e",
+      "name": "汐止溪湖釣蝦場",
+      "lat": 25.072686154726483,
+      "lng": 121.65760726787212,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T11:39:57.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@axer.15/post/DhaRDTOEnIK",
+          "author": "@axer.15",
+          "summary": "汐止溪湖釣蝦場 釣蝦 烤蝦 宵夜美食推薦（新北市汐止區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T11:39:57.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "吉安鄉",
+      "id": "shop-2369298934d1141d",
+      "name": "世紀蛋糕",
+      "lat": 23.952998261234455,
+      "lng": 121.56245574425878,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T11:37:47.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hello__its_donuts/post/DhaQzcZEi9_",
+          "author": "@hello__its_donuts",
+          "summary": "世紀蛋糕 Hello It’s Donuts 蛋塔 好吃推薦（花蓮縣吉安鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T11:37:47.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "三民區",
+      "id": "shop-ef169adc5c3a8144",
+      "name": "侯記鴨肉飯",
+      "lat": 22.652887605859465,
+      "lng": 120.31862450064851,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T11:36:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lorna__1998/post/DhaQeQ5EUrh",
+          "author": "@lorna__1998",
+          "summary": "侯記鴨肉飯 鴨肉飯 好吃推薦（高雄市三民區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T11:36:41.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "東區",
+      "id": "shop-a423d367a1c660a5",
+      "name": "BoBo牧場",
+      "lat": 22.98286818188754,
+      "lng": 120.23046062104218,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T11:33:41.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@bobofarm.tw/post/DhaQCsyj16w",
+          "author": "@bobofarm.tw",
+          "summary": "BoBo牧場 台南小吃 好吃推薦（台南市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T11:33:41.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "安平區",
+      "id": "shop-4a9bbce7c9e2658a",
+      "name": "朵貓貓舍",
+      "lat": 22.988340024414434,
+      "lng": 120.16588537727932,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T11:33:14.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@relax_shih/post/DhaQSHWGMnv",
+          "author": "@relax_shih",
+          "summary": "朵貓貓舍 貓咪咖啡廳 好吃推薦（台南市安平區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T11:33:14.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "id": "shop-d659ab3d8610b306",
+      "name": "L’egendezo傳說咖啡甜點屋",
+      "lat": 23.998661158159763,
+      "lng": 121.6098723682002,
+      "locationPrecision": "township",
+      "categories": [
+        "咖啡"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-26T11:22:26.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@legendezo6/post/DhaPDAuo8af",
+          "author": "@legendezo6",
+          "summary": "L’egendezo傳說咖啡甜點屋 咖啡甜點 好吃推薦（花蓮縣花蓮市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T11:22:26.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "中正區",
+      "id": "shop-77618a43134b8f5c",
+      "name": "Jima Cafe",
+      "lat": 25.147504316777294,
+      "lng": 121.76667065156023,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T11:14:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@johngen0705/post/DhaOKkfGNNI",
+          "author": "@johngen0705",
+          "summary": "Jima Cafe 咖啡廳 好吃推薦（基隆市中正區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T11:14:44.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "鼓山區",
+      "id": "shop-0edcb4cb0be2a4cc",
+      "name": "萬豪京翠港式餐廳",
+      "lat": 22.645016317235065,
+      "lng": 120.27552363317311,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T11:08:56.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hui_chi_lu/post/DhaNfzJjlWI",
+          "author": "@hui_chi_lu",
+          "summary": "萬豪京翠港式餐廳 港式飲茶 好吃推薦（高雄市鼓山區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T11:08:56.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-5be9bddfc24615d2",
+      "name": "茗沏",
+      "lat": 24.08313320668345,
+      "lng": 120.42808186694133,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 9,
+      "lastMentionedAt": "2026-12-26T10:48:58.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@newslifestory/post/DhaLN0VGIWz",
+          "author": "@newslifestory",
+          "summary": "茗沏 手搖飲料 果茶 好喝推薦（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T10:48:58.000Z",
+          "likes": 9
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-6397850be7a0922a",
+      "name": "中壢夜市牛排",
+      "lat": 24.979263201342793,
+      "lng": 121.21484794918746,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T10:40:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@zhongliyeshiniupai/post/DhaKNViEXBn",
+          "author": "@zhongliyeshiniupai",
+          "summary": "中壢夜市牛排 牛排 好吃推薦（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T10:40:09.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "北斗鎮",
+      "id": "shop-e1aa8e1ce6a5e1dc",
+      "name": "好食飯堂",
+      "lat": 23.870360595864806,
+      "lng": 120.53351586251621,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-26T10:17:29.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@haoshifantang/post/DhaHnO4mAKm",
+          "author": "@haoshifantang",
+          "summary": "好食飯堂 素食小吃 好吃推薦（彰化縣北斗鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T10:17:29.000Z",
           "likes": 3
         }
       ],
