@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:04:59.000Z",
+  "updatedAt": "2026-12-26T09:43:10.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -5321,6 +5321,45 @@
         }
       ],
       "note": ""
+    },
+    {
+      "id": "shop-4c8a1b07213a78d4",
+      "name": "四目食堂",
+      "county": "高雄市",
+      "township": "楠梓區",
+      "lat": 22.719383,
+      "lng": 120.297569,
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1973,
+      "lastMentionedAt": "2026-12-26T09:30:31.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
+          "author": "@aasta.sky",
+          "summary": "魚套餐。種子清單未註明出處，暫列此串，來源待確認。",
+          "provisional": true,
+          "mentionIds": [],
+          "estimatedThrough": "2026-12-11T22:52:08Z",
+          "unverified": 1,
+          "likes": 1973
+        },
+        {
+          "url": "https://www.threads.com/@foureyes.jprestaurant/post/DhaCO5djC9i",
+          "author": "@foureyes.jprestaurant",
+          "summary": "四目食堂 火鍋 好吃推薦（高雄市楠梓區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:30:31.000Z",
+          "likes": 0
+        }
+      ],
+      "note": "魚套餐",
+      "locationPrecision": "township"
     }
   ]
 }

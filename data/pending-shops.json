@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T08:04:59.000Z",
+  "updatedAt": "2026-12-26T09:43:10.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -1214,35 +1214,6 @@
         }
       ],
       "note": "25年老字號",
-      "locationPrecision": "township"
-    },
-    {
-      "id": "shop-4c8a1b07213a78d4",
-      "name": "四目食堂",
-      "county": "高雄市",
-      "township": "楠梓區",
-      "lat": 22.719383,
-      "lng": 120.297569,
-      "categories": [
-        "食堂"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 1973,
-      "lastMentionedAt": "2026-12-08T05:00:01Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@aasta.sky/post/DgrM-TGCPub",
-          "author": "@aasta.sky",
-          "summary": "魚套餐。種子清單未註明出處，暫列此串，來源待確認。",
-          "provisional": true,
-          "mentionIds": [],
-          "estimatedThrough": "2026-12-11T22:52:08Z",
-          "unverified": 1,
-          "likes": 1973
-        }
-      ],
-      "note": "魚套餐",
       "locationPrecision": "township"
     },
     {
@@ -19795,6 +19766,267 @@
           ],
           "lastMentionedAt": "2026-12-26T07:38:59.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹市",
+      "township": "東區",
+      "id": "shop-83033117725397e8",
+      "name": "火岩堂",
+      "lat": 24.790502406347755,
+      "lng": 120.99046232089724,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T09:43:10.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@sunmoney16888/post/DhaDpRZuoLG",
+          "author": "@sunmoney16888",
+          "summary": "火岩堂 炙燒雞排 好吃推薦（新竹市東區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:43:10.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-b4f61dba42c729dd",
+      "name": "火雲掌伯豆標",
+      "lat": 23.958058226138707,
+      "lng": 120.59042284809644,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T09:38:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@a0938595013/post/DhaDJ9oH1G6",
+          "author": "@a0938595013",
+          "summary": "火雲掌伯豆標 煎餅 小吃 好吃推薦（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:38:32.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "芎林鄉",
+      "id": "shop-18e8a59d27f001ca",
+      "name": "丁爸串烤炸物店",
+      "lat": 24.763001040665294,
+      "lng": 121.10563855725947,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T09:35:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lovelike_1013/post/DhaC04rkgjN",
+          "author": "@lovelike_1013",
+          "summary": "丁爸串烤炸物店 串燒炸物 好吃推薦（新竹縣芎林鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:35:39.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "id": "shop-11bfb49656b3a916",
+      "name": "第一家烤肉串",
+      "lat": 23.99328525215534,
+      "lng": 121.61012797207599,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-26T09:32:10.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@7ynzzz_/post/DhaCbW6GKEW",
+          "author": "@7ynzzz_",
+          "summary": "第一家烤肉串 烤肉串 好吃推薦（花蓮縣花蓮市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:32:10.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "楠梓區",
+      "id": "shop-8037d4373629e50c",
+      "name": "右昌肉圓",
+      "lat": 22.72079592813001,
+      "lng": 120.30263283817807,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T09:31:36.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@xperia0809/post/DhaCWqviVjU",
+          "author": "@xperia0809",
+          "summary": "右昌肉圓 肉圓 四神湯 好吃推薦（高雄市楠梓區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:31:36.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "沙鹿區",
+      "id": "shop-e7b54707e11e2bc0",
+      "name": "元爵味黃燜雞米飯",
+      "lat": 24.237185835812923,
+      "lng": 120.58221218356603,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-26T09:31:30.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@wei_foodie.diary/post/DhaCWb_Eb1R",
+          "author": "@wei_foodie.diary",
+          "summary": "元爵味黃燜雞米飯 好吃推薦（台中市沙鹿區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:31:30.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-a0c4dd7b686857ee",
+      "name": "三更酒食",
+      "lat": 24.144846002136262,
+      "lng": 120.66722619897764,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-26T09:31:25.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@joannamachine/post/DhaCV3MkggM",
+          "author": "@joannamachine",
+          "summary": "三更酒食 串燒 好吃推薦（台中市西區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:31:25.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-8e0ff6231a1b9fd4",
+      "name": "涮嘴麻辣串串香",
+      "lat": 24.98042447394522,
+      "lng": 121.21794040360112,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-26T09:28:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mala_hot88/post/DhaB-I2GGaV",
+          "author": "@mala_hot88",
+          "summary": "涮嘴麻辣串串香 中壢夜市 麻辣鍋 好吃推薦（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:28:11.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "三重區",
+      "id": "shop-94c940ae35470217",
+      "name": "涮飽飽石頭火鍋三重永福店",
+      "lat": 25.063668406195163,
+      "lng": 121.48542861219197,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-26T09:20:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@smile_baby031021/post/DhaBCj3CPvT",
+          "author": "@smile_baby031021",
+          "summary": "涮飽飽石頭火鍋三重永福店 石頭火鍋 好吃推薦（新北市三重區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T09:20:03.000Z",
+          "likes": 3
         }
       ],
       "note": ""
