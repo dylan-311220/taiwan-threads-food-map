@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T11:39:57.000Z",
+  "updatedAt": "2026-12-26T13:40:00.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -20346,6 +20346,209 @@
           ],
           "lastMentionedAt": "2026-12-26T10:17:29.000Z",
           "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-a7c39831fe1fb311",
+      "name": "胖老爹中壢環中東店",
+      "lat": 24.981127304493782,
+      "lng": 121.21537154726482,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T13:40:00.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@fdaddy_neili_160/post/DhaeyeFGGI7",
+          "author": "@fdaddy_neili_160",
+          "summary": "胖老爹中壢環中東店 炸雞 好吃推薦（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T13:40:00.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "大安區",
+      "id": "shop-75543ae7dd31c622",
+      "name": "雅口美食",
+      "lat": 25.026588239871824,
+      "lng": 121.54154063553827,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T13:36:32.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@trump_chang/post/DhaeWiAD-wt",
+          "author": "@trump_chang",
+          "summary": "雅口美食 麻油雞腿 豬腿飯 好吃推薦（台北市大安區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T13:36:32.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台北市",
+      "township": "大安區",
+      "id": "shop-6176eb4fc2a26e2d",
+      "name": "Breaday",
+      "lat": 25.026044988174256,
+      "lng": 121.54636431754025,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-26T13:35:52.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@breaday_taiwan/post/DhaeUMyjYT-",
+          "author": "@breaday_taiwan",
+          "summary": "Breaday 麵包 可頌 咖啡 好吃推薦（台北市大安區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T13:35:52.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-9037a8079b7a0cf6",
+      "name": "三媽臭臭鍋",
+      "lat": 24.980483434805826,
+      "lng": 121.2158045677882,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T13:30:50.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@cyts.cyts/post/DhadvbZksXE",
+          "author": "@cyts.cyts",
+          "summary": "三媽臭臭鍋 臭臭鍋 火鍋 好吃推薦（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T13:30:50.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "八德區",
+      "id": "shop-2a9556856541f56d",
+      "name": "新味珍大腸包小腸",
+      "lat": 24.947404370183868,
+      "lng": 121.29018580453193,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T13:30:04.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@c1020907/post/Dhadp2nGcx2",
+          "author": "@c1020907",
+          "summary": "新味珍大腸包小腸 大腸包小腸 好吃推薦（桃園市八德區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T13:30:04.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-6ee12985e924147d",
+      "name": "梁季港式小火鍋板橋文化旗艦店",
+      "lat": 25.011241891355766,
+      "lng": 121.45533531700619,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-26T12:51:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@_ployploy_14/post/DhaZMT5Ek-R",
+          "author": "@_ployploy_14",
+          "summary": "梁季港式小火鍋板橋文化旗艦店 小火鍋 好吃推薦（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T12:51:05.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-0d342338b5bf5435",
+      "name": "藍一東山鴨頭中壢車站店",
+      "lat": 24.976901028458073,
+      "lng": 121.21217302738994,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-26T13:20:03.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ddh.33168/post/DhacVjaAAtY",
+          "author": "@ddh.33168",
+          "summary": "藍一東山鴨頭中壢車站店 宵夜小吃 好吃推薦（桃園市中壢區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T13:20:03.000Z",
+          "likes": 0
         }
       ],
       "note": ""
