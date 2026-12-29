@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T09:43:10.000Z",
+  "updatedAt": "2026-12-29T23:36:31.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -350,10 +350,10 @@
       "categories": [
         "鴨肉飯"
       ],
-      "mentions": 2,
-      "postCount": 1,
-      "totalLikes": 34949,
-      "lastMentionedAt": "2026-02-01T13:18:37Z",
+      "mentions": 3,
+      "postCount": 2,
+      "totalLikes": 34950,
+      "lastMentionedAt": "2026-12-26T23:58:34.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@heyitsmintea/post/DUN3m5OEyp7",
@@ -363,6 +363,16 @@
           "estimatedThrough": "2026-12-11T22:52:08Z",
           "unverified": 2,
           "likes": 34949
+        },
+        {
+          "url": "https://www.threads.com/@lee304732/post/DhbllDQmGSb",
+          "author": "@lee304732",
+          "summary": "高雄鴨肉飯的話，網路上蠻多人推鹽埕區這兩間老店，都在捷運鹽埕埔站附近，走路就能到：\n鴨肉珍，五福四路258號，六十多年老店，還拿過米其林必比登，鴨肉飯小碗60元，鴨肉鋪在滷肉飯上，肉多汁不柴，醬料區有一大鍋特製蒜蓉醬可以自己加，配米血糕也很對味，再點一碗鴨肉冬粉跟下水湯剛剛好\n鴨",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T23:58:34.000Z",
+          "likes": 1
         }
       ],
       "note": "吃完散步去駁二",
@@ -2181,10 +2191,10 @@
       "categories": [
         "拉麵"
       ],
-      "mentions": 2,
-      "postCount": 1,
+      "mentions": 3,
+      "postCount": 2,
       "totalLikes": 14377,
-      "lastMentionedAt": "2026-12-04T00:00:00+08:00",
+      "lastMentionedAt": "2026-12-29T21:01:18.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@zeke_6973/post/DghwZaooA2_",
@@ -2195,6 +2205,16 @@
           "estimatedThrough": "2026-12-11T22:52:08Z",
           "unverified": 2,
           "likes": 14377
+        },
+        {
+          "url": "https://www.threads.com/@i_am_misaki/post/Dhi_rV6Iww0",
+          "author": "@i_am_misaki",
+          "summary": "饒河夜市掃街，點少得一杯凍飲！\n\n食完地瓜球同燙魷魚，想飲啲清爽嘅，見到「兄弟飲品」檔口，餐牌寫住人氣推薦TOP 1「藍柑橘氣泡飲」，即刻同老公一人一杯。\n\n藍色漸層好靚，拎上手已經好想影相。飲落去氣泡好足，柑橘味清清甜甜，冰冰涼涼，食完夜市小食飲一啖好舒服，好開心。\n\n老公拎住",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-29T21:01:18.000Z",
+          "likes": 0
         }
       ],
       "note": "柑橘清香湯底，套餐附哈根達斯",
@@ -2930,10 +2950,10 @@
       "categories": [
         "牛肉湯"
       ],
-      "mentions": 2,
-      "postCount": 2,
+      "mentions": 3,
+      "postCount": 3,
       "totalLikes": 8459,
-      "lastMentionedAt": "2026-11-30T00:00:00+08:00",
+      "lastMentionedAt": "2026-12-26T17:19:58.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@zeke_6973/post/DfkNRZdAXOG",
@@ -2954,6 +2974,16 @@
           "estimatedThrough": "2026-12-11T22:52:08Z",
           "unverified": 1,
           "likes": 7983
+        },
+        {
+          "url": "https://www.threads.com/@findspot.tw/post/Dha39mYoGUG",
+          "author": "@findspot.tw",
+          "summary": "衝台南必吃清單直接幫你排好！台南章魚燒這篇太有畫面了🤤 找點小編✌️幫你整理👇\n\n台南人氣巷仔內🤫 8家\n石精臼牛肉湯\n阿棠牛肉湯\n鬍鬚忠牛肉湯\n阿村第二代牛肉湯\n圓環牛肉湯\n府城牛肉湯\n阿星鹹粥\n阿文米粿\n\n台南歷屆500碗🎖️ 6家\n阿財點心(詹)\n公園口紅燒土魠魚羹",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T17:19:58.000Z",
+          "likes": 0
         }
       ],
       "note": "台南獨旅第一天清單之一。牛肉滷肉飯很特別。本店（台南市中西區民族路三段91號）。",
@@ -3526,10 +3556,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 3,
-      "postCount": 3,
-      "totalLikes": 176,
-      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
+      "mentions": 4,
+      "postCount": 4,
+      "totalLikes": 180,
+      "lastMentionedAt": "2026-12-29T13:04:15.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
@@ -3559,6 +3589,16 @@
           ],
           "lastMentionedAt": "2026-02-28T15:39:30.000Z",
           "likes": 136
+        },
+        {
+          "url": "https://www.threads.com/@warmsweet123/post/DhiJFYWE1Oz",
+          "author": "@warmsweet123",
+          "summary": "不管天氣如何，我都有營業12:30-19:30 ▓\n附近美食給您參考▓\n洛津有夢。東北季風。阿振肉包。老龍師肉包\n玉香津肉包。大頭肉圓。鹿港菜市場。櫃啡茶。\n龍山手工麻糬。方愫馨麻糬。阿婆麻糬。勝豐吧\n然後還有很多我講不完▓▓\n總之歡迎來鹿港玩▓（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-29T13:04:15.000Z",
+          "likes": 4
         }
       ],
       "note": ""
@@ -3651,10 +3691,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 4,
-      "postCount": 4,
-      "totalLikes": 3122,
-      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "mentions": 7,
+      "postCount": 7,
+      "totalLikes": 3132,
+      "lastMentionedAt": "2026-12-29T09:00:34.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
@@ -3694,6 +3734,36 @@
           ],
           "lastMentionedAt": "2026-04-06T09:13:38.000Z",
           "likes": 729
+        },
+        {
+          "url": "https://www.threads.com/@bettys1116/post/DhhtKrWku3u",
+          "author": "@bettys1116",
+          "summary": "❤️ 台東池上素食\n\n抵達池上第一家美食\n先來吃一下大池豆皮\n\n🍄 大池豆皮店 \n🈺 ️07：00~14：00 \n⛔️ 每週三公休 \n☎️ 08-9862-392 \n🏠 臺東縣池上鄉大埔村大埔路39之2號\n\n#台東縣池上鄉素食 #台東素食 #池上素食 #台東池上素食 #台東",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-29T09:00:34.000Z",
+          "likes": 2
+        },
+        {
+          "url": "https://www.threads.com/@zhenoo17/post/DhgH3Qkn2PA",
+          "author": "@zhenoo17",
+          "summary": "🌾 12/31 帶媽媽去池上！求在地人推薦🥹\n\n準備帶 66 歲媽媽去池上走走，\n想看油菜花🥹🥹🥹🥹🥹\n\n📍去過的：\n伯朗大道、大坡池、豆之間、大池豆皮店。\n\n🍴目前收藏：\nQQ飯糰、好煎炸、福源豆腐店、麓間麵包店、巧本味、水也上居。\n\n歡迎推薦！越在地、越私房",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-28T18:15:07.000Z",
+          "likes": 8
+        },
+        {
+          "url": "https://www.threads.com/@findspot.tw/post/DhagvxOjgkT",
+          "author": "@findspot.tw",
+          "summary": "衝台東必吃清單直接幫你排好！在地人吃的先排一輪才內行🤤 找點小編✌️幫你整理👇\n\n台東2026 500碗🎖️ 5家\n八九九天婦羅店\n大池豆皮店\n池上吉本肉圓\n明隆春捲專賣店\n秋香坊\n\n台東2026 500甜🍰 2家\n幸福綠豆湯\n三美西點麵包店\n\n台東巷仔內🤫 3家\n回家",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T13:57:08.000Z",
+          "likes": 0
         }
       ],
       "note": ""
@@ -3757,10 +3827,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 4,
-      "postCount": 4,
-      "totalLikes": 1399,
-      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "mentions": 6,
+      "postCount": 6,
+      "totalLikes": 1419,
+      "lastMentionedAt": "2026-12-29T16:29:00.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
@@ -3800,6 +3870,26 @@
           ],
           "lastMentionedAt": "2026-04-06T09:13:38.000Z",
           "likes": 729
+        },
+        {
+          "url": "https://www.threads.com/@aaariel_huang/post/Dhigg8Okwf7",
+          "author": "@aaariel_huang",
+          "summary": "上上週去完池上\n簡單來說我們還是非常照著直覺在走行程\n有下點雨但沒有影響\n\n造訪了一直很想去的is well\n喝到了人生第一次沒有額外加糖但超級好喝的奶茶\n買了一些質感選物\n\n吃了大池豆包\n很好吃但我還是覺得一份太多了\n\n吃了仙草麵\n很便宜真的很像到阿公阿嬤家吃飯\n\n吃了好煎炸\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-29T16:29:00.000Z",
+          "likes": 12
+        },
+        {
+          "url": "https://www.threads.com/@zhenoo17/post/DhgH3Qkn2PA",
+          "author": "@zhenoo17",
+          "summary": "🌾 12/31 帶媽媽去池上！求在地人推薦🥹\n\n準備帶 66 歲媽媽去池上走走，\n想看油菜花🥹🥹🥹🥹🥹\n\n📍去過的：\n伯朗大道、大坡池、豆之間、大池豆皮店。\n\n🍴目前收藏：\nQQ飯糰、好煎炸、福源豆腐店、麓間麵包店、巧本味、水也上居。\n\n歡迎推薦！越在地、越私房",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-28T18:15:07.000Z",
+          "likes": 8
         }
       ],
       "note": ""
@@ -3891,10 +3981,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 2,
-      "postCount": 2,
-      "totalLikes": 488,
-      "lastMentionedAt": "2026-09-21T14:05:16.000Z",
+      "mentions": 3,
+      "postCount": 3,
+      "totalLikes": 503,
+      "lastMentionedAt": "2026-12-27T14:56:50.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
@@ -3914,6 +4004,16 @@
           ],
           "lastMentionedAt": "2026-05-06T07:50:41.000Z",
           "likes": 488
+        },
+        {
+          "url": "https://www.threads.com/@111111111jyh0911/post/DhdMT6Vk0Ev",
+          "author": "@111111111jyh0911",
+          "summary": "#台東池上打工換宿day14\n下午三點上晚班\n一個早上我去了好多個地方\n擁有一組健達出奇蛋\n我會這樣比喻\n是因為我一次擁有三個驚喜\n第一個：福原讀書讚\n是去吃福原豆腐店的路上\n看到了福原讀書讚這個可愛的地方\n其實就是一個被打造的很舒適的小書屋\n但當我在裡面看到有電風扇、冷氣\n書櫃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-27T14:56:50.000Z",
+          "likes": 15
         }
       ],
       "note": ""
@@ -3929,10 +4029,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 2,
-      "postCount": 2,
+      "mentions": 3,
+      "postCount": 3,
       "totalLikes": 1,
-      "lastMentionedAt": "2026-12-18T17:38:37.000Z",
+      "lastMentionedAt": "2026-12-27T06:06:46.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@shashi_lin/post/DbU_g6lD1v-",
@@ -3952,6 +4052,16 @@
           ],
           "lastMentionedAt": "2026-12-18T17:38:37.000Z",
           "likes": 1
+        },
+        {
+          "url": "https://www.threads.com/@samlin1225/post/DhcPt5Bky6L",
+          "author": "@samlin1225",
+          "summary": "玉里美食\n\n美好花生\n橋頭臭豆腐\n雞九屋（花蓮縣玉里鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-27T06:06:46.000Z",
+          "likes": 0
         }
       ],
       "note": ""
@@ -3970,7 +4080,7 @@
       "mentions": 5,
       "postCount": 5,
       "totalLikes": 3,
-      "lastMentionedAt": "2026-12-21T12:36:42.000Z",
+      "lastMentionedAt": "2026-12-27T12:13:37.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@rm_restaurant_bar_/post/DhA5ymGkUVG",
@@ -4274,7 +4384,7 @@
       "mentions": 4,
       "postCount": 4,
       "totalLikes": 3,
-      "lastMentionedAt": "2026-12-23T22:00:50.000Z",
+      "lastMentionedAt": "2026-12-28T20:02:38.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@p10705/post/DhEGCv5Ci26",
@@ -4333,7 +4443,7 @@
       "mentions": 5,
       "postCount": 5,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-19T14:56:35.000Z",
+      "lastMentionedAt": "2026-12-27T18:16:21.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@hui.mei118/post/DhEzK38E26l",
@@ -4606,7 +4716,7 @@
       "mentions": 2,
       "postCount": 2,
       "totalLikes": 0,
-      "lastMentionedAt": "2026-12-19T06:49:13.000Z",
+      "lastMentionedAt": "2026-12-27T05:55:27.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@chailin_lai/post/DhHuNyhnd5k",
@@ -4711,10 +4821,10 @@
       "categories": [
         "其他"
       ],
-      "mentions": 2,
-      "postCount": 1,
+      "mentions": 3,
+      "postCount": 2,
       "totalLikes": 5,
-      "lastMentionedAt": "2026-12-19T10:57:46.000Z",
+      "lastMentionedAt": "2026-12-27T17:42:45.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@ju_bridal_artist/post/DhIGGAbErLr",
@@ -4726,6 +4836,16 @@
           ],
           "lastMentionedAt": "2026-12-19T10:57:46.000Z",
           "likes": 5
+        },
+        {
+          "url": "https://www.threads.com/@tuna_rice_soup/post/DhdfXX8n891",
+          "author": "@tuna_rice_soup",
+          "summary": "🙋‍♀️🙋‍♂️🙋\n\n 台中西屯の東港美食\n \n東港正宗鮪魚飯湯\n臺中市西屯區福星路693-2號（櫻花黃昏市場內）（台中市西屯區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-27T17:42:45.000Z",
+          "likes": 0
         }
       ],
       "note": ""
@@ -4910,7 +5030,7 @@
       "mentions": 2,
       "postCount": 2,
       "totalLikes": 2,
-      "lastMentionedAt": "2026-12-22T15:44:48.000Z",
+      "lastMentionedAt": "2026-12-28T16:04:19.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@tianxinxiaochi_fengyuan2016/post/DhQZ5E9ku0d",
@@ -5060,10 +5180,10 @@
       "categories": [
         "小籠包"
       ],
-      "mentions": 2,
-      "postCount": 2,
+      "mentions": 3,
+      "postCount": 3,
       "totalLikes": 22787,
-      "lastMentionedAt": "2026-12-25T18:47:44.000Z",
+      "lastMentionedAt": "2026-12-26T17:24:18.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@zeke_6973/post/DdNs2StIK_R",
@@ -5084,6 +5204,16 @@
           ],
           "lastMentionedAt": "2026-12-25T18:47:44.000Z",
           "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@meta.ai/post/Dha4dWpE_hP",
+          "author": "@meta.ai",
+          "summary": "妳現在就在台北最密集的美食圈，走出來就是中山南西商圈！\n\n想快速解決就直接進新光三越，一館B2有鼎泰豐南西店，一館8樓是聚餐老字號欣葉台菜，三館B1有丸亀、朱記餡餅粥、這味泰泰一整排，館跟館之間都有空橋不用淋雨。\n\n想吃巷弄感就往赤峰街鑽，在地人都推阿宗麵線、老蔡水煎包墊胃，或是",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T17:24:18.000Z",
+          "likes": 0
         }
       ],
       "note": "大讚鼎泰豐太好吃。分店未定，地圖暫標於縣市中心。",
@@ -5103,7 +5233,7 @@
       "mentions": 2,
       "postCount": 2,
       "totalLikes": 10,
-      "lastMentionedAt": "2026-12-23T19:01:11.000Z",
+      "lastMentionedAt": "2026-12-29T05:29:50.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@zhi_07_04/post/Dg1JIiQk5bP",
@@ -5360,6 +5490,277 @@
       ],
       "note": "魚套餐",
       "locationPrecision": "township"
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-a681ce46abb50622",
+      "name": "玉華珍",
+      "lat": 24.076492910658427,
+      "lng": 120.57154037537194,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-28T15:54:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單彰化市（彰化縣彰化市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@breathingmeat13/post/Dhf3xEQH-bE",
+          "author": "@breathingmeat13",
+          "summary": "剝皮辣椒豬肉也吃過！也非常好吃～\n但第一名還是非絲瓜蝦仁莫屬🏆\n另外想問彰化在地還有什麼美食推薦嗎？\n目前還會去吃阿三肉圓跟買玉華珍餅行的麻吉，想開發新的必吃清單🧾",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-28T15:54:27.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "池上鄉",
+      "id": "shop-6d40cdf31c5f3777",
+      "name": "BIKE DE KOFFIE",
+      "lat": 23.092057350270846,
+      "lng": 121.22060150988021,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 7,
+      "lastMentionedAt": "2026-12-27T11:47:19.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
+          "author": "@vivialoveyou",
+          "summary": "池上8間好店推薦（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-21T14:05:16.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@keki_keki0213/post/Dhc2sGkmOsC",
+          "author": "@keki_keki0213",
+          "summary": "BIKE DE KOFFIE（台東縣池上鄉）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-27T11:47:19.000Z",
+          "likes": 7
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台東縣",
+      "township": "關山鎮",
+      "id": "shop-fce37cadc520f3e3",
+      "name": "阿鋐炸雞",
+      "lat": 23.04118497672999,
+      "lng": 121.17644915541314,
+      "locationPrecision": "township",
+      "categories": [
+        "炸雞"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1906,
+      "lastMentionedAt": "2026-12-26T16:41:18.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pinocchoked/post/DZ2MXVTIO4D",
+          "author": "@pinocchoked",
+          "summary": "這是我端午連假台東獨旅兩天一夜的花費\n第一天\n1.山木 SunMoon 270\n2.沐芓喫茶店 280\n3.葉氏海鮮 450\n4.阿咪米苔目 200\n5.小山村 300\n6.蔥薑蒜料理小廚 720\n7.蘭田手作日式豬排 400\n8.阿鋐炸雞 135\n9.咖啡小美 310\n10.寶",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-06-21T11:46:35.000Z",
+          "likes": 1905
+        },
+        {
+          "url": "https://www.threads.com/@kai0622hua0612/post/DhaziaHgVp8",
+          "author": "@kai0622hua0612",
+          "summary": "2016聖誕節交換禮物，\n芙儷渡假酒店\n阿朗小吃\n知本溫泉煮蛋\n台東史前博物館\n台東兒童運動公園\n阿鋐炸雞\n50嵐",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T16:41:18.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-02c116a556eb27ea",
+      "name": "卡滋炸三明治",
+      "lat": 23.953185303273063,
+      "lng": 120.59022919584955,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-26T23:46:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kazi.toast2026/post/DhMeyUnkwZp",
+          "author": "@kazi.toast2026",
+          "summary": "今天公休📢📢📢\n🎉放上卡滋全新的官方網站🎉\n讓有興趣的大家，閱覽認識\n一目了然，看全部資訊\n感謝🙇\nhttps://kazi-toast-brand.pages.dev/\n#卡滋炸三明治\n#炸三明治\n#員林美食\n#員林甜點\n#百果山美食（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T03:10:36.000Z",
+          "likes": 2
+        },
+        {
+          "url": "https://www.threads.com/@vivi87106/post/DhbkMUymdjo",
+          "author": "@vivi87106",
+          "summary": "😊卡滋炸三明治😊\n下午茶甜點❤️嚐嚐看也不錯\n歡迎來嚐鮮🍓有甜有鹹好滋味\n外皮酥脆，內餡甜而不膩\n會讓人一口接著一口的好滋味👍\n\n店址：彰化縣員林市員水路一段381號\n電話：0958-416-055（歡迎來電預訂）（彰化縣員林市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-26T23:46:27.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-abb474e6a34840bc",
+      "name": "唐草園",
+      "lat": 24.839715078965437,
+      "lng": 120.99380649042497,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-29T04:44:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ziweibrother666/post/DhRX7dEkuNG",
+          "author": "@ziweibrother666",
+          "summary": "必比登獵人-唐草園-逼她吃辣測試：這辣完全不嗆鼻，愛吃辣一定要加\n#美食 #必比登 #竹北美食 #麵食（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-23T00:46:55.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@worldpop_design/post/DhhPvWxo9ss",
+          "author": "@worldpop_design",
+          "summary": "｜工程驗收 X 新竹竹北 唐草園｜\n\n🍜 連兩年米其林必比登，這家麵店連店裡的細節也講究！\n\n美食映象來到竹北「唐草園精緻麵食」，和老闆坐下來進行木作修繕工程驗收。\n\n📋 哪裡做好、哪裡要調整，對著單子一項一項看過，當面講清楚，做生意才安心。\n\n👍 老闆親自看過，驗收OK！",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-29T04:44:39.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "花蓮市",
+      "id": "shop-af18f3eec4914aa1",
+      "name": "日嚐",
+      "lat": 23.997587792782483,
+      "lng": 121.61186005416953,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-29T23:12:16.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@chen_yo0o0o/post/DhjOqoBn3qH",
+          "author": "@chen_yo0o0o",
+          "summary": "日嚐早午餐\n轉角那間你還沒吃夠的「日嚐」在這裡！ 💛\n職人手作、新鮮現做，從招牌炙燒漢堡到好吃炸物與飲品，陪你度過每一個需要被好好餵飽的早晨與午間。\n歡迎路過、內用或外帶，把喜歡的味道帶回家～\n📍 地址：花蓮市建國路二段586號\n☎️ 電話：（03）856-0656\n⏰ 營業",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-29T23:12:16.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@lowe_20190205/post/Dhgrp85n-0d",
+          "author": "@lowe_20190205",
+          "summary": "日嚐早午餐\n轉角那間你還沒吃夠的「日嚐」在這裡！ 💛\n職人手作、新鮮現做，從招牌炙燒漢堡到好吃炸物與飲品，陪你度過每一個需要被好好餵飽的早晨與午間。\n歡迎路過、內用或外帶，把喜歡的味道帶回家～\n📍 地址：花蓮市建國路二段586號\n☎️ 電話：（03）856-0656\n⏰ 營業",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-28T23:27:52.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "安平區",
+      "id": "shop-689882b4bba3206c",
+      "name": "文章牛肉湯",
+      "lat": 22.989160028992142,
+      "lng": 120.16429396810864,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉湯"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-29T05:35:51.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@yah25681/post/DhhVxLNmMiy",
+          "author": "@yah25681",
+          "summary": "安平路 550 巷・有電梯 這間運河旁套房根本是隱藏版寶藏】\n\n在安平走跳，很多人一聽到「月租 5,600 元、約 6.5 坪」，腦袋裡通常會自動浮現「是不是要爬好幾層樓梯？」或是「是不是得跑去外面洗衣服？」結果走進安平區安平路 550 巷這間透天厝 4 樓套房，直接解鎖好幾個讓",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-29T05:35:51.000Z",
+          "likes": 1
+        },
+        {
+          "url": "https://www.threads.com/@chrweihs/post/DhhSG3eI11U",
+          "author": "@chrweihs",
+          "summary": "月中去台南吃我記得阿明豬心暫時不開了，丹丹漢堡的羹很甜哦，這個很看人能不能接受，周式蝦捲已經沒有以前好了不推薦，黃家蝦捲現在比較有名，鱔魚意麵也是口味也有點甜而且要吃乾炒的，蜷尾家有國華街門市跟安平旗艦店可以參考一下，牛肉湯文章我吃過多間它們算前段班了，並不會難吃，台南要想想先吃",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-29T05:03:52.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
     }
   ]
 }
