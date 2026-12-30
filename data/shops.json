@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:41:09.000Z",
+  "updatedAt": "2026-12-30T05:41:04.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -5797,6 +5797,44 @@
           ],
           "lastMentionedAt": "2026-12-30T03:37:34.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-e809a038bb34c538",
+      "name": "新口味蛋黃酥",
+      "lat": 24.0869648081178,
+      "lng": 120.4272710482948,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-30T05:12:52.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
+          "author": "@ceoeagle9898",
+          "summary": "彰化美食清單鹿港鎮（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
+        },
+        {
+          "url": "https://www.threads.com/@yolkpastry.tw/post/Dhj37qLD6_N",
+          "author": "@yolkpastry.tw",
+          "summary": "古早味綠豆椪，職人手作，僅限實體門市販售。商品皆為新口味食品行－頂番婆店當日現做。#新口味蛋黃酥 #鹿港美食 #彰化鹿港（彰化縣鹿港鎮）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-30T05:12:52.000Z",
+          "likes": 2
         }
       ],
       "note": ""

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T03:41:09.000Z",
+  "updatedAt": "2026-12-30T05:41:04.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -7527,34 +7527,6 @@
       "locationPrecision": "township",
       "categories": [
         "小吃"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-10T15:42:01.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@ceoeagle9898/post/DgxgB6QCReC",
-          "author": "@ceoeagle9898",
-          "summary": "彰化美食清單鹿港鎮（彰化縣鹿港鎮）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-10T15:42:01.000Z"
-        }
-      ],
-      "note": ""
-    },
-    {
-      "county": "彰化縣",
-      "township": "鹿港鎮",
-      "id": "shop-e809a038bb34c538",
-      "name": "新口味蛋黃酥",
-      "lat": 24.0869648081178,
-      "lng": 120.4272710482948,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
       ],
       "mentions": 1,
       "postCount": 1,
@@ -21760,6 +21732,93 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-30T03:30:20.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-fd767c5ee26c0981",
+      "name": "漁爸海鮮",
+      "lat": 24.078870678263524,
+      "lng": 120.56930071717403,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-30T05:39:44.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@mei.emi/post/Dhj7AdzEyaa",
+          "author": "@mei.emi",
+          "summary": "人家問：漁爸今年幾歲了？\n我們最驕傲的回答—-86\n**身體健朗，還在親手為你獻上年菜。**\n\n長輩傳給晚輩的，不只是手藝，\n是那句「你回來吃飯，我做給你吃」。\n\n今年過年，你最想跟誰一起圍爐？\n留言告訴漁爸 ❤️\n\n📍 漁爸海鮮｜彰化市崙平南路254號 ☎️ 04-75162",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-30T05:39:44.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西屯區",
+      "id": "shop-c86ff6fdb4a09423",
+      "name": "惠中蔬食滴水坊",
+      "lat": 24.18507068970779,
+      "lng": 120.62999368886854,
+      "locationPrecision": "township",
+      "categories": [
+        "炒飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-30T05:36:09.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ace87672/post/Dhj6mMAI1ZT",
+          "author": "@ace87672",
+          "summary": "推薦佛光山惠中寺・惠中蔬食滴水坊～🌿\n誰說去寺廟只能看風景？前幾天在台中一樓被蔬食圈粉，二樓直接被畫作震撼到起雞皮疙瘩\n「有時候我們以為自己只是餓了，其實是心累了，需要一頓溫柔的飯來接住自己。」😋🥰🥰\n\n原本只是陪朋友散步，沒想到這餐治癒的不只是胃，還有緊繃的神經。這裡不",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-30T05:36:09.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "南投市",
+      "id": "shop-7b7ae455fc0ea80a",
+      "name": "醬大爺日式平價燒烤",
+      "lat": 23.921676363775084,
+      "lng": 120.68158354924849,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-30T05:02:59.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kenny.juang.7/post/Dhj2zUpI0_L",
+          "author": "@kenny.juang.7",
+          "summary": "🎆【跨年夜・一起來醬大爺吃烤肉囉！】🎆\n\n跨年夜還不知道吃什麼嗎？\n不管是三五好友相聚、家人團圓，\n還是想帶著美食迎接新的一年，\n就來「醬大爺日式平價燒烤」吧！🔥\n\n香噴噴的烤肉、熱騰騰的美食，\n一口接一口，幸福滿滿！\n讓我們一起吃烤肉、聊心事，\n歡歡喜喜迎接新的一年！🎉",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-30T05:02:59.000Z",
           "likes": 2
         }
       ],
