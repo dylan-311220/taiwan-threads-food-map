@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:38:40.000Z",
+  "updatedAt": "2026-12-30T09:38:07.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -21878,6 +21878,35 @@
           ],
           "lastMentionedAt": "2026-12-23T07:21:52.000Z",
           "likes": 5
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "新興區",
+      "id": "shop-b6a50c2952312851",
+      "name": "阿蘭古早味",
+      "lat": 22.631454262607768,
+      "lng": 120.30354250934614,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-30T09:33:57.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@kaiboy0413/post/DhkVzpdkdF4",
+          "author": "@kaiboy0413",
+          "summary": "高雄人的早餐，都這樣吃的嗎？\n藏身在南華市場裡的這間老字號小吃，\n傳承三代、飄香近70年的古早味老店。\n\n📌碗粿\n📌肉粽\n📌綜合湯\n📌炒米粉\n\n📮店名：阿蘭古早味\n📍地址：高雄市新興區東坡里南華路40-32號\n☎️電話：0913 555 893\n⏰營業時間：6:30～",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-30T09:33:57.000Z",
+          "likes": 0
         }
       ],
       "note": ""
