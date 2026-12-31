@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T05:42:51.000Z",
+  "updatedAt": "2026-12-31T07:39:14.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -6345,35 +6345,6 @@
           ],
           "lastMentionedAt": "2026-09-12T01:56:50.000Z",
           "likes": 478
-        }
-      ],
-      "note": ""
-    },
-    {
-      "county": "基隆市",
-      "township": "仁愛區",
-      "id": "shop-580a2b7f658225a2",
-      "name": "天一香",
-      "lat": 25.118907354848556,
-      "lng": 121.74105936446173,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 1424,
-      "lastMentionedAt": "2026-09-06T16:20:22.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@otis21.21/post/Dc886BwGvmr",
-          "author": "@otis21.21",
-          "summary": "真的不要泉\n推薦全台最屌滷肉飯\n「基隆天一香」\n未報名穩坐冠軍（基隆市仁愛區）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-09-06T16:20:22.000Z",
-          "likes": 1424
         }
       ],
       "note": ""
@@ -14646,35 +14617,6 @@
       "note": ""
     },
     {
-      "county": "彰化縣",
-      "township": "員林市",
-      "id": "shop-e0ae397c889f13d1",
-      "name": "芋見.遇見",
-      "lat": 23.95925367895018,
-      "lng": 120.59118186236361,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 1,
-      "lastMentionedAt": "2026-12-22T01:47:33.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@a0975032582/post/DhO6E2zmCjC",
-          "author": "@a0975032582",
-          "summary": "冬至到啦～大家吃湯圓了嗎？🥣\n別人家煮湯圓，我們家炸芋泥球！🤣\n\n一樣圓圓滾滾，一樣幸福滿滿！\n吃完湯圓，再來幾顆熱騰騰的芋泥球，\n讓幸福加倍、好運翻倍！💜\n\n🔥 酥炸芋泥球系列，買五送一！\n現點現炸，外酥內綿，記得趁熱吃唷！\n\n祝大家冬至快樂，平安健康、團團圓圓。\n\n�",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-22T01:47:33.000Z",
-          "likes": 1
-        }
-      ],
-      "note": ""
-    },
-    {
       "county": "桃園市",
       "township": "桃園區",
       "id": "shop-547341fb77d88ecf",
@@ -22567,6 +22509,93 @@
           ],
           "lastMentionedAt": "2026-12-31T05:03:53.000Z",
           "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-a82391d090dec5a3",
+      "name": "沐藏料理所",
+      "lat": 24.076537558556495,
+      "lng": 120.56988712138552,
+      "locationPrecision": "township",
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T07:38:20.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@m.z.0125/post/DhmtYBjmlKX",
+          "author": "@m.z.0125",
+          "summary": "我們是彰化的沐藏料理所。坐在板前，你可以看見師傅切下一片刺身、捏好一貫握壽司，再把剛出爐的熱菜送到面前。我們用日式技法，把台灣當季的山海滋味寫成六個章節，最後端上一碗熱湯、一份甜點，讓你和身旁的人慢慢吃、好好聊。\n\n新年快樂。期待在沐藏，見到一起赴約的你們。\n\n📍 彰化市・沐藏",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T07:38:20.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-0c905e5bf950b7b4",
+      "name": "黑人鼎邊趖",
+      "lat": 24.997343511100937,
+      "lng": 121.2987400717174,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T07:33:54.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@black0629/post/Dhms3f8EpFl",
+          "author": "@black0629",
+          "summary": "話說 今天就是今年的最後一天了 各位朋友，還有沒有沒吃過鼎邊趖的？ 沒有的話，我明年再問一次😅\n\n黑人鼎邊趖\n\n《創立於民國56年》\n營業時間：17:00 ~ 23:00 (賣完會提早收)\n地址：桃園市桃園區正康二街122號 (桃園夜市內)\n電話：0989 851 344\n\n#",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T07:33:54.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "員林市",
+      "id": "shop-e0ae397c889f13d1",
+      "name": "芋見.遇見",
+      "lat": 23.95925367895018,
+      "lng": 120.59118186236361,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-22T01:47:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@a0975032582/post/DhO6E2zmCjC",
+          "author": "@a0975032582",
+          "summary": "冬至到啦～大家吃湯圓了嗎？🥣\n別人家煮湯圓，我們家炸芋泥球！🤣\n\n一樣圓圓滾滾，一樣幸福滿滿！\n吃完湯圓，再來幾顆熱騰騰的芋泥球，\n讓幸福加倍、好運翻倍！💜\n\n🔥 酥炸芋泥球系列，買五送一！\n現點現炸，外酥內綿，記得趁熱吃唷！\n\n祝大家冬至快樂，平安健康、團團圓圓。\n\n�",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T01:47:33.000Z",
+          "likes": 1
         }
       ],
       "note": ""

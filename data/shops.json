@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:37:42.000Z",
+  "updatedAt": "2026-12-31T07:39:14.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -5912,6 +5912,45 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-31T03:33:23.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "仁愛區",
+      "id": "shop-580a2b7f658225a2",
+      "name": "天一香",
+      "lat": 25.118907354848556,
+      "lng": 121.74105936446173,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 1424,
+      "lastMentionedAt": "2026-12-31T07:23:50.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@otis21.21/post/Dc886BwGvmr",
+          "author": "@otis21.21",
+          "summary": "真的不要泉\n推薦全台最屌滷肉飯\n「基隆天一香」\n未報名穩坐冠軍（基隆市仁愛區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-09-06T16:20:22.000Z",
+          "likes": 1424
+        },
+        {
+          "url": "https://www.threads.com/@keelung.note/post/Dhmrt2rHaej",
+          "author": "@keelung.note",
+          "summary": "🍚 基隆人的一套，藏著港都百年的飲食文化\n\n來到基隆，除了海鮮、營養三明治、鼎邊趖，你知道滷肉飯也是基隆人相當引以為傲的庶民美食嗎？\n\n走進基隆的滷肉飯老店，只要跟老闆說聲「一套」，端上桌的往往就是一碗滷肉飯搭配一碗肉羹湯，這也是許多基隆人從小吃到大的默契。\n\n這樣的飲食習慣，",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T07:23:50.000Z",
           "likes": 0
         }
       ],
