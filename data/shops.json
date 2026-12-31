@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:39:14.000Z",
+  "updatedAt": "2026-12-31T11:36:28.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -5955,6 +5955,45 @@
         }
       ],
       "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "連鎖（分店未定）",
+      "id": "shop-69797da7daaf3f33",
+      "name": "蘋果雞鹹酥雞",
+      "lat": 22.972022,
+      "lng": 120.611171,
+      "locationPrecision": "county",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T11:36:28.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@ting85.02.06/post/DhHvsnxpZXi",
+          "author": "@ting85.02.06",
+          "summary": "蘋果雞鹹酥雞高雄小港店，地址：高雄市小港區崇文路9號，營業時間下午17:00-晚上23:00，小港美食小吃宵夜（高雄市小港區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T07:02:10.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@linbar_foodie/post/DhnIoH0Gbfz",
+          "author": "@linbar_foodie",
+          "summary": "🔰高雄｜鼓山區美食\n2026再過幾小時就要結束了\n晚上買了一大包鹹酥雞與家人一起分享\n還好有用線上點餐，取餐沒有等太久\n\n這一家的鹹酥雞有加蒜頭、洋蔥、九層塔\n灑上少許辣粉、胡椒鹽吃起來很夠味\n熱銷商品炸雞排時常提早下課\n鹹酥雞跟三角骨也很好吃\n雞皮炸到ㄎㄠㄎㄠ非常酥脆必點\n杏",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T11:36:28.000Z",
+          "likes": 0
+        }
+      ],
+      "note": "兩次提及分屬不同分店：小港店（小港區崇文路9號）與鼓山店（鼓山區裕誠路1606號）。分店未定，地圖暫標於縣市中心。"
     }
   ]
 }

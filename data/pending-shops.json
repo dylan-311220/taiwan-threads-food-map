@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T09:39:21.000Z",
+  "updatedAt": "2026-12-31T11:36:28.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -12848,35 +12848,6 @@
       "note": ""
     },
     {
-      "county": "高雄市",
-      "township": "小港區",
-      "id": "shop-69797da7daaf3f33",
-      "name": "蘋果雞鹹酥雞",
-      "lat": 22.54759406195163,
-      "lng": 120.35251585870147,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-19T07:02:10.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@ting85.02.06/post/DhHvsnxpZXi",
-          "author": "@ting85.02.06",
-          "summary": "蘋果雞鹹酥雞高雄小港店，地址：高雄市小港區崇文路9號，營業時間下午17:00-晚上23:00，小港美食小吃宵夜（高雄市小港區）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-19T07:02:10.000Z",
-          "likes": 0
-        }
-      ],
-      "note": ""
-    },
-    {
       "county": "新北市",
       "township": "瑞芳區",
       "id": "shop-71fff0519bb03454",
@@ -22683,6 +22654,151 @@
           ],
           "lastMentionedAt": "2026-12-31T09:32:14.000Z",
           "likes": 4
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "鹽埕區",
+      "id": "shop-b0516bc1bfcdaa6b",
+      "name": "似水年華",
+      "lat": 22.62527122529946,
+      "lng": 120.28388644083314,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T11:31:27.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lifehere_mascot/post/DhnICxjiadS",
+          "author": "@lifehere_mascot",
+          "summary": "跨年夜最怕的不是沒地方去，是到了門口才發現今晚規則全變了。\n\n你今晚是哪一派：一定要去人多的地方倒數，還是找個安靜角落好好吃一頓、時間到自己在心裡跨過去？我站後面這派，熱湯比人潮重要。不同意的來反駁我。\n\n高雄鹽埕的似水年華 @lesouvenir_bistro 平常晚上 8 點",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T11:31:27.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "中正區",
+      "id": "shop-1246b1d12d471e02",
+      "name": "龍賀河粉餐廳",
+      "lat": 25.144739671931028,
+      "lng": 121.76775224155031,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-31T11:27:39.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@l.ngotruc/post/DhnHnkcEpSM",
+          "author": "@l.ngotruc",
+          "summary": "​越南姐妹美食店｜2027 新年大回饋\n●​內用:免費加湯/加麵/加粉,  不用錢. (限個人內用)\n●​外送:滿1,000元,贈咖啡牛奶2杯\n​基隆在地13年道地越式料理,感謝支持！\n\n越南姐妹美食店  敬上\n基隆市中正區義二路 160 號｜02-2425-0898#越南姊妹美",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T11:27:39.000Z",
+          "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "新興區",
+      "id": "shop-97dd9c3b6736a8ad",
+      "name": "華新小吃店",
+      "lat": 22.630612574959944,
+      "lng": 120.3074819920653,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T10:59:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aa9.453/post/DhnEbmGiajv",
+          "author": "@aa9.453",
+          "summary": "高雄人先收藏！百元以下也能吃飽吃好🔥\n\n今天挖到2間銅板美食：\n1️⃣ 新興區｜華新小吃店 滷味飯 80元（高雄市新興區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T10:59:53.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "鳳山區",
+      "id": "shop-5cf6a7b27d3523d2",
+      "name": "輔英蛋包飯",
+      "lat": 22.612921939421685,
+      "lng": 120.35653548867018,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T10:59:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aa9.453/post/DhnEbmGiajv",
+          "author": "@aa9.453",
+          "summary": "高雄人先收藏！百元以下也能吃飽吃好🔥\n\n今天挖到2間銅板美食：\n2️⃣ 鳳山區｜輔英蛋包飯 40元（高雄市鳳山區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T10:59:53.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "鹿港鎮",
+      "id": "shop-af385a01f669ad84",
+      "name": "魷魚王米血糕",
+      "lat": 24.085411210803386,
+      "lng": 120.42535108186465,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 2,
+      "lastMentionedAt": "2026-12-31T10:09:12.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hou213141/post/Dhm-oa4ETP7",
+          "author": "@hou213141",
+          "summary": "🌅 鹿港美食 Vlog｜黃昏散步來覓食「魷魚王米血糕」 ✨\n\n在魚鱗雲滿滿的黃昏散步逛鹿港，遠遠就被這陣蒸籠熱氣吸引過來！Google 評價 4.3 星的在地人氣小吃，直接點一份來試試看～\n\n看著店家現場刷上靈魂醬汁、俐落切塊，最後鋪上滿滿的洋蔥跟蔥花，香氣撲鼻真的超療癒。軟糯",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T10:09:12.000Z",
+          "likes": 2
         }
       ],
       "note": ""
