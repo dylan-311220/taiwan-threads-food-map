@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T00:00:00.000Z",
+  "updatedAt": "2026-12-31T01:43:46.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -12390,35 +12390,6 @@
       "note": ""
     },
     {
-      "county": "南投縣",
-      "township": "南投市",
-      "id": "shop-0c8bec38510e56b4",
-      "name": "鄧肉圓",
-      "lat": 23.918642977035173,
-      "lng": 120.68179920500495,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 1,
-      "lastMentionedAt": "2026-12-19T03:30:19.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@li.yulan/post/DhHXc9zE9WS",
-          "author": "@li.yulan",
-          "summary": "每天堅持發文，剛好你餓了，剛好被你看見👀餓了嗎？吃飯吃麵吃肉圓\n💞鄧肉圓南投店💞南投市彰南路一段649號。預約專線：0963-228911\n#南投 #招牌 #推薦 #美食 #肉圓 #炒麵蒸蛋 #魯肉飯 #關東煮（南投縣南投市）",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-19T03:30:19.000Z",
-          "likes": 1
-        }
-      ],
-      "note": ""
-    },
-    {
       "county": "彰化縣",
       "township": "員林市",
       "id": "shop-b09dc4e104e3437c",
@@ -14495,35 +14466,6 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-22T05:37:45.000Z",
-          "likes": 0
-        }
-      ],
-      "note": ""
-    },
-    {
-      "county": "花蓮縣",
-      "township": "玉里鎮",
-      "id": "shop-562029c7e6ac29ea",
-      "name": "超好吃滷肉飯",
-      "lat": 23.37054501640345,
-      "lng": 121.3584223666743,
-      "locationPrecision": "township",
-      "categories": [
-        "滷肉飯"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-22T05:09:23.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@f0972206270/post/DhPRLI0Emmr",
-          "author": "@f0972206270",
-          "summary": "@精選 \n聖誕節快到了🎁！\n今年就來玉里品嚐在地好滋味吧😋。\n熱騰騰的 超好吃滷肉飯 +上暖心暖胃滴 #太祖魷魚羹肉羹\n老闆已經準備好碗筷，隨時等著大家來溫暖滴過個愉快的節日喔🍲！\n#超好吃滷肉飯祝大家有個愉快的聖誕節\n#玉里\n#美食\n#滷肉飯\n#玉里麵\n地址:\n#花蓮縣玉",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-22T05:09:23.000Z",
           "likes": 0
         }
       ],
@@ -21100,35 +21042,6 @@
       "note": ""
     },
     {
-      "county": "高雄市",
-      "township": "前鎮區",
-      "id": "shop-d4e6300ef246840f",
-      "name": "東港飯湯",
-      "lat": 22.5947115304799,
-      "lng": 120.31027401541161,
-      "locationPrecision": "township",
-      "categories": [
-        "其他"
-      ],
-      "mentions": 1,
-      "postCount": 1,
-      "totalLikes": 0,
-      "lastMentionedAt": "2026-12-28T03:19:41.000Z",
-      "sources": [
-        {
-          "url": "https://www.threads.com/@aear22331/post/DhPC356k8MZ",
-          "author": "@aear22331",
-          "summary": "冬至吃湯圓，也要一碗熱湯 🍲\n今天冬至，湯圓吃完，再來一碗熱呼呼的海鮮飯湯 120 元剛剛好；招牌飯湯 90 元一樣有，湯頭都是鮪魚先拌炒才入湯，鮮甜濃郁。\n休息一天回來煮湯了，大白蝦、石蚵、花枝都在裡面，料滿到看不見飯。\n冬至你會先吃湯圓，還是先喝一碗飯湯？留言告訴老闆娘！\n",
-          "mentionIds": [
-            "post"
-          ],
-          "lastMentionedAt": "2026-12-22T03:04:40.000Z",
-          "likes": 0
-        }
-      ],
-      "note": ""
-    },
-    {
       "county": "新北市",
       "township": "板橋區",
       "id": "shop-a51a7bc6f4486acb",
@@ -22218,6 +22131,180 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-20T23:11:53.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "彰化縣",
+      "township": "彰化市",
+      "id": "shop-cfce6112342b4606",
+      "name": "豬哥宵夜",
+      "lat": 24.077622246128023,
+      "lng": 120.56855430685893,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 3,
+      "lastMentionedAt": "2026-12-31T01:32:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@spring8900/post/DhmDfNWD2WF",
+          "author": "@spring8900",
+          "summary": "「豬哥宵夜」\n這天宵夜不知道要吃什麼，看到一間名字特別的宵夜店，簡單的裝潢和防風隔間，菜色不多，排骨、油雞、控肉飯、滷肉飯，老闆娘是個妹妹，一人打全場，滿厲害的，因為隔壁飲料店也要顧的樣子。油蔥雞嫩又好吃，為了雙寶又多點了ㄧ份，滷肉飯也不錯。\n\n地址：彰化市平和里林森路417號\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T01:32:21.000Z",
+          "likes": 3
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "梓官區",
+      "id": "shop-8b28b21b1989368f",
+      "name": "海福園",
+      "lat": 22.748475111772333,
+      "lng": 120.26071014572365,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T01:30:11.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@donghong53/post/DhmDPhpiVO5",
+          "author": "@donghong53",
+          "summary": "今年最後一天，來海福園好好吃一頓 🌅\n\n傍晚坐在窗邊看海，\n庭園裡紅燈籠一盞一盞亮起來，\n在漁港挑好魚和各類海鮮帶來，\n我們幫你代客料理，\n料理好了，看著美麗的風景慢慢吃。\n\n晚上天氣轉涼，\n就坐進室內大圓桌，\n家人朋友一桌圍好，\n熱騰騰的海鮮一盤一盤上，\n把今年好好收尾，\n迎",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T01:30:11.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "南投市",
+      "id": "shop-0c8bec38510e56b4",
+      "name": "鄧肉圓",
+      "lat": 23.918642977035173,
+      "lng": 120.68179920500495,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-19T03:30:19.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@li.yulan/post/DhHXc9zE9WS",
+          "author": "@li.yulan",
+          "summary": "每天堅持發文，剛好你餓了，剛好被你看見👀餓了嗎？吃飯吃麵吃肉圓\n💞鄧肉圓南投店💞南投市彰南路一段649號。預約專線：0963-228911\n#南投 #招牌 #推薦 #美食 #肉圓 #炒麵蒸蛋 #魯肉飯 #關東煮（南投縣南投市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-19T03:30:19.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "玉里鎮",
+      "id": "shop-562029c7e6ac29ea",
+      "name": "超好吃滷肉飯",
+      "lat": 23.37054501640345,
+      "lng": 121.3584223666743,
+      "locationPrecision": "township",
+      "categories": [
+        "滷肉飯"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T05:09:23.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@f0972206270/post/DhPRLI0Emmr",
+          "author": "@f0972206270",
+          "summary": "@精選 \n聖誕節快到了🎁！\n今年就來玉里品嚐在地好滋味吧😋。\n熱騰騰的 超好吃滷肉飯 +上暖心暖胃滴 #太祖魷魚羹肉羹\n老闆已經準備好碗筷，隨時等著大家來溫暖滴過個愉快的節日喔🍲！\n#超好吃滷肉飯祝大家有個愉快的聖誕節\n#玉里\n#美食\n#滷肉飯\n#玉里麵\n地址:\n#花蓮縣玉",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T05:09:23.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "前鎮區",
+      "id": "shop-d4e6300ef246840f",
+      "name": "東港飯湯",
+      "lat": 22.5947115304799,
+      "lng": 120.31027401541161,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-22T03:04:40.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@aear22331/post/DhPC356k8MZ",
+          "author": "@aear22331",
+          "summary": "冬至吃湯圓，也要一碗熱湯 🍲\n今天冬至，湯圓吃完，再來一碗熱呼呼的海鮮飯湯 120 元剛剛好；招牌飯湯 90 元一樣有，湯頭都是鮪魚先拌炒才入湯，鮮甜濃郁。\n休息一天回來煮湯了，大白蝦、石蚵、花枝都在裡面，料滿到看不見飯。\n冬至你會先吃湯圓，還是先喝一碗飯湯？留言告訴老闆娘！\n",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-22T03:04:40.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "永和區",
+      "id": "shop-473be5dc99f9741b",
+      "name": "永和在地人",
+      "lat": 25.006677737850005,
+      "lng": 121.51953531319143,
+      "locationPrecision": "township",
+      "categories": [
+        "小吃"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T01:31:35.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hsu0939696166/post/DhmDZ4-H6s4",
+          "author": "@hsu0939696166",
+          "summary": "🏮 永和在地人｜加熱乾式滷味\n📍 新北市永和區保福路二段5號\n\n#永和在地人 #跨年夜不打烊 #2027新年快樂 #今晚有滷味跨年更有味 #跨年美食 #跨年宵夜 #加熱乾式滷味 #永和美食 #永和宵夜 #新北美食 #現點現煮 #在地用心吃得安心 #巷弄美食 #在地人情味 #台",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T01:31:35.000Z",
           "likes": 0
         }
       ],
