@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T03:37:42.000Z",
+  "updatedAt": "2026-12-31T05:42:51.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -22335,6 +22335,238 @@
           ],
           "lastMentionedAt": "2026-12-31T03:02:57.000Z",
           "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台中市",
+      "township": "西區",
+      "id": "shop-3865c308dfcfd77f",
+      "name": "朴山傳統韓國料理",
+      "lat": 24.14199206149386,
+      "lng": 120.66650296711681,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T05:35:49.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@pusan.kr01/post/DhmfWocxDgJ",
+          "author": "@pusan.kr01",
+          "summary": "🇰🇷朴山精選料理介紹✨  朴山海鮮鍋 -  以豐富海鮮為主角🦐🦀🐙🦑🐚🥘 螃蟹、蝦、多種貝類、魷魚與章魚一層層堆疊而上。 湯底以韓式辛香為基礎，加入海鮮後逐漸釋出自然甜味，辛香與海味交織，味道厚實而不躁。  上桌時會協助剪開較大塊的海鮮， 使風味更均勻地融在湯裡。",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T05:35:49.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "高雄市",
+      "township": "大社區",
+      "id": "shop-e4d4cd11026d27b3",
+      "name": "阿帕吐司",
+      "lat": 22.74266711451896,
+      "lng": 120.37289737010758,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T05:33:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@0519.9150/post/DhmfGfPH7X7",
+          "author": "@0519.9150",
+          "summary": "🎉 跨年完不知道去哪裡吃宵夜？來大社阿帕吐司就對了！🎉\n看完煙火、倒數完 3、2、1，肚子是不是也跟著咕嚕咕嚕叫了？\n別擔心！今年跨年，阿帕陪你一起嗨到 2027 凌晨！\n不管你是剛從市區跨年衝回來，還是跟朋友續攤聊整晚，\n熱騰騰的碳烤吐司、漢堡、鍋燒麵通通為你準備好，暖胃又",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T05:33:37.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-c956274669d7e3f9",
+      "name": "從心Bistronomie義式餐廳",
+      "lat": 24.982045363546195,
+      "lng": 121.21228389944304,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-31T05:33:05.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@from_the_heart2022/post/DhmfCl3k0u0",
+          "author": "@from_the_heart2022",
+          "summary": "大家早安、午安、晚安\n晚上大家都要去跨年嗎？\n\n新的一年即將開始\n從心Bistronomie 義式餐廳先祝大家\n新的一年都能身體健康平安賺大錢🤑\n\n如果你在桃園、中壢、內壢， 剛好在找一家不是連鎖店的義式餐廳，可以來試試❤️\n\n從心Bistronomie 義式餐廳\n中壢區莊敬路",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T05:33:05.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "新市區",
+      "id": "shop-925372fc02781317",
+      "name": "采東漓酸菜白肉鍋",
+      "lat": 23.0837911139086,
+      "lng": 120.29203415197986,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 1,
+      "lastMentionedAt": "2026-12-31T05:32:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@shuyu130520/post/DhmfBLrGLLB",
+          "author": "@shuyu130520",
+          "summary": "天氣變冷就是要吃鍋，來一鍋熱呼呼的采東漓酸菜白肉鍋，湯頭自然酸香、溫潤順口，搭配溫體豬五花。地址：台南市新市區華興街123號，週一至週六營業。（台南市新市區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T05:32:53.000Z",
+          "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "信義區",
+      "id": "shop-5767052513a42574",
+      "name": "義美石頭火鍋",
+      "lat": 25.12460994430457,
+      "lng": 121.76948067292287,
+      "locationPrecision": "township",
+      "categories": [
+        "火鍋"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T05:30:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lchfhuahua/post/DhmevzdElj3",
+          "author": "@lchfhuahua",
+          "summary": "雨天澆不熄的戰力！基隆在地人帶路 12 站從早吃到晚 🔥\n先存起來，下次去基隆直接照著吃：\n📍 阿忠古早麵（加辣必吃）\n📍 阿信豆漿（油條＋燒餅絕配）\n📍 三角窗麵攤（記得只加胡椒粉）\n📍 阿山哥雙胞胎（比地瓜球還涮嘴）\n📍 孝三大腸圈\n📍 阿國碳烤燒餅\n📍 信義",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T05:30:33.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "基隆市",
+      "township": "信義區",
+      "id": "shop-ba924822c154ef5f",
+      "name": "四蒔甜點",
+      "lat": 25.12732160982681,
+      "lng": 121.77131241168841,
+      "locationPrecision": "township",
+      "categories": [
+        "甜點"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T05:30:33.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lchfhuahua/post/DhmevzdElj3",
+          "author": "@lchfhuahua",
+          "summary": "雨天澆不熄的戰力！基隆在地人帶路 12 站從早吃到晚 🔥\n先存起來，下次去基隆直接照著吃：\n📍 阿忠古早麵（加辣必吃）\n📍 阿信豆漿（油條＋燒餅絕配）\n📍 三角窗麵攤（記得只加胡椒粉）\n📍 阿山哥雙胞胎（比地瓜球還涮嘴）\n📍 孝三大腸圈\n📍 阿國碳烤燒餅\n📍 信義",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T05:30:33.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新北市",
+      "township": "板橋區",
+      "id": "shop-3e017ac21f9e3e94",
+      "name": "無名肉羹麵",
+      "lat": 25.009905445181964,
+      "lng": 121.45755671015488,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T05:29:59.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@py.chen77/post/Dhmer9IIGaC",
+          "author": "@py.chen77",
+          "summary": "上次看到有人分享江子翠美食，好像沒講到這一間，來推一下：松柏街64號無名肉羹麵。今天點乾麵（大）、綜合羹、燙豆芽菜，麵份量很大口味佳，羹湯味美料實在，推薦大家可以吃吃看。營業時間 7:00-15:00，星期天休息。（新北市板橋區）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T05:29:59.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "花蓮縣",
+      "township": "豐濱鄉",
+      "id": "shop-9d0a3dd69ccfffa3",
+      "name": "樂炒殿",
+      "lat": 23.58626410238804,
+      "lng": 121.49294085221636,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T05:03:53.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@le_chao_dian/post/DhmbsZuFSX3",
+          "author": "@le_chao_dian",
+          "summary": "第一次是新鲜嚐試\n第二次是認可喜歡\n再往後，便是習惯和長久信賴⌛”\n\n2026今年這生意，有時候都懷疑，\n樂炒殿是不是開在 Google 地圖沒更新的地方。😂🧭」\n​沒關係，路過的人沒看見，\n但真正懂吃的老朋友，閉著眼睛都能摸進來。\n\n​就像一季來一次、吃一口就知道是不是阿樂",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T05:03:53.000Z",
+          "likes": 0
         }
       ],
       "note": ""
