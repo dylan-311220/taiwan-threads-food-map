@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T01:43:46.000Z",
+  "updatedAt": "2026-12-31T03:37:42.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -5873,6 +5873,45 @@
             "post"
           ],
           "lastMentionedAt": "2026-12-30T15:36:37.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "桃園區",
+      "id": "shop-301c0c1168e852f6",
+      "name": "酸奶多",
+      "lat": 24.998315510795756,
+      "lng": 121.29648994583047,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T03:33:23.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jin.ling.chang/post/DhOES7Dj7zo",
+          "author": "@jin.ling.chang",
+          "summary": "酸奶多 桃園 💖\n\n回顧自2020年6月底\n那一年，酸奶多誕生了，來到了我們桃園區\n一路走來，真的很不容易\n尤其是在2020年疫情剛開始的時候🥺\n也是全球各地最艱難的時刻……\n\n品牌建立，真的是來之不易\n艱難時刻，點滴在心頭\n非常感謝大家，陪伴我們度過許多風風雨雨\n創立品牌，",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-21T17:57:39.000Z",
+          "likes": 0
+        },
+        {
+          "url": "https://www.threads.com/@luna.fun.trip/post/DhmRV4XlB1F",
+          "author": "@luna.fun.trip",
+          "summary": "꒰ 桃園美食｜酸奶多 Yogurt Duo ꒱\n最近在桃園發現一家真材實料的優格飲專賣店(˶ˊᵕˋ˵)♡\n\n每瓶足足 200g 自家發酵熟成優格 搭配水果現打，\n濃郁滑順又有層次感，\n喝完超幸福 𓂃𓈒𓏸\n\n這次喝了五款：\n🍵 雪頂抹茶｜新品登場！抹茶控必喝\n🍓 草莓酸奶",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T03:33:23.000Z",
           "likes": 0
         }
       ],
