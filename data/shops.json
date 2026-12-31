@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T07:38:40.000Z",
+  "updatedAt": "2026-12-31T00:00:00.000Z",
   "shops": [
     {
       "id": "xinyi-01",
@@ -3694,7 +3694,7 @@
       "mentions": 7,
       "postCount": 7,
       "totalLikes": 3132,
-      "lastMentionedAt": "2026-12-29T09:00:34.000Z",
+      "lastMentionedAt": "2026-12-30T16:53:43.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@vivialoveyou/post/DdjVXZMncTS",
@@ -5233,7 +5233,7 @@
       "mentions": 2,
       "postCount": 2,
       "totalLikes": 10,
-      "lastMentionedAt": "2026-12-29T05:29:50.000Z",
+      "lastMentionedAt": "2026-12-31T00:00:00.000Z",
       "sources": [
         {
           "url": "https://www.threads.com/@zhi_07_04/post/Dg1JIiQk5bP",
@@ -5835,6 +5835,45 @@
           ],
           "lastMentionedAt": "2026-12-30T05:12:52.000Z",
           "likes": 2
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "台南市",
+      "township": "中西區",
+      "id": "shop-a9b6b2159310cbea",
+      "name": "双生綠豆沙牛奶",
+      "lat": 22.996430604257267,
+      "lng": 120.19486950484475,
+      "locationPrecision": "township",
+      "categories": [
+        "其他"
+      ],
+      "mentions": 2,
+      "postCount": 2,
+      "totalLikes": 228,
+      "lastMentionedAt": "2026-12-30T15:36:37.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@jinduiyu/post/Dgzitk8EQrr",
+          "author": "@jinduiyu",
+          "summary": "双生好喝（台南市中西區）",
+          "mentionIds": [
+            "reply:17927440974222432"
+          ],
+          "lastMentionedAt": "2026-12-11T14:13:03.000Z",
+          "likes": 228
+        },
+        {
+          "url": "https://www.threads.com/@findspot.tw/post/Dhk_UMrIGhl",
+          "author": "@findspot.tw",
+          "summary": "回台南愛店先筆記🤤\n找點小編✌️分享台南清單👇\n台南米其林🌟 1家\n予島\n台南必比登🏆 7家\n福泰飯桌第三代\n黃家蝦捲\n葉家小卷米粉\n無名羊肉湯\n吃麵吧\n一味品\n鮮蒸蝦仁肉圓\n台南500碗🎖️ 7家\n裕農清燉牛肉麵\n阿牛牛肉湯\n阿財點心(詹)\n陳家汕頭意麵\n三大牛肉火鍋",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-30T15:36:37.000Z",
+          "likes": 0
         }
       ],
       "note": ""
