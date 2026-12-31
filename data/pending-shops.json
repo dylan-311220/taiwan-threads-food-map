@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T07:39:14.000Z",
+  "updatedAt": "2026-12-31T09:39:21.000Z",
   "shops": [
     {
       "id": "xinyi-06",
@@ -22596,6 +22596,93 @@
           ],
           "lastMentionedAt": "2026-12-22T01:47:33.000Z",
           "likes": 1
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "桃園市",
+      "township": "中壢區",
+      "id": "shop-b910ded6efb0ba6f",
+      "name": "蘭庭院",
+      "lat": 24.981600379949644,
+      "lng": 121.21730326314183,
+      "locationPrecision": "township",
+      "categories": [
+        "意麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T09:39:21.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@lantingyuan0225/post/Dhm7OQKm8A3",
+          "author": "@lantingyuan0225",
+          "summary": "即將迎接2027年\n感謝大家對蘭庭院的支持與陪伴\n新的一年，願您平安健康、萬事順心也期待繼續在蘭庭院，\n\n與您共嚐美好日常！\n\n📍 地址：桃園市中壢區慈惠三街30巷2號\n🕚 營業時間：11:00－21:00\n☎️ 電話：03-426-5252\n\n#桃園美食 #中壢美食 #中壢",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T09:39:21.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "南投縣",
+      "township": "草屯鎮",
+      "id": "shop-999dd3a458f4872c",
+      "name": "洄食堂",
+      "lat": 23.984070427252615,
+      "lng": 120.73441713664454,
+      "locationPrecision": "township",
+      "categories": [
+        "食堂"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 0,
+      "lastMentionedAt": "2026-12-31T09:32:57.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@hui2333200/post/Dhm6fTDjBBo",
+          "author": "@hui2333200",
+          "summary": "-\n🌟1月公休日🌟\n\n⚠️1/3公休\n\n⚠️1/4公休\n\n⚠️1/11公休\n\n⚠️1/18公休\n\n⚠️1/25公休\n\n⚠️1/31公休\n\n🈺營業時間:中午11 : 30 - 14 : 00\n  晚上17 : 30 - 21 : 30\n✅店內座位較少 建議提前預訂\n☎️預約專",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T09:32:57.000Z",
+          "likes": 0
+        }
+      ],
+      "note": ""
+    },
+    {
+      "county": "新竹縣",
+      "township": "竹北市",
+      "id": "shop-27f8f7c80b724078",
+      "name": "泰余麵",
+      "lat": 24.836112912184326,
+      "lng": 120.99738537193866,
+      "locationPrecision": "township",
+      "categories": [
+        "牛肉麵"
+      ],
+      "mentions": 1,
+      "postCount": 1,
+      "totalLikes": 4,
+      "lastMentionedAt": "2026-12-31T09:32:14.000Z",
+      "sources": [
+        {
+          "url": "https://www.threads.com/@deng.jyun.04.15/post/Dhm6aMJHwVI",
+          "author": "@deng.jyun.04.15",
+          "summary": "竹北覺得CP值最高的牛肉麵\n泰余麵清燉牛肉麵 推薦給你們\n\n清燉湯頭香氣夠味完全不油膩\n可以搭配牛油、辣油、腐乳醬\n\n有刀削麵和拉麵可以選擇（我偏愛刀削麵）\n牛肉也可以選擇要腱子肉或牛排條\n\n牛肋條超厚切 肉味十足又軟嫩 \n會是一間會一訪再訪的好店（新竹縣竹北市）",
+          "mentionIds": [
+            "post"
+          ],
+          "lastMentionedAt": "2026-12-31T09:32:14.000Z",
+          "likes": 4
         }
       ],
       "note": ""
